@@ -1,0 +1,1001 @@
+saledate,sale_month,year,vehicle_age,make,model,body,transmission,state,color,interior,condition,odometer,mmr,sellingprice,price_band,vin
+2014-12-16 12:00:00,2014-12,2014,0,Hyundai,Elantra,Sedan,automatic,CA,Gray,Gray,43.0,8573.0,13650,13500,$10k-$15k,kmhdh4aexeu203131
+2014-12-16 12:00:00,2014-12,2012,2,Mitsubishi,Galant,Unknown,automatic,CA,Black,Black,19.0,46008.0,8450,6500,$5k-$10k,4a32b2ff1ce008333
+2014-12-16 12:00:00,2014-12,2012,2,Hyundai,Accent,Sedan,automatic,CA,Blue,Gray,19.0,40558.0,8100,7900,$5k-$10k,kmhcu4ae2cu137324
+2014-12-16 12:00:00,2014-12,2014,0,Hyundai,Elantra,Sedan,automatic,CA,Blue,Black,48.0,3380.0,16550,19700,$15k-$20k,5npdh4ae5eh483538
+2014-12-16 12:00:00,2014-12,2014,0,Hyundai,Sonata,Sedan,automatic,CA,White,Gray,48.0,12581.0,14650,14300,$10k-$15k,5npeb4ac4eh925245
+2014-12-16 12:00:00,2014-12,2013,1,Hyundai,Elantra,Sedan,automatic,CA,Black,Gray,4.0,21579.0,12350,12600,$10k-$15k,kmhdh4aexdu731797
+2014-12-16 12:00:00,2014-12,2012,2,Hyundai,Sonata,Sedan,automatic,CA,Black,Tan,43.0,27949.0,11550,12900,$10k-$15k,5npeb4ac1ch396270
+2014-12-16 12:00:00,2014-12,2012,2,Toyota,Highlander Hybrid,SUV,automatic,CA,Gray,Black,44.0,83985.0,26400,26000,$20k+,jtedc3eh6c2006592
+2014-12-16 12:00:00,2014-12,2013,1,Hyundai,Sonata Hybrid,Sedan,automatic,CA,Black,Gray,45.0,13162.0,18450,18600,$15k-$20k,kmhec4a40da092843
+2014-12-16 12:00:00,2014-12,2013,1,Hyundai,Tucson,SUV,automatic,CA,White,Beige,44.0,32413.0,16150,17500,$15k-$20k,km8ju3ac6du590752
+2014-12-16 12:00:00,2014-12,2014,0,Hyundai,Accent,Sedan,automatic,CA,White,Tan,2.0,23152.0,11200,7300,$5k-$10k,kmhct4ae9eu620847
+2014-12-16 12:00:00,2014-12,2011,3,Hyundai,Equus,Sedan,automatic,CA,Gray,Black,35.0,37173.0,25800,25800,$20k+,kmhgh4jf0bu041088
+2014-12-16 12:00:00,2014-12,2012,2,Hyundai,Sonata,Sedan,automatic,CA,Silver,Gray,4.0,40065.0,10950,11900,$10k-$15k,5npeb4ac8ch421391
+2014-12-16 12:00:00,2014-12,2014,0,Hyundai,Veloster,Hatchback,manual,CA,Gray,Black,48.0,6087.0,17600,17100,$15k-$20k,kmhtc6ae1eu204383
+2014-12-16 12:00:00,2014-12,2011,3,Audi,A4,Sedan,automatic,CA,Gray,Black,1.0,42301.0,16650,14100,$10k-$15k,wauefafl6bn041490
+2014-12-16 12:00:00,2014-12,2005,9,Cadillac,Deville,Sedan,automatic,CA,Silver,Gray,36.0,27466.0,5775,6400,$5k-$10k,1g6kd54y05u256684
+2014-12-16 12:00:00,2014-12,2012,2,Hyundai,Accent,Hatchback,automatic,CA,Blue,Black,31.0,44259.0,8125,7900,$5k-$10k,kmhct5ae7cu023442
+2014-12-16 12:00:00,2014-12,2006,8,Volkswagen,Passat,Sedan,automatic,CA,Silver,Black,36.0,83263.0,4725,6100,$5k-$10k,wvwak73c26p100095
+2014-12-16 12:00:00,2014-12,2013,1,Hyundai,Accent,Sedan,automatic,CA,Blue,Beige,32.0,22638.0,10000,8600,$5k-$10k,kmhct4ae5du315781
+2014-12-16 12:30:00,2014-12,2014,0,Nissan,Rogue Select,SUV,automatic,CA,Red,Black,47.0,6497.0,15650,15250,$15k-$20k,jn8as5mt3ew102417
+2014-12-16 12:30:00,2014-12,2014,0,Mazda,Mazda6,Sedan,automatic,CA,Gray,Black,44.0,10523.0,19550,18250,$15k-$20k,jm1gj1v67e1147268
+2014-12-16 12:30:00,2014-12,2010,4,Kia,Soul,Wagon,automatic,CA,White,Black,21.0,99273.0,6800,7300,$5k-$10k,kndjt2a20a7702464
+2014-12-16 12:30:00,2014-12,2011,3,Nissan,Murano,SUV,automatic,CA,Blue,Black,27.0,40171.0,16750,19000,$15k-$20k,jn8az1mu8bw066135
+2014-12-16 12:30:00,2014-12,2014,0,Kia,Optima,Sedan,automatic,CA,Unknown,Beige,47.0,11371.0,15500,16100,$15k-$20k,5xxgm4a7xeg343250
+2014-12-16 12:30:00,2014-12,2013,1,Nissan,Sentra,Sedan,automatic,CA,Black,Black,36.0,36247.0,11000,11400,$10k-$15k,3n1ab7ap0dl726200
+2014-12-16 12:30:00,2014-12,2013,1,BMW,5 Series,Sedan,automatic,CA,Silver,Black,36.0,38241.0,28300,28250,$20k+,wbaxh5c53ddw15231
+2014-12-16 12:30:00,2014-12,2014,0,Mazda,Mazda6,Sedan,automatic,CA,Red,Black,38.0,10936.0,19500,18250,$15k-$20k,jm1gj1v60e1147015
+2014-12-16 12:30:00,2014-12,2014,0,BMW,4 Series,Coupe,automatic,CA,White,Black,37.0,18152.0,31000,39750,$20k+,wba3n7c55ef719079
+2014-12-16 12:30:00,2014-12,2006,8,Dodge,Grand Caravan,Minivan,automatic,CA,Silver,Gray,3.0,134159.0,2400,3000,Under $5k,2d4gp44l26r747428
+2014-12-16 12:30:00,2014-12,2011,3,Jeep,Grand Cherokee,SUV,automatic,CA,Black,Unknown,,41152.0,25600,27400,$20k+,1j4rr5gt8bc562511
+2014-12-16 12:30:00,2014-12,2013,1,Nissan,Xterra,SUV,automatic,CA,Gray,Gray,48.0,32822.0,18750,19200,$15k-$20k,5n1an0nw5dn811686
+2014-12-16 12:30:00,2014-12,2008,6,Lexus,Gx 470,SUV,automatic,CA,Gold,Beige,43.0,48297.0,23000,26750,$20k+,jtjbt20x580160960
+2014-12-16 12:30:00,2014-12,2013,1,Chevrolet,Cruze,Sedan,automatic,CA,Silver,Black,35.0,51652.0,10400,11100,$10k-$15k,1g1pe5sb2d7251491
+2014-12-16 12:30:00,2014-12,2006,8,Lexus,Is 350,Sedan,automatic,CA,Gray,Gray,38.0,178030.0,7250,7600,$5k-$10k,jthbe262465001094
+2014-12-16 12:30:00,2014-12,2006,8,Ford,Focus,Sedan,automatic,CA,Gray,Gray,26.0,173861.0,1300,1200,Under $5k,1fafp34n56w118926
+2014-12-16 12:30:00,2014-12,2011,3,Nissan,Leaf,Hatchback,automatic,CA,Silver,Beige,28.0,30842.0,9775,10500,$10k-$15k,jn1az0cpxbt008985
+2014-12-16 12:30:00,2014-12,2013,1,Infiniti,G Sedan,G Sedan,automatic,CA,Black,Black,24.0,42547.0,20500,17250,$15k-$20k,jn1cv6ap3dm720746
+2014-12-16 12:30:00,2014-12,2012,2,Ram,1500,Quad Cab,automatic,CA,Black,Unknown,,46416.0,16300,16400,$15k-$20k,1c6rd6gp2cs155540
+2014-12-16 12:30:00,2014-12,2014,0,Mazda,Mazda6,Sedan,automatic,CA,Gray,Black,49.0,9324.0,18050,17750,$15k-$20k,jm1gj1u61e1156873
+2014-12-16 12:30:00,2014-12,2014,0,Nissan,Rogue Select,SUV,automatic,CA,Silver,Gray,45.0,3134.0,15900,15250,$15k-$20k,jn8as5mt1ew602799
+2014-12-16 12:30:00,2014-12,2011,3,Chevrolet,Hhr,Wagon,automatic,CA,White,Gray,34.0,102539.0,5075,6400,$5k-$10k,3gnbaafw6bs543461
+2014-12-16 12:30:00,2014-12,2014,0,Kia,Rio,Sedan,automatic,CA,Red,Beige,47.0,8966.0,11800,12900,$10k-$15k,knadm4a31e6402990
+2014-12-16 12:30:00,2014-12,2012,2,Nissan,Altima,Sedan,automatic,CA,Unknown,Black,38.0,45288.0,11700,11250,$10k-$15k,1n4al2ap7cn406650
+2014-12-16 12:30:00,2014-12,2012,2,Honda,Pilot,SUV,automatic,CA,White,Gray,39.0,78603.0,21900,23000,$20k+,5fnyf4h91cb041576
+2014-12-16 12:30:00,2014-12,2004,10,Infiniti,G35,Coupe,automatic,CA,Beige,Tan,35.0,77708.0,7650,9600,$5k-$10k,jnkcv54e94m825971
+2014-12-16 12:30:00,2014-12,2014,0,Mazda,Cx-9,SUV,automatic,CA,Gray,Black,48.0,9250.0,28100,27250,$20k+,jm3tb2dv6e0439789
+2014-12-16 12:30:00,2014-12,2014,0,Mazda,Mazda2,Hatchback,automatic,CA,Gray,Black,47.0,6624.0,11600,11750,$10k-$15k,jm1de1kzxe0174704
+2014-12-16 12:30:00,2014-12,2012,2,Toyota,Corolla,Sedan,automatic,CA,Silver,Gray,44.0,55665.0,9675,10500,$10k-$15k,5yfbu4ee5cp045583
+2014-12-16 12:30:00,2014-12,2003,11,Cadillac,Cts,Sedan,Unknown,CA,Burgundy,Unknown,,165861.0,2050,1900,Under $5k,1g6dm57n930150250
+2014-12-16 12:30:00,2014-12,2011,3,Mercedes-Benz,M-Class,SUV,automatic,CA,Black,Black,45.0,41511.0,26300,26750,$20k+,4jgbb8gb3ba629740
+2014-12-16 12:30:00,2014-12,2005,9,Ford,Mustang,Coupe,manual,CA,Red,Unknown,,104406.0,7100,10100,$10k-$15k,1zvft82h855148097
+2014-12-16 12:30:00,2014-12,2012,2,Chrysler,200,Sedan,automatic,CA,Black,Black,34.0,64265.0,8325,8100,$5k-$10k,1c3ccbab8cn317472
+2014-12-16 12:30:00,2014-12,2006,8,Land Rover,Range,Unknown,automatic,CA,Black,Beige,24.0,36016.0,21100,23000,$20k+,salmf134x6a204756
+2014-12-16 12:30:00,2014-12,2011,3,Mazda,Mazda3,Hatchback,automatic,CA,Gray,Black,31.0,39729.0,11200,11500,$10k-$15k,jm1bl1k6xb1388438
+2014-12-16 12:30:00,2014-12,2007,7,BMW,5 Series,Sedan,automatic,CA,Black,Beige,33.0,100662.0,8325,7900,$5k-$10k,wbane535x7cy07224
+2014-12-16 12:30:00,2014-12,2013,1,Nissan,Sentra,Sedan,Unknown,CA,White,Gray,36.0,44428.0,11000,11000,$10k-$15k,3n1ab7ap0dl724057
+2014-12-16 12:30:00,2014-12,2014,0,Kia,Optima,Sedan,automatic,CA,White,Gray,41.0,7492.0,15700,16700,$15k-$20k,5xxgm4a7xeg340493
+2014-12-16 12:30:00,2014-12,2011,3,Nissan,Sentra,Sedan,automatic,CA,White,Gray,36.0,39958.0,9250,10750,$10k-$15k,3n1ab6ap5bl725745
+2014-12-16 12:30:00,2014-12,2003,11,Nissan,Altima,Sedan,Unknown,CA,Gray,Unknown,,144349.0,2125,3500,Under $5k,1n4bl11d63c325283
+2014-12-16 12:30:00,2014-12,2012,2,Nissan,Maxima,Sedan,automatic,CA,Unknown,Black,31.0,55684.0,14500,16500,$15k-$20k,1n4aa5ap2cc808904
+2014-12-16 12:30:00,2014-12,2001,13,Volkswagen,Golf,Hatchback,automatic,CA,Silver,Black,2.0,93095.0,2100,2500,Under $5k,9bwgs61j814080120
+2014-12-16 12:30:00,2014-12,2014,0,Kia,Rio,Sedan,automatic,CA,Black,Gray,35.0,16290.0,11450,11800,$10k-$15k,knadm4a37e6374919
+2014-12-16 12:30:00,2014-12,2014,0,Mazda,Mx-5 Miata,Convertible,manual,CA,Black,Black,48.0,7449.0,21100,20500,$20k+,jm1nc2lf1e0235183
+2014-12-16 12:30:00,2014-12,2012,2,Kia,Optima,Sedan,automatic,CA,Gray,Black,46.0,42315.0,17150,18250,$15k-$20k,5xxgr4a63cg001290
+2014-12-16 12:30:00,2014-12,2014,0,Mazda,Mazda6,Sedan,automatic,CA,White,Black,49.0,7014.0,18250,18000,$15k-$20k,jm1gj1u61e1156601
+2014-12-16 12:30:00,2014-12,2014,0,Mazda,Mazda6,Sedan,automatic,CA,White,Black,41.0,15364.0,18950,19000,$15k-$20k,jm1gj1t67e1146883
+2014-12-16 12:30:00,2014-12,2014,0,Kia,Soul,Wagon,automatic,CA,Yellow,Black,49.0,11284.0,14200,15200,$15k-$20k,kndjp3a55e7075996
+2014-12-16 12:30:00,2014-12,2008,6,Honda,Accord,Sedan,automatic,CA,Silver,Gray,32.0,131759.0,7750,8300,$5k-$10k,1hgcp36728a062537
+2014-12-16 12:30:00,2014-12,2012,2,Dodge,Avenger,Sedan,automatic,CA,Gray,Black,35.0,65600.0,7875,8300,$5k-$10k,1c3cdzab3cn322875
+2014-12-16 12:30:00,2014-12,2006,8,Chevrolet,Impala,Sedan,automatic,CA,Gray,Gray,19.0,120425.0,3400,1100,Under $5k,2g1wt58k469213917
+2014-12-16 12:30:00,2014-12,2014,0,Kia,Soul,Wagon,automatic,CA,Beige,Black,5.0,12506.0,14150,15100,$15k-$20k,kndjp3a54e7076508
+2014-12-16 12:30:00,2014-12,2014,0,Mazda,Cx-5,SUV,automatic,CA,Gray,Black,42.0,10106.0,24400,24000,$20k+,jm3ke2dy4e0405203
+2014-12-16 12:30:00,2014-12,2014,0,Kia,Sportage,SUV,automatic,CA,Silver,Gray,46.0,16422.0,16250,16800,$15k-$20k,kndpb3ac5e7561019
+2014-12-16 12:30:00,2014-12,2011,3,Mazda,Cx-7,SUV,Unknown,CA,Gray,Black,32.0,55702.0,10500,10700,$10k-$15k,jm3er2am4b0400131
+2014-12-16 12:30:00,2014-12,2013,1,Mazda,Mazda5,Minivan,automatic,CA,White,Beige,45.0,7787.0,14200,14000,$10k-$15k,jm1cw2bl6d0159321
+2014-12-16 12:30:00,2014-12,2008,6,BMW,750I,Unknown,automatic,CA,White,Black,27.0,99010.0,14450,12800,$10k-$15k,wbahl83598dt13629
+2014-12-16 12:30:00,2014-12,2003,11,Nissan,Altima,Sedan,automatic,CA,Green,Beige,19.0,117903.0,2425,2900,Under $5k,1n4al11dx3c321930
+2014-12-16 12:30:00,2014-12,2012,2,Chevrolet,Malibu,Sedan,automatic,CA,Silver,Black,41.0,60662.0,9475,9600,$5k-$10k,1g1zc5e09cf392717
+2014-12-16 12:30:00,2014-12,2013,1,Hyundai,Sonata,Sedan,automatic,CA,Blue,Gray,33.0,37499.0,12050,12400,$10k-$15k,5npeb4ac3dh734477
+2014-12-16 12:30:00,2014-12,2012,2,Nissan,Sentra,Sedan,Unknown,CA,Red,Unknown,,54911.0,8450,8200,$5k-$10k,3n1ab6ap7cl660012
+2014-12-16 12:30:00,2014-12,2011,3,Ford,Escape Hybrid,SUV,automatic,CA,Black,Beige,41.0,40204.0,16600,20250,$20k+,1fmcu4k36bkc04773
+2014-12-16 13:00:00,2014-12,2013,1,Ford,Transit Connect,Minivan,automatic,CA,Blue,Gray,1.0,20206.0,16600,8200,$5k-$10k,nm0ls7bn3dt174204
+2014-12-16 13:00:00,2014-12,2014,0,Toyota,Corolla,Sedan,automatic,CA,Gray,Black,,18267.0,13450,4250,Under $5k,5yfburhe5ep094827
+2014-12-16 13:00:00,2014-12,2007,7,Toyota,Corolla,Sedan,automatic,CA,Gold,Beige,,92484.0,5850,3000,Under $5k,1nxbr32e97z889744
+2014-12-16 13:00:00,2014-12,2015,-1,Hyundai,Sonata,Sedan,automatic,CA,Silver,Gray,,9281.0,15150,8500,$5k-$10k,5npe24af4fh038482
+2014-12-16 13:00:00,2014-12,2014,0,Chevrolet,Camaro,Coupe,automatic,CA,Black,Black,,11204.0,21900,10250,$10k-$15k,2g1fb1e34e9292660
+2014-12-17 00:00:00,2014-12,2009,5,Ford,F-150,Supercrew,automatic,TX,Brown,Beige,27.0,137200.0,14350,12100,$10k-$15k,1ftpw12v69fa05791
+2014-12-17 00:00:00,2014-12,2006,8,Honda,Odyssey,Minivan,automatic,TX,White,Tan,,119091.0,5050,6500,$5k-$10k,5fnrl38426b407755
+2014-12-17 00:00:00,2014-12,2005,9,Ford,Escape,SUV,automatic,FL,Gray,Gray,,117796.0,4350,5300,$5k-$10k,1fmcu04165kc11733
+2014-12-17 00:00:00,2014-12,2012,2,BMW,3 Series,Sedan,automatic,CA,Gray,Unknown,,57117.0,22400,17500,$15k-$20k,wba3a5c50cfj88662
+2014-12-17 09:00:00,2014-12,2005,9,Ford,Taurus,Sedan,automatic,NY,Beige,Unknown,,112514.0,2025,700,Under $5k,1fahp53255a199322
+2014-12-17 09:00:00,2014-12,2003,11,Volkswagen,Jetta,Sedan,automatic,NY,Gray,Unknown,,109780.0,2050,1150,Under $5k,3vwrk69m43m127102
+2014-12-17 09:00:00,2014-12,2008,6,Toyota,Sequoia,SUV,automatic,NJ,White,Unknown,,109744.0,16500,17500,$15k-$20k,5tdzy68a28s013373
+2014-12-17 09:00:00,2014-12,2007,7,Saturn,Aura,Sedan,automatic,NY,Silver,Unknown,,159593.0,2350,1500,Under $5k,1g8zs57n27f180941
+2014-12-17 09:00:00,2014-12,2003,11,Jeep,Grand Cherokee,SUV,automatic,NY,Silver,Unknown,,171932.0,1800,1500,Under $5k,1j4gw48n63c513836
+2014-12-17 09:00:00,2014-12,2012,2,Jeep,Liberty,SUV,automatic,PA,White,Black,4.0,34698.0,14450,15300,$15k-$20k,1c4pjmak7cw153575
+2014-12-17 09:00:00,2014-12,2009,5,Subaru,Forester,SUV,manual,NY,White,Unknown,,65556.0,11350,9400,$5k-$10k,jf2sh63659g713163
+2014-12-17 09:15:00,2014-12,2012,2,Chevrolet,Traverse,SUV,automatic,TX,Black,Unknown,,72006.0,13250,13900,$10k-$15k,1gnkrged7cj167190
+2014-12-17 09:20:00,2014-12,2012,2,Ford,Fusion,Sedan,automatic,NY,Black,Black,38.0,37459.0,11100,10500,$10k-$15k,3fahp0hg9cr295481
+2014-12-17 09:20:00,2014-12,2013,1,Ford,Edge,SUV,automatic,NY,Brown,Black,5.0,80638.0,17200,14700,$10k-$15k,2fmdk3jc2dbb59009
+2014-12-17 09:30:00,2014-12,2006,8,Nissan,Murano,SUV,automatic,NJ,Gray,Unknown,,82638.0,7200,7200,$5k-$10k,jn8az08w16w551759
+2014-12-17 09:30:00,2014-12,2013,1,Kia,Sorento,SUV,Unknown,NJ,Gray,Unknown,,23389.0,15100,15600,$15k-$20k,5xykt3a17dg378454
+2014-12-17 09:30:00,2014-12,2003,11,BMW,X5,SUV,automatic,NJ,Gray,Unknown,,147265.0,4200,3100,Under $5k,5uxfa53573lv99850
+2014-12-17 09:30:00,2014-12,2011,3,Ford,F-150,Supercrew,Unknown,NJ,White,Unknown,,46628.0,26700,29000,$20k+,1ftfw1ef6bfb19960
+2014-12-17 09:30:00,2014-12,2013,1,Toyota,Tacoma,Double Cab,Unknown,NJ,Black,Unknown,,17649.0,27800,27800,$20k+,3tmmu4fn1dm051624
+2014-12-17 09:30:00,2014-12,2005,9,Honda,Pilot,Unknown,automatic,NJ,Black,Unknown,,123112.0,6325,5500,$5k-$10k,5fnyf18505b004291
+2014-12-17 09:30:00,2014-12,2005,9,Acura,Tl,Sedan,automatic,NJ,Gray,Unknown,,154102.0,5100,4850,Under $5k,19uua66275a011025
+2014-12-17 09:30:00,2014-12,2009,5,Nissan,Rogue,SUV,Unknown,NJ,Black,Unknown,,93864.0,7575,6850,$5k-$10k,jn8as58v29w164523
+2014-12-17 09:30:00,2014-12,2013,1,Scion,Fr-S,Coupe,manual,NJ,Gray,Black,19.0,28523.0,17550,13300,$10k-$15k,jf1znaa1xd1725570
+2014-12-17 09:30:00,2014-12,2006,8,Mazda,Tribute,Unknown,automatic,NJ,Black,Unknown,,129116.0,2775,4400,Under $5k,4f2yz94126km24261
+2014-12-17 09:30:00,2014-12,2012,2,Honda,Odyssey,Minivan,Unknown,NJ,Black,Unknown,,30276.0,18050,18300,$15k-$20k,5fnrl5h42cb037060
+2014-12-17 09:30:00,2014-12,2002,12,Toyota,Highlander,SUV,Unknown,NJ,Green,Unknown,,156361.0,5075,4300,Under $5k,jtehf21a520082973
+2014-12-17 09:30:00,2014-12,2005,9,Buick,Terraza,Minivan,automatic,NY,Green,Unknown,,170097.0,2700,1400,Under $5k,5gadv33l35d272084
+2014-12-17 09:30:00,2014-12,2005,9,Saab,9-5,Sedan,automatic,NJ,Blue,Unknown,,81436.0,2900,2500,Under $5k,ys3ed49a753501477
+2014-12-17 09:30:00,2014-12,2002,12,Chrysler,Town And Country,Minivan,automatic,NJ,Silver,Unknown,,87929.0,2850,1500,Under $5k,2c8gp64l72r516560
+2014-12-17 09:30:00,2014-12,2006,8,Audi,A3,Wagon,automatic,NJ,Gray,Unknown,,192280.0,3350,3700,Under $5k,waukd98p76a169242
+2014-12-17 09:30:00,2014-12,2008,6,Kia,Sorento,SUV,Unknown,FL,Blue,Unknown,,89347.0,5125,7300,$5k-$10k,kndjd735385842516
+2014-12-17 09:30:00,2014-12,2004,10,Volkswagen,Jetta,Sedan,Unknown,NJ,Unknown,Unknown,,116868.0,1675,2100,Under $5k,3vwsk69m04m011785
+2014-12-17 09:30:00,2014-12,2003,11,Lexus,Gx,Unknown,automatic,NJ,Gray,Unknown,,142339.0,10050,9700,$5k-$10k,jtjbt20x030017973
+2014-12-17 09:30:00,2014-12,2009,5,Mazda,Mazda3,Sedan,Unknown,NJ,Gray,Black,19.0,82961.0,5800,4500,Under $5k,jm1bk32g191211701
+2014-12-17 09:30:00,2014-12,2012,2,Volkswagen,Jetta,Sedan,automatic,FL,Gray,Black,25.0,43164.0,11850,11800,$10k-$15k,3vwlx7aj0cm323052
+2014-12-17 09:30:00,2014-12,2006,8,GMC,Yukon,SUV,automatic,NJ,White,Unknown,,120754.0,10200,10200,$10k-$15k,1gkek63u06j140204
+2014-12-17 09:30:00,2014-12,2003,11,Ford,Windstar,Minivan,automatic,NY,Beige,Unknown,,118538.0,1975,1950,Under $5k,2fmda58483ba73165
+2014-12-17 09:30:00,2014-12,2001,13,Mercedes-Benz,S-Class,Sedan,Unknown,NJ,Black,Unknown,,142595.0,3750,2800,Under $5k,wdbng70j91a165445
+2014-12-17 09:30:00,2014-12,2006,8,Ford,Five Hundred,Sedan,automatic,NJ,Green,Unknown,,100489.0,4775,4700,Under $5k,1fahp28176g166139
+2014-12-17 09:30:00,2014-12,2012,2,Ford,Explorer,SUV,automatic,PA,Brown,Black,37.0,85237.0,18100,18350,$15k-$20k,1fmhk8d84cga68630
+2014-12-17 09:30:00,2014-12,2011,3,Chevrolet,Impala,Sedan,automatic,PA,Black,Unknown,,63643.0,7950,9200,$5k-$10k,2g1wg5ek1b1330484
+2014-12-17 09:35:00,2014-12,2008,6,Kia,Sorento,SUV,automatic,FL,Burgundy,Tan,,86456.0,5225,6500,$5k-$10k,kndjd735585808674
+2014-12-17 09:35:00,2014-12,2007,7,Toyota,Fj Cruiser,SUV,automatic,FL,Black,Black,,136849.0,12450,13100,$10k-$15k,jtebu11f070010331
+2014-12-17 09:35:00,2014-12,2008,6,Kia,Sportage,SUV,automatic,FL,Silver,Gray,,89806.0,5100,6500,$5k-$10k,kndjf724887539691
+2014-12-17 10:00:00,2014-12,2006,8,Chevrolet,Avalanche,Crew Cab,automatic,TX,Silver,Unknown,,103741.0,10200,9500,$5k-$10k,3gnek12z16g138417
+2014-12-17 10:00:00,2014-12,2011,3,Jeep,Wrangler,SUV,automatic,TX,Black,Unknown,,40854.0,28000,29300,$20k+,1j4ba6h11bl638324
+2014-12-17 10:00:00,2014-12,2005,9,Ford,Mustang,Coupe,automatic,WI,White,Black,,156899.0,3925,3600,Under $5k,1zvht80n055101468
+2014-12-17 10:00:00,2014-12,2011,3,BMW,3 Series,Sedan,automatic,WI,White,Beige,34.0,20666.0,21500,21000,$20k+,wbapk5g52bnn78949
+2014-12-17 10:00:00,2014-12,2009,5,Chevrolet,Impala,Sedan,automatic,WI,Gray,Gray,,100479.0,5925,6500,$5k-$10k,2g1wt57k891137736
+2014-12-17 10:00:00,2014-12,2004,10,Ford,Explorer,SUV,automatic,WI,Silver,Gray,,130149.0,2425,4100,Under $5k,1fmzu73k24za89505
+2014-12-17 10:00:00,2014-12,2012,2,Toyota,Highlander,SUV,automatic,WI,Gray,Gray,,41944.0,22300,20400,$20k+,5tdbk3eh1cs101746
+2014-12-17 10:00:00,2014-12,2012,2,BMW,X3,SUV,automatic,WI,White,Black,44.0,26226.0,32000,29700,$20k+,5uxwx7c56cl736495
+2014-12-17 10:00:00,2014-12,2007,7,Toyota,Camry,Sedan,automatic,WI,Black,Gray,,115836.0,7700,8500,$5k-$10k,4t1be46k57u596585
+2014-12-17 10:00:00,2014-12,2008,6,Saturn,Outlook,SUV,automatic,TX,Blue,Tan,28.0,110462.0,7750,7600,$5k-$10k,5gzer13768j138334
+2014-12-17 10:00:00,2014-12,2007,7,Nissan,Altima,Sedan,automatic,TX,Black,Gray,,112869.0,5200,3700,Under $5k,1n4al21e87c202083
+2014-12-17 10:00:00,2014-12,2008,6,Land Rover,Range Rover Sport,SUV,automatic,WI,Blue,Tan,36.0,107687.0,16850,16200,$15k-$20k,salsk25418a145783
+2014-12-17 10:00:00,2014-12,2005,9,Chevrolet,Suburban,SUV,automatic,TX,Silver,Unknown,,134850.0,6000,3900,Under $5k,3gnec16z25g251508
+2014-12-17 10:00:00,2014-12,1993,21,Chevrolet,Caprice,Sedan,automatic,WI,Blue,Gray,,260283.0,450,900,Under $5k,1g1bl53e0pw114004
+2014-12-17 10:00:00,2014-12,2012,2,Lexus,Ct 200H,Hatchback,automatic,WI,Black,Black,2.0,31193.0,20300,18600,$15k-$20k,jthkd5bh7c2064332
+2014-12-17 10:00:00,2014-12,2008,6,Mercedes-Benz,E-Class,Sedan,automatic,TX,Burgundy,Tan,35.0,108298.0,11800,9725,$5k-$10k,wdbuf87x18b326695
+2014-12-17 10:00:00,2014-12,2012,2,Lincoln,Mkz,Sedan,automatic,TN,Silver,Black,22.0,23324.0,15950,13000,$10k-$15k,3lnhl2jc8cr803721
+2014-12-17 10:20:00,2014-12,2007,7,Honda,Civic,Coupe,automatic,TX,Gray,Gray,,155835.0,3950,5200,$5k-$10k,2hgfg126x7h559043
+2014-12-17 10:20:00,2014-12,2012,2,Ford,Fusion,Sedan,automatic,TX,Black,Black,,67750.0,9650,10500,$10k-$15k,3fahp0jgxcr419509
+2014-12-17 10:20:00,2014-12,2008,6,GMC,Acadia,SUV,automatic,TX,Blue,Gray,,71748.0,12700,14000,$10k-$15k,1gker23758j201323
+2014-12-17 10:20:00,2014-12,2006,8,Chevrolet,Avalanche,Crew Cab,automatic,TX,Burgundy,Tan,,74677.0,9250,12600,$10k-$15k,3gnec12z36g207461
+2014-12-17 10:20:00,2014-12,2014,0,Subaru,Impreza,Sedan,automatic,TX,Gray,Black,25.0,9055.0,16100,14000,$10k-$15k,jf1gjaa65eh019548
+2014-12-17 10:20:00,2014-12,2013,1,Dodge,Charger,Sedan,automatic,TX,Black,Black,,24956.0,21400,22500,$20k+,2c3cdxct5dh660475
+2014-12-17 10:20:00,2014-12,2011,3,Ford,Expedition,SUV,automatic,TX,Brown,Tan,,99975.0,16100,15600,$15k-$20k,1fmju1h5xbef15135
+2014-12-17 10:30:00,2014-12,2003,11,Saturn,Ion,Sedan,automatic,MN,Blue,Gray,,114270.0,1925,2500,Under $5k,1g8aj52f93z131809
+2014-12-17 10:30:00,2014-12,2014,0,Dodge,Grand Caravan,Minivan,automatic,MO,Red,Black,43.0,45399.0,15300,16000,$15k-$20k,2c4rdgcg9er183943
+2014-12-17 10:30:00,2014-12,2004,10,Ford,F-150,Supercab,automatic,MO,Blue,Unknown,,126641.0,7100,7100,$5k-$10k,1ftpx14534na88167
+2014-12-17 10:30:00,2014-12,2003,11,Honda,Civic,Sedan,automatic,MN,Silver,Gray,,134912.0,2750,3400,Under $5k,1hges26743l011300
+2014-12-17 10:30:00,2014-12,2006,8,Mercedes-Benz,Clk-Class,Convertible,automatic,MO,Gray,Tan,27.0,56552.0,10850,12500,$10k-$15k,wdbtk56g56t069653
+2014-12-17 10:30:00,2014-12,2012,2,Chevrolet,Silverado 1500,Crew Cab,automatic,LA,Black,Black,,46641.0,22500,24600,$20k+,3gcpcse02cg126578
+2014-12-17 10:30:00,2014-12,2006,8,Chevrolet,Trailblazer,SUV,automatic,MO,Burgundy,Unknown,,134927.0,3725,3300,Under $5k,1gnds13s862154121
+2014-12-17 10:30:00,2014-12,2005,9,Nissan,Murano,SUV,automatic,MO,Gray,Unknown,,159090.0,4375,5000,$5k-$10k,jn8az08w05w429067
+2014-12-17 10:30:00,2014-12,2012,2,Nissan,Altima,Sedan,automatic,MO,White,Tan,28.0,71405.0,9325,8200,$5k-$10k,1n4al2ap4cc116877
+2014-12-17 10:30:00,2014-12,2007,7,Chevrolet,Tahoe,SUV,automatic,MO,Red,Unknown,,108567.0,12150,10800,$10k-$15k,1gnfc13067j141315
+2014-12-17 10:30:00,2014-12,2004,10,Mercedes-Benz,C-Class,Sedan,automatic,MN,Black,Black,,115051.0,4200,2200,Under $5k,wdbrf81j04f518431
+2014-12-17 10:30:00,2014-12,2004,10,Chevrolet,Express Cargo,Van,automatic,MN,White,Gray,,209645.0,2700,1900,Under $5k,1gcgg25v841231271
+2014-12-17 10:30:00,2014-12,2006,8,Acura,Rsx,Hatchback,manual,MO,Black,Unknown,,112886.0,7200,7300,$5k-$10k,jh4dc53026s013569
+2014-12-17 10:30:00,2014-12,2003,11,Mercedes-Benz,S-Class,Sedan,automatic,MN,Silver,Black,,87955.0,6300,7100,$5k-$10k,wdbng84j63a361457
+2014-12-17 10:30:00,2014-12,2005,9,Toyota,Camry,Sedan,automatic,MN,Gray,Black,,182743.0,3650,3800,Under $5k,4t1be32k35u598249
+2014-12-17 10:30:00,2014-12,2008,6,Toyota,Fj Cruiser,SUV,Unknown,MN,Red,Unknown,,88109.0,16900,16500,$15k-$20k,jtebu11f480103063
+2014-12-17 10:30:00,2014-12,2013,1,Nissan,Maxima,Sedan,automatic,MO,Blue,Black,38.0,39709.0,14900,14500,$10k-$15k,1n4aa5ap3dc825504
+2014-12-17 10:30:00,2014-12,2009,5,Toyota,Camry,Sedan,automatic,MN,Gold,Gray,,174543.0,5675,6600,$5k-$10k,4t4be46k49r113791
+2014-12-17 10:30:00,2014-12,2012,2,Nissan,Altima,Sedan,automatic,MN,Silver,Black,,15908.0,13600,7500,$5k-$10k,1n4al2ap5cc123031
+2014-12-17 10:30:00,2014-12,2012,2,Nissan,Altima,Sedan,automatic,TN,Unknown,Black,36.0,49906.0,11400,11400,$10k-$15k,1n4al2ap0cn432474
+2014-12-17 10:30:00,2014-12,2013,1,Ford,F-150,Supercrew,automatic,TN,White,Gray,47.0,7472.0,25100,23000,$20k+,1ftfw1ct2dfb77429
+2014-12-17 11:00:00,2014-12,2006,8,Pontiac,G6,Sedan,automatic,LA,White,Beige,19.0,181936.0,2000,1500,Under $5k,1g2zg558564163361
+2014-12-17 11:00:00,2014-12,2005,9,Dodge,Ram Pickup 1500,Quad Cab,Unknown,CA,Silver,Gray,2.0,130571.0,5975,950,Under $5k,1d7ha18n95s357524
+2014-12-17 11:00:00,2014-12,1997,17,Ford,Explorer,Unknown,automatic,CA,White,Beige,1.0,195748.0,500,100,Under $5k,1fmdu35p5vza56513
+2014-12-17 11:00:00,2014-12,1999,15,Chevrolet,Suburban,Unknown,automatic,AZ,White,Unknown,,140278.0,2200,400,Under $5k,3gngk26j8xg163884
+2014-12-17 11:30:00,2014-12,1997,17,Toyota,Tercel,Coupe,automatic,CA,White,Tan,29.0,201819.0,600,450,Under $5k,jt2ac52l8v0237268
+2014-12-17 11:30:00,2014-12,2007,7,Honda,Cr-V,SUV,automatic,UT,Black,Unknown,,116233.0,9850,9300,$5k-$10k,jhlre48787c019621
+2014-12-17 11:30:00,2014-12,2010,4,Jeep,Wrangler,SUV,automatic,UT,Black,Gray,29.0,69096.0,19050,19000,$15k-$20k,1j4ba3h10al185519
+2014-12-17 11:30:00,2014-12,2001,13,Mercedes-Benz,M-Class,SUV,automatic,CA,White,Beige,2.0,184421.0,2125,1400,Under $5k,4jgab54e31a247988
+2014-12-17 11:30:00,2014-12,2001,13,Toyota,4Runner,SUV,automatic,CA,Gray,Gray,33.0,77169.0,5250,9700,$5k-$10k,jt3gn86r210181659
+2014-12-17 11:30:00,2014-12,2010,4,Mazda,Cx-9,SUV,automatic,UT,White,Unknown,,80863.0,13450,11900,$10k-$15k,jm3tb3mv7a0212322
+2014-12-17 11:30:00,2014-12,2003,11,Subaru,Outback,Wagon,automatic,UT,Green,Unknown,,147799.0,3275,4800,Under $5k,4s3bh806637632534
+2014-12-17 11:30:00,2014-12,2002,12,Volvo,S60,Sedan,automatic,CA,Silver,Beige,28.0,158723.0,1275,1300,Under $5k,yv1rs58dx22173340
+2014-12-17 11:45:00,2014-12,2005,9,Nissan,Pathfinder,SUV,automatic,CO,Black,Black,4.0,103687.0,5825,9000,$5k-$10k,5n1ar18w55c725829
+2014-12-17 11:45:00,2014-12,1999,15,Toyota,Camry,Sedan,automatic,CO,Silver,Tan,,261373.0,1125,900,Under $5k,jt2bf28k4x0228241
+2014-12-17 11:45:00,2014-12,2012,2,Toyota,Tundra,Crewmax Cab,automatic,CO,Silver,Gray,,37663.0,32600,31700,$20k+,5tfhy5f15cx248426
+2014-12-17 11:45:00,2014-12,2010,4,Ford,Fusion,Sedan,automatic,CO,Black,Black,,89741.0,6975,9200,$5k-$10k,3fahp0cg0ar217255
+2014-12-17 11:45:00,2014-12,2013,1,Ram,1500,Crew Cab,automatic,CO,Black,Gray,48.0,14587.0,27300,29300,$20k+,1c6rr7tt1ds701224
+2014-12-17 11:45:00,2014-12,2008,6,Subaru,Outback,Wagon,automatic,CO,Gold,Unknown,,120671.0,7925,7500,$5k-$10k,4s4bp62cx87328667
+2014-12-17 12:00:00,2014-12,2004,10,Acura,Mdx,SUV,automatic,CA,Silver,Black,39.0,288402.0,2375,3100,Under $5k,2hnyd18624h510013
+2014-12-17 12:00:00,2014-12,2013,1,Chevrolet,Malibu,Sedan,automatic,NJ,Blue,Black,,35329.0,13100,2000,Under $5k,1g11c5sa8du136933
+2014-12-17 12:00:00,2014-12,2001,13,GMC,Yukon Xl,SUV,automatic,CA,White,Tan,26.0,181181.0,2500,1600,Under $5k,1gkec16t11j303289
+2014-12-17 12:00:00,2014-12,2001,13,Lincoln,Town Car,Sedan,automatic,PA,Red,Unknown,,89697.0,2650,2300,Under $5k,1lnhm83w31y657878
+2014-12-17 12:05:00,2014-12,2003,11,Volvo,Xc90,SUV,automatic,CA,Black,Beige,19.0,208906.0,1175,1350,Under $5k,yv1cz91hx31005291
+2014-12-17 12:15:00,2014-12,2009,5,Audi,A3,Wagon,automatic,CA,Black,Black,28.0,78254.0,11800,14250,$10k-$15k,waukf78px9a124993
+2014-12-17 12:15:00,2014-12,2005,9,Audi,A8,Sedan,automatic,CA,Black,Brown,34.0,118813.0,6625,7000,$5k-$10k,wauml44ex5n010256
+2014-12-17 12:15:00,2014-12,2002,12,Toyota,Camry,Sedan,automatic,CA,Silver,Black,19.0,210125.0,2475,1500,Under $5k,4t1bf32k02u513182
+2014-12-17 12:15:00,2014-12,2004,10,Honda,Accord,Coupe,automatic,CA,Gray,Black,23.0,127091.0,4150,5200,$5k-$10k,1hgcm72644a026078
+2014-12-17 12:15:00,2014-12,2011,3,Audi,A4,Sedan,automatic,CA,Black,Black,28.0,26345.0,17550,17250,$15k-$20k,wauafafl7bn055560
+2014-12-17 12:15:00,2014-12,2008,6,Chevrolet,Colorado,Crew Cab,automatic,CA,White,Beige,19.0,84157.0,9300,11800,$10k-$15k,1gccs339388193096
+2014-12-17 12:15:00,2014-12,2003,11,BMW,5 Series,Sedan,automatic,CA,Green,Gray,,102358.0,4350,4800,Under $5k,wbadt63413ck35744
+2014-12-17 12:15:00,2014-12,2008,6,Mercedes-Benz,S-Class,Sedan,automatic,CA,Gray,Black,36.0,98270.0,20400,19800,$15k-$20k,wddng71x68a227727
+2014-12-17 12:15:00,2014-12,2008,6,Nissan,Versa,Hatchback,automatic,CA,Silver,Black,2.0,97624.0,3900,5000,$5k-$10k,3n1bc13e48l384959
+2014-12-17 12:15:00,2014-12,2009,5,Hyundai,Sonata,Sedan,automatic,CA,Silver,Gray,38.0,76096.0,6200,7100,$5k-$10k,5npet46c29h519363
+2014-12-17 12:15:00,2014-12,2005,9,Infiniti,G35,Coupe,automatic,CA,Gray,Black,36.0,80776.0,8700,11300,$10k-$15k,jnkcv54e35m426961
+2014-12-17 12:15:00,2014-12,2009,5,Mercedes-Benz,M-Class,SUV,automatic,CA,Black,Black,23.0,59751.0,19500,19000,$15k-$20k,4jgbb86e49a529958
+2014-12-17 12:15:00,2014-12,2005,9,Chrysler,300,Sedan,automatic,CA,Silver,Black,29.0,153096.0,3675,3275,Under $5k,2c3ja43r15h589215
+2014-12-17 12:15:00,2014-12,2005,9,Chevrolet,Avalanche,Crew Cab,automatic,CA,White,Gray,44.0,113330.0,7800,11600,$10k-$15k,3gnec12z25g143752
+2014-12-17 12:30:00,2014-12,2000,14,Lexus,Rx 300,SUV,automatic,CA,Silver,Gray,28.0,199982.0,3150,3300,Under $5k,jt6gf10u4y0075051
+2014-12-17 12:30:00,2014-12,2002,12,GMC,Envoy,SUV,Unknown,WA,Blue,Unknown,,182549.0,2350,500,Under $5k,1gkdt13s822175961
+2014-12-17 12:30:00,2014-12,2012,2,Lexus,Is 250,Sedan,automatic,CA,Brown,Beige,37.0,33997.0,21900,23500,$20k+,jthbf5c24c5160616
+2014-12-17 12:30:00,2014-12,2010,4,Honda,Cr-V,SUV,automatic,CA,Gray,Black,4.0,47337.0,14850,16000,$15k-$20k,jhlre3h75ac004737
+2014-12-17 12:30:00,2014-12,2007,7,Audi,A8,Sedan,automatic,CA,Silver,Gray,27.0,97059.0,12650,12500,$10k-$15k,waulv44e27n015153
+2014-12-17 12:30:00,2014-12,2002,12,Mercedes-Benz,C-Class,Wagon,automatic,CA,Black,Unknown,,174327.0,1500,700,Under $5k,wdbrh64j92f161354
+2014-12-17 12:30:00,2014-12,2013,1,Toyota,Corolla,Sedan,automatic,CA,Orange,Black,47.0,19836.0,13500,14100,$10k-$15k,2t1bu4ee4dc089995
+2014-12-17 12:30:00,2014-12,2006,8,Nissan,Frontier,Crew Cab,manual,WA,Burgundy,Brown,,91100.0,9300,9000,$5k-$10k,1n6ad07u26c467524
+2014-12-17 12:30:00,2014-12,2006,8,Toyota,Camry,Sedan,automatic,CA,Black,Beige,,70250.0,6775,6500,$5k-$10k,jtdbe32k063047983
+2014-12-17 12:30:00,2014-12,2007,7,Mitsubishi,Eclipse,Hatchback,automatic,CA,Gray,Black,27.0,98131.0,4725,4800,Under $5k,4a3ak24f27e022097
+2014-12-17 12:30:00,2014-12,2008,6,GMC,Yukon Xl,SUV,automatic,CA,Black,Black,29.0,136703.0,14050,13400,$10k-$15k,1gkfk66858j146635
+2014-12-17 12:30:00,2014-12,2008,6,Land Rover,Range Rover Sport,SUV,automatic,CA,Gray,Tan,21.0,141574.0,14050,13800,$10k-$15k,salsk25478a182059
+2014-12-17 12:30:00,2014-12,2013,1,Mini,Cooper Clubman,Hatchback,automatic,CA,White,Black,38.0,36764.0,13500,14000,$10k-$15k,wmwzf3c50dt489905
+2014-12-17 12:30:00,2014-12,2010,4,Chevrolet,Aveo,Sedan,automatic,CA,Red,Black,37.0,55666.0,5150,5900,$5k-$10k,kl1td5de3ab111157
+2014-12-17 12:30:00,2014-12,2013,1,Kia,Optima,Sedan,automatic,CA,Silver,Gray,37.0,35707.0,12900,13300,$10k-$15k,5xxgm4a7xdg214617
+2014-12-17 12:30:00,2014-12,2007,7,Toyota,Highlander,SUV,automatic,CA,Blue,Beige,2.0,133013.0,6275,5900,$5k-$10k,jtehd21a870046790
+2014-12-17 12:30:00,2014-12,2013,1,Kia,Rio,Sedan,automatic,CA,Silver,Black,28.0,31406.0,9775,8900,$5k-$10k,knadm4a3xd6124671
+2014-12-17 12:30:00,2014-12,2006,8,Infiniti,G35,Coupe,manual,CA,Black,Unknown,,82490.0,10950,14000,$10k-$15k,jnkcv54e26m718893
+2014-12-17 12:30:00,2014-12,2008,6,BMW,X3,SUV,automatic,CA,Gray,Unknown,,102221.0,10500,8800,$5k-$10k,wbxpc93488wj05650
+2014-12-17 12:30:00,2014-12,2001,13,Honda,Civic,Coupe,manual,CA,Silver,Unknown,,202541.0,1025,1600,Under $5k,1hgem21961l116467
+2014-12-17 12:30:00,2014-12,2004,10,Toyota,Sienna,Minivan,automatic,CA,Gray,Gray,35.0,65294.0,8150,13500,$10k-$15k,5tdba22c54s009255
+2014-12-17 12:30:00,2014-12,2008,6,Infiniti,Qx56,SUV,automatic,CA,Black,Unknown,,143754.0,11650,12100,$10k-$15k,5n3aa08d18n906037
+2014-12-17 12:30:00,2014-12,2006,8,Toyota,Sienna,Minivan,automatic,CA,Gold,Unknown,,109745.0,7475,8600,$5k-$10k,5tdza22c16s516185
+2014-12-17 12:30:00,2014-12,2004,10,Volkswagen,Phaeton,Sedan,automatic,CA,Silver,Gray,35.0,133597.0,4500,4600,Under $5k,wvwaf63d148007986
+2014-12-17 12:30:00,2014-12,2013,1,Scion,Tc,Hatchback,manual,CA,Gray,Black,,19584.0,13800,14400,$10k-$15k,jtkjf5c75d3056716
+2014-12-17 12:30:00,2014-12,2006,8,Mercedes-Benz,C-Class,Sedan,automatic,CA,White,Unknown,,125249.0,4925,5600,$5k-$10k,wdbrf52h76a909344
+2014-12-17 12:30:00,2014-12,2004,10,GMC,Envoy,SUV,automatic,CA,Gray,Unknown,,126604.0,3875,5000,$5k-$10k,1gkdt13s842432278
+2014-12-17 12:30:00,2014-12,2003,11,Lincoln,Navigator,SUV,automatic,CA,Silver,Beige,24.0,118847.0,3825,3150,Under $5k,5lmfu28r83lj33792
+2014-12-17 12:30:00,2014-12,2008,6,Pontiac,G6,Sedan,automatic,CA,White,Black,37.0,96070.0,6900,6000,$5k-$10k,1g2zm577384203744
+2014-12-17 12:30:00,2014-12,2000,14,Lexus,Rx 300,SUV,Unknown,CA,White,Tan,27.0,97223.0,4025,5700,$5k-$10k,jt6hf10u5y0163062
+2014-12-17 12:30:00,2014-12,2000,14,Volkswagen,New Beetle,Hatchback,automatic,CA,Black,Gray,19.0,120955.0,1800,1500,Under $5k,3vwdd21c8ym459020
+2014-12-17 12:30:00,2014-12,2004,10,Honda,Civic,Coupe,manual,CA,Blue,Unknown,,138235.0,3475,2100,Under $5k,1hgem21904l016448
+2014-12-17 12:30:00,2014-12,2005,9,Toyota,Sienna,Minivan,automatic,CA,Gold,Gray,32.0,124454.0,6800,9100,$5k-$10k,5tdza22c15s327809
+2014-12-17 12:30:00,2014-12,2005,9,Lincoln,Navigator,SUV,Unknown,CA,White,Beige,38.0,109035.0,6875,8100,$5k-$10k,5lmfu27555lj17471
+2014-12-17 12:30:00,2014-12,2008,6,Dodge,Avenger,Sedan,automatic,CA,White,Beige,27.0,73252.0,5125,3800,Under $5k,1b3lc46k68n575773
+2014-12-17 12:30:00,2014-12,2005,9,Volvo,Xc70,Wagon,automatic,CA,Silver,Unknown,,95290.0,5975,4000,Under $5k,yv1sz592x51194886
+2014-12-17 12:30:00,2014-12,2007,7,Mercedes-Benz,Gl-Class,SUV,automatic,CA,Black,Black,27.0,97702.0,14700,12500,$10k-$15k,4jgbf71e27a142120
+2014-12-17 12:30:00,2014-12,2004,10,GMC,Yukon,SUV,automatic,CA,Gold,Unknown,,165138.0,4975,4500,Under $5k,1gkek63u74j211802
+2014-12-17 12:30:00,2014-12,2007,7,Nissan,Sentra,Sedan,automatic,CA,Blue,Tan,28.0,59562.0,4725,5100,$5k-$10k,3n1ab61e57l640037
+2014-12-17 12:30:00,2014-12,2010,4,Volkswagen,New Beetle,Hatchback,automatic,CA,White,Tan,31.0,65937.0,7300,7100,$5k-$10k,3vwrg3ag5am018568
+2014-12-17 12:30:00,2014-12,2006,8,Nissan,Murano,SUV,automatic,CA,Silver,Unknown,,133084.0,5975,5900,$5k-$10k,jn8az08t56w421327
+2014-12-17 12:30:00,2014-12,2014,0,Volkswagen,Jetta,Sedan,automatic,CA,Silver,Unknown,44.0,8330.0,12300,13750,$10k-$15k,3vw2k7aj6em228301
+2014-12-17 12:30:00,2014-12,2003,11,Dodge,Durango,SUV,automatic,CA,White,Gray,2.0,106348.0,2425,2100,Under $5k,1d4hs48n53f596604
+2014-12-17 12:30:00,2014-12,2005,9,Chevrolet,Silverado 1500,Crew Cab,automatic,CA,Black,Gray,2.0,110996.0,8575,8000,$5k-$10k,2gcec13t151379935
+2014-12-17 12:30:00,2014-12,2013,1,Ford,Escape,SUV,automatic,CA,Black,Black,44.0,70495.0,12200,11900,$10k-$15k,1fmcu0g90dua54740
+2014-12-17 12:30:00,2014-12,2013,1,Nissan,Altima,Sedan,automatic,CA,Black,Black,3.0,24185.0,14500,12900,$10k-$15k,1n4al3ap9dn403384
+2014-12-17 12:30:00,2014-12,2007,7,Ford,F-150,Supercrew,automatic,CA,Brown,Brown,19.0,123424.0,12800,11400,$10k-$15k,1ftpw14v47kd19568
+2014-12-17 12:30:00,2014-12,2007,7,Mitsubishi,Outlander,SUV,automatic,CA,White,Unknown,,123980.0,6800,6600,$5k-$10k,ja4mt41x67z020359
+2014-12-17 12:30:00,2014-12,2011,3,Infiniti,G Sedan,G Sedan,automatic,CA,Gray,Black,38.0,80986.0,14450,14300,$10k-$15k,jn1dv6ap5bm600951
+2014-12-17 12:30:00,2014-12,2008,6,Ford,F-150,Supercrew,automatic,CA,Silver,Unknown,,182167.0,7800,8100,$5k-$10k,1ftpw14508fa06544
+2014-12-17 12:30:00,2014-12,2012,2,Lexus,Rx 350,SUV,automatic,CA,Gray,Gray,42.0,35965.0,27400,27500,$20k+,2t2zk1ba5cc069236
+2014-12-17 12:30:00,2014-12,2014,0,Toyota,Camry,Sedan,automatic,CA,Gray,Gray,37.0,17922.0,15650,16300,$15k-$20k,4t1bf1fk4eu400452
+2014-12-17 12:30:00,2014-12,2003,11,Honda,Accord,Coupe,automatic,CA,Black,Black,32.0,108352.0,3750,4500,Under $5k,1hgcm82753a018505
+2014-12-17 12:30:00,2014-12,2005,9,Hyundai,Santa Fe,SUV,automatic,CA,Silver,Gray,42.0,77116.0,4700,6750,$5k-$10k,km8sc13e85u957064
+2014-12-17 12:30:00,2014-12,2014,0,Chevrolet,Cruze,Sedan,automatic,CA,Black,Black,41.0,37938.0,12950,13700,$10k-$15k,1g1pe5sb5e7115504
+2014-12-17 12:30:00,2014-12,2012,2,Volkswagen,Cc,Sedan,automatic,CA,Black,Black,37.0,26245.0,16550,16500,$15k-$20k,wvwhp7an0ce531482
+2014-12-17 12:30:00,2014-12,1999,15,Lexus,Es 300,Sedan,automatic,CA,Gold,Beige,35.0,137187.0,1975,3300,Under $5k,jt8bf28g4x0203633
+2014-12-17 12:30:00,2014-12,2000,14,Honda,Accord,Sedan,automatic,CA,Green,Beige,2.0,28884.0,3200,1700,Under $5k,1hgcg1656ya019581
+2014-12-17 12:30:00,2014-12,2010,4,Nissan,Murano,SUV,automatic,CA,Burgundy,Black,35.0,40051.0,16550,12500,$10k-$15k,jn8az1mu5aw016565
+2014-12-17 12:30:00,2014-12,2004,10,Chrysler,300M,Sedan,automatic,CA,Black,Unknown,,114345.0,2150,2200,Under $5k,2c3he66g44h698257
+2014-12-17 12:30:00,2014-12,2009,5,Chevrolet,Aveo,Sedan,automatic,CA,Red,Gray,34.0,76092.0,3700,3900,Under $5k,kl1tg56e19b386283
+2014-12-17 12:30:00,2014-12,2003,11,Ford,F-350 Super Duty,Crew Cab,Unknown,CA,Red,Black,29.0,184165.0,11250,8100,$5k-$10k,1ftsw31f63ea42787
+2014-12-17 12:30:00,2014-12,2005,9,Ford,Explorer,SUV,automatic,CA,Silver,Unknown,,188976.0,1650,1600,Under $5k,1fmdu73e35za61086
+2014-12-17 12:30:00,2014-12,2003,11,Toyota,Highlander,SUV,automatic,CA,Black,Unknown,,176163.0,5200,5100,$5k-$10k,jtegf21a530115242
+2014-12-17 12:30:00,2014-12,2010,4,Toyota,Camry,Sedan,automatic,CA,Black,Gray,33.0,85414.0,8825,9400,$5k-$10k,4t4bf3ekxar079028
+2014-12-17 12:30:00,2014-12,2006,8,Subaru,Outback,Wagon,automatic,CA,Green,Beige,31.0,132697.0,5075,5300,$5k-$10k,4s4bp61c767350544
+2014-12-17 12:30:00,2014-12,2005,9,Ford,Mustang,Coupe,manual,CA,Brown,Gray,,83719.0,6125,6300,$5k-$10k,1zvft80n555141424
+2014-12-17 12:30:00,2014-12,2004,10,Honda,Odyssey,Minivan,automatic,CA,Silver,Unknown,,101210.0,2900,5300,$5k-$10k,5fnrl18674b142382
+2014-12-17 12:30:00,2014-12,2008,6,Chrysler,Sebring,Convertible,automatic,CA,Blue,Gray,,87630.0,4850,4300,Under $5k,1c3lc55r38n181459
+2014-12-17 12:30:00,2014-12,2010,4,Ford,E350,Unknown,automatic,CA,White,Gray,28.0,93282.0,11450,8250,$5k-$10k,1fdss3bl0ada72723
+2014-12-17 12:30:00,2014-12,2007,7,Honda,Civic,Sedan,automatic,CA,Silver,Blue,,148768.0,3800,4500,Under $5k,jhmfa36227s020328
+2014-12-17 12:30:00,2014-12,2010,4,Dodge,Avenger,Sedan,automatic,CA,Silver,Black,34.0,119058.0,4725,5200,$5k-$10k,1b3cc4fb1an131559
+2014-12-17 12:30:00,2014-12,2006,8,Dodge,Grand Caravan,Minivan,automatic,CA,Silver,Gray,23.0,95228.0,3425,3800,Under $5k,1d4gp24r46b691211
+2014-12-17 12:30:00,2014-12,1997,17,BMW,5 Series,Sedan,Unknown,CA,White,Unknown,,115007.0,1750,2400,Under $5k,wbadd6328vbw07312
+2014-12-17 12:30:00,2014-12,2011,3,Infiniti,G Sedan,G Sedan,automatic,CA,Gray,Black,37.0,25606.0,17800,17500,$15k-$20k,jn1dv6ap3bm831640
+2014-12-17 12:30:00,2014-12,2012,2,Ford,Focus,Sedan,automatic,CA,White,Gray,,38370.0,10600,10700,$10k-$15k,1fahp3h20cl470320
+2014-12-17 12:30:00,2014-12,2006,8,Nissan,Altima,Sedan,automatic,CA,Black,Gray,29.0,130115.0,3375,3300,Under $5k,1n4al11d66n429180
+2014-12-17 12:30:00,2014-12,2004,10,Toyota,Sienna,Minivan,automatic,MO,Silver,Unknown,,173905.0,3525,3800,Under $5k,5tdza23c34s032904
+2014-12-17 12:30:00,2014-12,2003,11,GMC,Yukon,SUV,automatic,CA,Green,Gray,28.0,95641.0,7600,8900,$5k-$10k,1gkek63u63j327393
+2014-12-17 12:30:00,2014-12,2002,12,Acura,Mdx,SUV,automatic,CA,Black,Unknown,,180174.0,3050,2900,Under $5k,2hnyd18812h507568
+2014-12-17 12:30:00,2014-12,2004,10,Toyota,Camry,Sedan,automatic,CA,Blue,Unknown,,179154.0,3100,3500,Under $5k,4t1be32k04u333707
+2014-12-17 12:30:00,2014-12,2006,8,BMW,3 Series,Sedan,automatic,CA,Gray,Unknown,,88577.0,8550,8800,$5k-$10k,wbavb33586kr72609
+2014-12-17 12:30:00,2014-12,2006,8,Chrysler,300,Sedan,automatic,CA,Silver,Unknown,,103156.0,6325,6200,$5k-$10k,2c3la53g66h454634
+2014-12-17 12:30:00,2014-12,2013,1,Hyundai,Sonata,Sedan,automatic,CA,Blue,Gray,39.0,36416.0,12150,11400,$10k-$15k,5npeb4ac4dh712021
+2014-12-17 12:30:00,2014-12,1998,16,Land Rover,Discovery,SUV,automatic,CA,Gold,Unknown,,130674.0,1350,800,Under $5k,saljy1244wa778770
+2014-12-17 12:45:00,2014-12,2011,3,Ford,Fusion,Sedan,automatic,CA,White,Beige,,80828.0,7900,7300,$5k-$10k,3fahp0ha6br139926
+2014-12-17 12:45:00,2014-12,2003,11,Cadillac,Cts,Sedan,automatic,CA,White,Beige,27.0,139307.0,2600,3200,Under $5k,1g6dm57n030145227
+2014-12-17 13:00:00,2014-12,2011,3,Toyota,Corolla,Sedan,automatic,CA,Gray,Gray,23.0,53157.0,9300,8800,$5k-$10k,2t1bu4eexbc547732
+2014-12-17 13:15:00,2014-12,2005,9,Chevrolet,Cavalier,Coupe,automatic,IN,Silver,Gray,21.0,97929.0,1900,3000,Under $5k,1g1jc12f057154959
+2014-12-17 13:30:00,2014-12,2014,0,Subaru,Impreza,Hatchback,automatic,WA,Red,Black,42.0,23353.0,17650,17500,$15k-$20k,jf1gpac6xe8218283
+2014-12-17 13:50:00,2014-12,2005,9,Acura,Mdx,SUV,automatic,WA,White,Beige,,211885.0,3275,2900,Under $5k,2hnyd18985h531184
+2014-12-17 13:55:00,2014-12,2002,12,Infiniti,I35,Sedan,automatic,FL,Beige,Unknown,,88310.0,3675,2800,Under $5k,jnkda31a82t004109
+2014-12-17 13:55:00,2014-12,1998,16,Toyota,Camry,Sedan,automatic,FL,Gold,Tan,,199120.0,1225,650,Under $5k,4t1bg22k8wu260013
+2014-12-17 14:20:00,2014-12,2006,8,Honda,Ridgelin,Unknown,automatic,FL,Red,Gray,,151913.0,8000,7600,$5k-$10k,2hjyk16506h524402
+2014-12-17 14:20:00,2014-12,2010,4,Honda,Odyssey,Minivan,automatic,FL,Blue,Gray,,97358.0,12950,11100,$10k-$15k,5fnrl3h6xab022275
+2014-12-17 15:00:00,2014-12,1993,21,Honda,Civic,Sedan,automatic,FL,Blue,Gray,,139948.0,875,400,Under $5k,1hgeg865xpl036727
+2014-12-17 15:00:00,2014-12,2006,8,Subaru,Impreza,Sedan,manual,FL,Silver,Unknown,,160177.0,4575,6500,$5k-$10k,jf1gd796x6g515354
+2014-12-17 15:10:00,2014-12,1999,15,BMW,3 Series,Sedan,automatic,CA,Green,Beige,2.0,294728.0,675,300,Under $5k,wbaam3337xca85296
+2014-12-17 15:10:00,2014-12,2009,5,Mini,Cooper,Hatchback,automatic,CA,Gray,Black,2.0,108096.0,5825,4600,Under $5k,wmwmf73599tw81834
+2014-12-17 15:10:00,2014-12,2000,14,Ford,F-150,Regular Cab,automatic,FL,White,Gray,19.0,217705.0,1600,950,Under $5k,1ftzf1729ync30458
+2014-12-17 15:35:00,2014-12,2008,6,BMW,3 Series,Sedan,automatic,FL,Blue,Unknown,,108074.0,8475,8100,$5k-$10k,wbava37588nl54883
+2014-12-17 15:35:00,2014-12,2004,10,Mitsubishi,Endeavor,SUV,automatic,FL,Gray,Gray,,272574.0,775,800,Under $5k,4a4mm21s74e056200
+2014-12-17 15:40:00,2014-12,2009,5,BMW,5 Series,Sedan,automatic,FL,Black,Black,,80058.0,13650,13200,$10k-$15k,wbanu53519c120235
+2014-12-17 16:15:00,2014-12,2009,5,Volkswagen,Jetta,Sedan,automatic,FL,Black,Gray,,101765.0,5525,4700,Under $5k,3vwrm71k69m091304
+2014-12-17 16:31:00,2014-12,2001,13,Oldsmobile,Silhouette,Minivan,automatic,FL,Red,Tan,,177646.0,700,1050,Under $5k,1ghdx03e91d312102
+2014-12-17 16:40:00,2014-12,2011,3,Porsche,Cayenne,SUV,automatic,FL,Black,Black,,28995.0,43300,43500,$20k+,wp1ab2a24bla42231
+2014-12-17 16:40:00,2014-12,2008,6,Ford,Edge,SUV,automatic,FL,White,Tan,,145064.0,6575,5500,$5k-$10k,2fmdk38c98ba90167
+2014-12-18 00:00:00,2014-12,2013,1,Audi,A4,Sedan,automatic,FL,Black,Beige,41.0,29353.0,21700,21300,$20k+,wauafafl6dn010516
+2014-12-18 00:00:00,2014-12,2004,10,Mercury,Monterey,Minivan,automatic,FL,Silver,Gray,19.0,122588.0,2350,500,Under $5k,2mrda20254bj05601
+2014-12-18 00:00:00,2014-12,1999,15,Toyota,Corolla,Sedan,automatic,FL,Gold,Tan,,155416.0,1200,700,Under $5k,2t1br12e6xc133701
+2014-12-18 00:00:00,2014-12,2013,1,Audi,A4,Sedan,Unknown,FL,White,Unknown,,18186.0,23000,22600,$20k+,wauafafl6dn024772
+2014-12-18 08:45:00,2014-12,2014,0,Dodge,Grand Caravan,Minivan,Unknown,VA,Blue,Black,5.0,16307.0,17000,16800,$15k-$20k,2c4rdgcg6er391214
+2014-12-18 08:45:00,2014-12,2014,0,Dodge,Dart,Sedan,automatic,VA,White,Black,4.0,25362.0,12300,11600,$10k-$15k,1c3cdfba5ed779815
+2014-12-18 08:45:00,2014-12,2014,0,Chrysler,200,Sedan,Unknown,VA,White,Black,4.0,19045.0,12050,11800,$10k-$15k,1c3ccbbb3en204238
+2014-12-18 08:45:00,2014-12,2014,0,Dodge,Charger,Sedan,Unknown,VA,Gray,Gray,4.0,19170.0,16250,15900,$15k-$20k,2c3cdxbg2eh284677
+2014-12-18 08:45:00,2014-12,2014,0,Dodge,Grand Caravan,Minivan,automatic,VA,Red,Black,5.0,8130.0,17450,17600,$15k-$20k,2c4rdgcg7er477213
+2014-12-18 08:45:00,2014-12,2014,0,Chrysler,Town And Country,Minivan,Unknown,VA,Black,Black,5.0,9780.0,20700,20700,$20k+,2c4rc1bg5er448391
+2014-12-18 08:45:00,2014-12,2014,0,Ram,3500,Crew Cab,automatic,VA,Burgundy,Brown,5.0,5821.0,49900,48800,$20k+,3c63r3kl8eg123650
+2014-12-18 08:45:00,2014-12,2014,0,Fiat,500L,Wagon,Unknown,VA,Gray,Black,4.0,15972.0,11600,11700,$10k-$15k,zfbcfaah6ez016604
+2014-12-18 08:50:00,2014-12,2013,1,Chrysler,200,Sedan,automatic,VA,Black,Gray,36.0,40340.0,10700,9600,$5k-$10k,1c3ccbbb3dn672758
+2014-12-18 08:50:00,2014-12,2005,9,Ford,Focus,Sedan,Unknown,VA,Green,Gray,32.0,100818.0,2525,2400,Under $5k,1fafp34n55w120089
+2014-12-18 08:50:00,2014-12,2005,9,Toyota,Camry,Sedan,automatic,VA,Silver,Gray,29.0,131777.0,4725,5500,$5k-$10k,4t1be32kx5u015496
+2014-12-18 08:50:00,2014-12,2009,5,Dodge,Journey,SUV,automatic,VA,Black,Gray,2.0,99414.0,6375,6500,$5k-$10k,3d4gg57v79t208775
+2014-12-18 08:50:00,2014-12,2005,9,Scion,Xb,Wagon,Unknown,VA,Burgundy,Gray,19.0,113522.0,4300,2700,Under $5k,jtlkt324654026365
+2014-12-18 08:50:00,2014-12,2005,9,Dodge,Durango,SUV,automatic,VA,Blue,Gray,29.0,143302.0,2825,3300,Under $5k,1d4hb48n55f536289
+2014-12-18 09:00:00,2014-12,2012,2,Ford,E-Series Van,E-Series Van,Unknown,MI,Blue,Gray,41.0,148513.0,12150,11800,$10k-$15k,1ftss3el1cda00030
+2014-12-18 09:00:00,2014-12,2012,2,Mini,Cooper Coupe,Hatchback,Unknown,PA,Black,Black,2.0,35891.0,12350,11750,$10k-$15k,wmwsx1c52ct163718
+2014-12-18 09:00:00,2014-12,2012,2,Mercedes-Benz,Glk-Class,SUV,Unknown,PA,Black,Black,4.0,38875.0,24500,26500,$20k+,wdcgg8hb4cf931420
+2014-12-18 09:00:00,2014-12,2012,2,Ford,Fusion,Sedan,automatic,MI,White,Black,41.0,38911.0,12250,12300,$10k-$15k,3fahp0ja9cr348976
+2014-12-18 09:00:00,2014-12,2012,2,Lincoln,Mkz,Sedan,automatic,MI,Blue,Tan,34.0,20876.0,16150,15800,$15k-$20k,3lnhl2jc5cr808326
+2014-12-18 09:00:00,2014-12,1999,15,Honda,Cr-V,SUV,automatic,FL,Black,Gray,,89670.0,2825,2500,Under $5k,jhlrd2848xc010396
+2014-12-18 09:00:00,2014-12,1996,18,Ford,Ranger,Extended Cab,manual,OH,Burgundy,Gray,,136832.0,1050,300,Under $5k,1ftcr14a0tpb42078
+2014-12-18 09:00:00,2014-12,2013,1,Ford,Edge,SUV,automatic,FL,Unknown,Gray,41.0,38427.0,15950,14900,$10k-$15k,2fmdk3gc8dbb16401
+2014-12-18 09:00:00,2014-12,2013,1,Ford,Explorer,SUV,automatic,MI,Black,Black,36.0,33213.0,34200,33100,$20k+,1fm5k8gt6dgb88501
+2014-12-18 09:00:00,2014-12,2000,14,Honda,Accord,Sedan,automatic,FL,White,Tan,,96383.0,2500,2300,Under $5k,1hgcg1653ya055096
+2014-12-18 09:00:00,2014-12,2013,1,Ford,Focus,Sedan,automatic,MI,Red,Black,4.0,28530.0,11100,27200,$20k+,1fadp3f25dl188984
+2014-12-18 09:00:00,2014-12,2013,1,Ford,Edge,SUV,automatic,FL,Unknown,Brown,5.0,24509.0,20800,22500,$20k+,2fmdk3k97dba97061
+2014-12-18 09:00:00,2014-12,2011,3,Ford,Mustang,Coupe,automatic,FL,Unknown,Brown,35.0,46278.0,17750,17500,$15k-$20k,1zvbp8cf6b5130449
+2014-12-18 09:00:00,2014-12,2012,2,Lincoln,Mkz,Sedan,automatic,MI,Black,Black,48.0,39291.0,14150,14700,$10k-$15k,3lnhl2gc1cr808184
+2014-12-18 09:00:00,2014-12,2011,3,Ford,F-150,Supercrew,automatic,MI,Blue,Gray,48.0,16876.0,26300,26800,$20k+,1ftfw1ef5bfc76217
+2014-12-18 09:05:00,2014-12,1999,15,Nissan,Altima,Sedan,Unknown,VA,Gold,Beige,19.0,154656.0,1025,750,Under $5k,1n4dl01d0xc208078
+2014-12-18 09:05:00,2014-12,2008,6,Chrysler,Pacifica,Wagon,automatic,VA,Beige,Beige,27.0,174129.0,1375,2500,Under $5k,2a8gm68x58r664585
+2014-12-18 09:05:00,2014-12,2008,6,Chevrolet,Tahoe,SUV,Unknown,VA,Beige,Unknown,,99033.0,19400,18600,$15k-$20k,1gnfk13088j101628
+2014-12-18 09:05:00,2014-12,2007,7,Toyota,Camry,Sedan,Unknown,VA,Red,Unknown,,100798.0,6750,7400,$5k-$10k,4t1be46k27u117393
+2014-12-18 09:05:00,2014-12,2011,3,Ford,Expedition,SUV,automatic,VA,White,Gray,37.0,81748.0,20000,16600,$15k-$20k,1fmjk1j58bef18499
+2014-12-18 09:10:00,2014-12,2005,9,Nissan,Murano,SUV,automatic,FL,Gray,Black,,128883.0,4950,3900,Under $5k,jn8az08t75w308784
+2014-12-18 09:15:00,2014-12,2012,2,Chevrolet,Equinox,SUV,automatic,FL,Beige,Brown,29.0,16160.0,16200,16200,$15k-$20k,2gnalpek3c1164860
+2014-12-18 09:15:00,2014-12,2009,5,Ford,Fusion,Sedan,automatic,FL,Blue,Black,,103595.0,5875,6500,$5k-$10k,3fahp07139r118284
+2014-12-18 09:15:00,2014-12,2011,3,Buick,Lacrosse,Sedan,automatic,FL,White,Beige,42.0,30869.0,18600,17800,$15k-$20k,1g4ge5ed6bf343190
+2014-12-18 09:15:00,2014-12,2012,2,Infiniti,M,Sedan,automatic,FL,Black,Black,21.0,30575.0,27400,24600,$20k+,jn1by1ap8cm331668
+2014-12-18 09:15:00,2014-12,2004,10,BMW,3 Series,Sedan,automatic,NY,Black,Black,,126627.0,3625,900,Under $5k,wbaaz33474kp90916
+2014-12-18 09:15:00,2014-12,2011,3,Jeep,Patriot,SUV,manual,NY,Silver,Gray,21.0,82032.0,8625,7700,$5k-$10k,1j4nf1gb9bd154648
+2014-12-18 09:15:00,2014-12,1997,17,Chevrolet,Malibu,Unknown,automatic,NY,White,Gray,,103531.0,850,350,Under $5k,1g1nd52m0v6131496
+2014-12-18 09:15:00,2014-12,1999,15,Jeep,Grand Cherokee,SUV,automatic,NY,Gold,Gray,,183812.0,1400,600,Under $5k,1j4gw58s1xc604742
+2014-12-18 09:15:00,2014-12,2001,13,Ford,Ranger,Supercab,automatic,FL,Green,Unknown,,178304.0,2350,700,Under $5k,1ftyr14u51ta10759
+2014-12-18 09:15:00,2014-12,2006,8,Jeep,Grand Cherokee,SUV,automatic,FL,Gray,Unknown,,129936.0,5100,3100,Under $5k,1j4gr48k76c343892
+2014-12-18 09:15:00,2014-12,2010,4,Kia,Forte,Sedan,automatic,NY,White,Gray,,90808.0,5500,5500,$5k-$10k,knafu4a27a5164546
+2014-12-18 09:15:00,2014-12,2012,2,Infiniti,G Sedan,G Sedan,automatic,FL,White,Black,26.0,28480.0,21900,18600,$15k-$20k,jn1cv6ap1cm935668
+2014-12-18 09:15:00,2014-12,2011,3,Infiniti,G Convertible,G Convertible,automatic,FL,Black,Black,25.0,33309.0,24300,24000,$20k+,jn1cv6fe4bm950736
+2014-12-18 09:15:00,2014-12,2009,5,Land Rover,Range Rover Sport,SUV,automatic,FL,White,Beige,39.0,73515.0,22800,22200,$20k+,salsf25439a214916
+2014-12-18 09:20:00,2014-12,2011,3,Chrysler,Town And Country,Minivan,automatic,FL,Gray,Black,49.0,22351.0,15350,15400,$15k-$20k,2a4rr5dg1br713638
+2014-12-18 09:20:00,2014-12,2012,2,Nissan,Maxima,Sedan,Unknown,VA,Black,Black,38.0,37274.0,16400,14600,$10k-$15k,1n4aa5apxcc845585
+2014-12-18 09:20:00,2014-12,2013,1,Ford,Fiesta,Sedan,Unknown,VA,Black,Gray,37.0,44107.0,8275,8800,$5k-$10k,3fadp4bj5dm143934
+2014-12-18 09:20:00,2014-12,2013,1,Hyundai,Sonata Hybrid,Sedan,automatic,VA,Silver,Gray,37.0,37509.0,13400,13500,$10k-$15k,kmhec4a44da078881
+2014-12-18 09:20:00,2014-12,2010,4,Nissan,Rogue,SUV,automatic,VA,Burgundy,Black,39.0,54228.0,10850,10400,$10k-$15k,jn8as5mt5aw020912
+2014-12-18 09:20:00,2014-12,2004,10,Volvo,Xc90,SUV,Unknown,VA,Blue,Gray,26.0,179783.0,2550,3050,Under $5k,yv1cz91h541042590
+2014-12-18 09:20:00,2014-12,2000,14,Lexus,Rx 300,SUV,Unknown,VA,Silver,Unknown,,148696.0,3550,3900,Under $5k,jt6hf10u6y0118034
+2014-12-18 09:20:00,2014-12,2007,7,Toyota,Fj Cruiser,SUV,Unknown,VA,Black,Unknown,,112810.0,13700,10200,$10k-$15k,jtebu11f670033239
+2014-12-18 09:20:00,2014-12,2002,12,Lincoln,Ls,Sedan,Unknown,VA,Silver,Unknown,,63367.0,2475,3800,Under $5k,1lnhm87a82y617327
+2014-12-18 09:20:00,2014-12,2000,14,Chevrolet,Venture,Unknown,automatic,VA,Blue,Gray,19.0,158888.0,875,600,Under $5k,1gndx03e6yd151618
+2014-12-18 09:20:00,2014-12,2007,7,Nissan,Titan,Crew Cab,Unknown,VA,Gray,Unknown,,125976.0,9900,10000,$10k-$15k,1n6ba07b17n202871
+2014-12-18 09:20:00,2014-12,2015,-1,Mazda,Cx-5,SUV,Unknown,VA,Blue,Gray,42.0,17952.0,20600,20800,$20k+,jm3ke4cy4f0433968
+2014-12-18 09:20:00,2014-12,2013,1,Chevrolet,Captiva Sport,SUV,automatic,VA,Black,Black,36.0,33248.0,12900,13300,$10k-$15k,3gnal3ekxds630685
+2014-12-18 09:20:00,2014-12,2003,11,Honda,Accord,Sedan,Unknown,VA,Blue,Unknown,,172804.0,3200,3100,Under $5k,jhmcm56303c074780
+2014-12-18 09:30:00,2014-12,2008,6,Chevrolet,Uplander,Minivan,automatic,MI,Burgundy,Tan,,134530.0,3150,2950,Under $5k,1gndv33188d146487
+2014-12-18 09:30:00,2014-12,2007,7,Toyota,Rav4,SUV,automatic,NY,Blue,Gray,,97390.0,8325,7200,$5k-$10k,jtmbd33v275079030
+2014-12-18 09:30:00,2014-12,2005,9,Chevrolet,Malibu Maxx,Hatchback,automatic,NY,Gray,Gray,,128584.0,3200,2400,Under $5k,1g1zt62885f236168
+2014-12-18 09:30:00,2014-12,2012,2,Dodge,Charger,Sedan,automatic,MI,White,Red,5.0,22231.0,17400,18200,$15k-$20k,2c3cdxhg7ch272027
+2014-12-18 09:30:00,2014-12,2013,1,Chrysler,200,Sedan,automatic,MI,Gray,Black,44.0,30028.0,12450,12500,$10k-$15k,1c3ccbcg3dn724075
+2014-12-18 09:30:00,2014-12,2008,6,Ford,Edge,SUV,automatic,MI,Silver,Tan,,83223.0,8650,9700,$5k-$10k,2fmdk36c68ba65553
+2014-12-18 09:30:00,2014-12,2007,7,Ford,Explorer,SUV,automatic,MI,Red,Tan,,111335.0,5575,6000,$5k-$10k,1fmeu73e87ub72902
+2014-12-18 09:30:00,2014-12,2009,5,Ford,Escape,SUV,automatic,NY,White,Tan,,105543.0,8325,7100,$5k-$10k,1fmcu04719kb30973
+2014-12-18 09:30:00,2014-12,2006,8,Chrysler,Pacifica,Unknown,automatic,MI,Silver,Beige,22.0,121403.0,3300,2800,Under $5k,2a4gf68476r757946
+2014-12-18 09:30:00,2014-12,2010,4,Chrysler,300,Sedan,automatic,MI,Black,Black,31.0,63419.0,12900,12900,$10k-$15k,2c3ca2cv8ah330421
+2014-12-18 09:30:00,2014-12,2013,1,Chrysler,Town And Country,Minivan,automatic,MI,Silver,Black,44.0,29188.0,20500,21600,$20k+,2c4rc1cg5dr747781
+2014-12-18 09:30:00,2014-12,2013,1,Chrysler,Town And Country,Minivan,automatic,MI,Unknown,Gray,44.0,28346.0,20600,22200,$20k+,2c4rc1cg1dr809502
+2014-12-18 09:30:00,2014-12,2008,6,Ford,Explorer,SUV,Unknown,MI,Black,Beige,36.0,97969.0,7600,6700,$5k-$10k,1fmeu63e58ub00857
+2014-12-18 09:30:00,2014-12,2010,4,Acura,Tsx,Sedan,Unknown,PA,Black,Unknown,,53739.0,12700,13600,$10k-$15k,jh4cu2f64ac016970
+2014-12-18 09:30:00,2014-12,2006,8,Mercedes-Benz,Cls-Class,Sedan,automatic,MI,White,Tan,19.0,99795.0,13250,6000,$5k-$10k,wdddj75x66a063223
+2014-12-18 09:30:00,2014-12,2013,1,Chevrolet,Suburban,SUV,automatic,MI,Silver,Black,29.0,66804.0,28300,24500,$20k+,1gnskke78dr179725
+2014-12-18 09:30:00,2014-12,2012,2,Chevrolet,Malibu,Sedan,automatic,MI,Black,Beige,32.0,72869.0,8575,7500,$5k-$10k,1g1za5eu8cf152535
+2014-12-18 09:30:00,2014-12,2009,5,Ford,Escape,SUV,automatic,MI,Silver,Gray,35.0,90982.0,8125,6900,$5k-$10k,1fmcu03709kc85872
+2014-12-18 09:30:00,2014-12,2010,4,Ford,Focus,Sedan,automatic,MI,Black,Black,19.0,147355.0,3475,1600,Under $5k,1fahp3fn5aw191874
+2014-12-18 09:30:00,2014-12,2007,7,Ford,Freestyle,Wagon,automatic,MI,Black,Tan,,87383.0,5175,3950,Under $5k,1fmdk031x7ga18423
+2014-12-18 09:30:00,2014-12,2005,9,Ford,Freestyle,Unknown,automatic,MI,Burgundy,Beige,,150853.0,1850,550,Under $5k,1fmzk06155ga01947
+2014-12-18 09:30:00,2014-12,2007,7,Dodge,Grand Caravan,Minivan,automatic,MI,White,Gray,,137212.0,2925,1000,Under $5k,2d4gp44l17r130636
+2014-12-18 09:30:00,2014-12,2008,6,Buick,Lucerne,Sedan,Unknown,MI,White,Tan,41.0,126141.0,6650,7000,$5k-$10k,1g4hf57918u199367
+2014-12-18 09:30:00,2014-12,2011,3,Hyundai,Sonata,Sedan,automatic,MI,Black,Gray,19.0,56572.0,9350,7200,$5k-$10k,5npeb4ac9bh035660
+2014-12-18 09:30:00,2014-12,2007,7,Ford,Explorer,SUV,automatic,MI,Gray,Tan,,113621.0,5475,4300,Under $5k,1fmeu73e17ua74343
+2014-12-18 09:30:00,2014-12,2006,8,Saturn,Vue,SUV,automatic,MI,White,Beige,34.0,137115.0,3150,3200,Under $5k,5gzcz63416s872347
+2014-12-18 09:30:00,2014-12,2002,12,Chevrolet,Impala,Sedan,automatic,NY,Silver,Gray,,127951.0,1650,1800,Under $5k,2g1wh55k429323012
+2014-12-18 09:30:00,2014-12,2007,7,Ford,F-350 Super Duty,Supercab,automatic,NY,White,Tan,,94901.0,15950,13400,$10k-$15k,1ftwx31p37ea20727
+2014-12-18 09:30:00,2014-12,2005,9,Mazda,Rx8,Unknown,automatic,MI,Purple,Tan,,91029.0,3150,3750,Under $5k,jm1fe17n550150874
+2014-12-18 09:30:00,2014-12,2005,9,Chevrolet,Cavalier,Coupe,automatic,MI,Orange,Gray,,135401.0,1275,1200,Under $5k,1g1jc12f657164797
+2014-12-18 09:30:00,2014-12,2007,7,Chevrolet,Impala,Sedan,automatic,NY,Black,Black,,191219.0,2650,2600,Under $5k,2g1wu58rx79407668
+2014-12-18 09:30:00,2014-12,2006,8,Volkswagen,Rabbit,Hatchback,automatic,NY,Silver,Gray,,136013.0,2650,1650,Under $5k,wvwbs71k56w184675
+2014-12-18 09:30:00,2014-12,2007,7,Ford,F-150,Supercrew,automatic,MI,Green,Gray,37.0,76641.0,13150,13400,$10k-$15k,1ftpw14v67fa81831
+2014-12-18 09:30:00,2014-12,2008,6,Ford,Focus,Sedan,automatic,MI,Silver,Gray,,85481.0,4175,3000,Under $5k,1fahp34n08w183131
+2014-12-18 09:30:00,2014-12,2012,2,Hyundai,Elantra,Sedan,automatic,MI,Black,Gray,45.0,25902.0,10900,10800,$10k-$15k,kmhdh4ae6cu452538
+2014-12-18 09:30:00,2014-12,2010,4,Chrysler,Town And Country,Minivan,automatic,MI,Silver,Gray,3.0,83276.0,8100,7500,$5k-$10k,2a4rr5d18ar479380
+2014-12-18 09:30:00,2014-12,2001,13,Dodge,Stratus,Coupe,automatic,NY,Red,Gray,,164005.0,500,650,Under $5k,4b3ag42g81e021670
+2014-12-18 09:30:00,2014-12,2002,12,Chevrolet,Trailblazer,SUV,automatic,MI,Gold,Gray,,128229.0,2875,2100,Under $5k,1gndt13s122444143
+2014-12-18 09:30:00,2014-12,2013,1,Chevrolet,Malibu,Sedan,automatic,MI,Gray,Gray,44.0,22993.0,12300,12500,$10k-$15k,1g11b5sa8df185475
+2014-12-18 09:30:00,2014-12,2005,9,Ford,Taurus,Sedan,automatic,MI,Black,Gray,2.0,91994.0,2500,2000,Under $5k,1fafp53235a294937
+2014-12-18 09:30:00,2014-12,2001,13,BMW,5 Series,Wagon,automatic,MI,Black,Tan,,146917.0,2300,2800,Under $5k,wbads43451gd84982
+2014-12-18 09:30:00,2014-12,2002,12,Cadillac,Deville,Sedan,automatic,MI,Gray,Gray,,82787.0,2200,900,Under $5k,1g6kd54y02u240531
+2014-12-18 09:30:00,2014-12,2004,10,Toyota,Sienna,Minivan,automatic,MI,Silver,Gray,29.0,123399.0,4425,4500,Under $5k,5tdza23c44s035780
+2014-12-18 09:30:00,2014-12,2009,5,Chrysler,Pt Cruiser,Wagon,automatic,MI,Red,Gray,37.0,32277.0,6575,5200,$5k-$10k,3a8fy58999t573071
+2014-12-18 09:30:00,2014-12,2005,9,Chrysler,Town And Country,Minivan,automatic,MI,Unknown,Gray,,170116.0,1500,1650,Under $5k,2c8gp54l45r327055
+2014-12-18 09:30:00,2014-12,2012,2,Jeep,Liberty,SUV,automatic,MI,Blue,Gray,26.0,78085.0,10900,9600,$5k-$10k,1c4pjmak7cw174930
+2014-12-18 09:30:00,2014-12,2014,0,Chrysler,Town And Country,Minivan,automatic,MI,Beige,Beige,5.0,2063.0,25600,26900,$20k+,2c4rc1cg5er409749
+2014-12-18 09:30:00,2014-12,2005,9,Ford,Escape,SUV,automatic,MI,White,Gray,36.0,177206.0,2150,2200,Under $5k,1fmyu03135ka70191
+2014-12-18 09:30:00,2014-12,2007,7,Mercedes-Benz,S-Class,Sedan,automatic,PA,Blue,Unknown,,107581.0,18600,17100,$15k-$20k,wddng86x97a146315
+2014-12-18 09:30:00,2014-12,2009,5,Ford,Escape,SUV,automatic,MI,Blue,Gray,36.0,57715.0,9475,9900,$5k-$10k,1fmcu93739ka35272
+2014-12-18 09:30:00,2014-12,2002,12,Lincoln,Ls,Sedan,automatic,MI,Silver,Tan,,124482.0,1725,1650,Under $5k,1lnhm87a12y648323
+2014-12-18 09:30:00,2014-12,2007,7,Dodge,Caliber,Wagon,automatic,MI,Beige,Beige,19.0,163501.0,2275,1400,Under $5k,1b3hb28b37d321632
+2014-12-18 09:30:00,2014-12,2001,13,Oldsmobile,Alero,Unknown,Unknown,MI,Red,Tan,21.0,68715.0,1700,1000,Under $5k,1g3nl52e41c252921
+2014-12-18 09:30:00,2014-12,2010,4,Ford,Focus,Sedan,automatic,MI,Gray,Black,,65714.0,6650,6900,$5k-$10k,1fahp3fn3aw268340
+2014-12-18 09:30:00,2014-12,2011,3,Kia,Forte,Koup,automatic,MI,White,Gray,,40668.0,9625,6000,$5k-$10k,knafu6a2xb5319331
+2014-12-18 09:30:00,2014-12,2012,2,Jeep,Wrangler,SUV,manual,MI,White,Black,41.0,73175.0,24600,20550,$20k+,1c4bjweg9cl100275
+2014-12-18 09:30:00,2014-12,2004,10,BMW,X5,SUV,automatic,MI,Black,Black,37.0,144154.0,4525,5600,$5k-$10k,5uxfb53574lv07022
+2014-12-18 09:30:00,2014-12,2009,5,Dodge,Charger,Sedan,automatic,MI,Black,Black,,117688.0,7275,6500,$5k-$10k,2b3ka33v69h573574
+2014-12-18 09:30:00,2014-12,2008,6,Jeep,Wrangler,SUV,automatic,MI,Black,Gray,38.0,94506.0,18150,16000,$15k-$20k,1j8ga69118l551356
+2014-12-18 09:30:00,2014-12,2013,1,Chevrolet,Malibu,Sedan,automatic,MI,Silver,Unknown,5.0,5261.0,13300,14000,$10k-$15k,1g11b5sa6df335065
+2014-12-18 09:30:00,2014-12,2014,0,Ford,E-Series Van,E-Series Van,Unknown,MI,White,Gray,47.0,6431.0,22400,22800,$20k+,1ftne2ew1eda13842
+2014-12-18 09:30:00,2014-12,2003,11,Volvo,S60,Sedan,automatic,MI,Red,Black,2.0,100480.0,2700,2000,Under $5k,yv1rs61tx32268683
+2014-12-18 09:30:00,2014-12,2007,7,Pontiac,G6,Coupe,automatic,MI,Red,Black,,131077.0,2575,3450,Under $5k,1g2zm187574165844
+2014-12-18 09:30:00,2014-12,2012,2,Buick,Lacrosse,Sedan,Unknown,MI,Brown,Tan,4.0,20636.0,16650,17200,$15k-$20k,1g4gc5e37cf111535
+2014-12-18 09:30:00,2014-12,2013,1,Ford,Focus St,Hatchback,manual,MI,Black,Black,5.0,24994.0,16700,18500,$15k-$20k,1fadp3l97dl150772
+2014-12-18 09:35:00,2014-12,2004,10,Audi,A4,Sedan,automatic,VA,Black,Unknown,,67958.0,4450,4600,Under $5k,waulc68e34a076798
+2014-12-18 09:35:00,2014-12,2012,2,GMC,Terrain,SUV,automatic,FL,Gray,Black,47.0,48547.0,18150,18600,$15k-$20k,2gkflue50c6233020
+2014-12-18 09:35:00,2014-12,2007,7,Volkswagen,New Beetle,Hatchback,Unknown,VA,Yellow,Unknown,,71122.0,4600,5600,$5k-$10k,3vwrw31c97m513803
+2014-12-18 09:35:00,2014-12,2007,7,Mitsubishi,Galant,Sedan,Unknown,VA,Beige,Tan,19.0,95821.0,4175,4000,Under $5k,4a3ab36f17e042392
+2014-12-18 09:35:00,2014-12,2003,11,BMW,7 Series,Sedan,automatic,FL,Silver,Black,,95883.0,6350,5000,$5k-$10k,wbagl63433dp63227
+2014-12-18 09:35:00,2014-12,2006,8,Subaru,Impreza,Wagon,Unknown,VA,Gray,Unknown,,104712.0,3650,5000,$5k-$10k,jf1gg67636g804256
+2014-12-18 09:35:00,2014-12,2009,5,Honda,Cr-V,SUV,automatic,FL,Brown,Tan,,50954.0,14400,13700,$10k-$15k,5j6re38799l017445
+2014-12-18 09:35:00,2014-12,2012,2,Nissan,Altima,Sedan,automatic,VA,Gray,Black,36.0,45432.0,10700,10300,$10k-$15k,1n4al2ap5cc199705
+2014-12-18 09:35:00,2014-12,2007,7,Mazda,Cx-9,SUV,automatic,FL,Silver,Black,35.0,121552.0,6125,5900,$5k-$10k,jm3tb28y270115536
+2014-12-18 09:35:00,2014-12,2013,1,Mercedes-Benz,E-Class,Sedan,automatic,FL,White,Tan,,22858.0,32600,33900,$20k+,wddhf5kb6da698150
+2014-12-18 09:35:00,2014-12,2009,5,Dodge,Grand Caravan,Minivan,Unknown,VA,White,Unknown,,175860.0,3375,3400,Under $5k,2d8hn54129r584507
+2014-12-18 09:35:00,2014-12,2010,4,Chevrolet,Equinox,SUV,automatic,FL,Brown,Black,4.0,127831.0,7625,9100,$5k-$10k,2cnalpew0a6234130
+2014-12-18 09:35:00,2014-12,2008,6,Honda,Odyssey,Minivan,automatic,VA,White,Beige,36.0,70422.0,11950,11600,$10k-$15k,5fnrl38698b015750
+2014-12-18 09:35:00,2014-12,2005,9,Chevrolet,Equinox,SUV,Unknown,VA,Burgundy,Unknown,,198346.0,1000,800,Under $5k,2cndl23f256051921
+2014-12-18 09:35:00,2014-12,2008,6,Buick,Enclave,SUV,automatic,FL,Blue,Silver,19.0,102556.0,9575,8000,$5k-$10k,5gaer13718j102781
+2014-12-18 09:35:00,2014-12,2008,6,BMW,3 Series,Coupe,automatic,VA,Gray,Brown,39.0,56636.0,16250,13500,$10k-$15k,wbawc73508e067226
+2014-12-18 09:35:00,2014-12,2011,3,Chevrolet,Avalanche,Crew Cab,automatic,FL,Red,Black,33.0,81737.0,22300,20500,$20k+,3gntkfe31bg143736
+2014-12-18 09:35:00,2014-12,2013,1,Toyota,Yaris,Hatchback,automatic,FL,Silver,Gray,45.0,46633.0,10050,9900,$5k-$10k,jtdktud35dd546822
+2014-12-18 09:35:00,2014-12,2001,13,Honda,Cr-V,SUV,Unknown,VA,Green,Gray,27.0,140034.0,2675,2600,Under $5k,jhlrd186x1c000424
+2014-12-18 09:40:00,2014-12,2005,9,Chrysler,Crossfire,Convertible,manual,FL,Black,Black,,31714.0,8050,6800,$5k-$10k,1c3an55l25x042341
+2014-12-18 09:45:00,2014-12,1997,17,Ford,F-150,Regular Cab,automatic,NY,Silver,Gray,,112784.0,1375,550,Under $5k,2ftdf172xvca01363
+2014-12-18 09:45:00,2014-12,2007,7,Chevrolet,Tahoe,SUV,automatic,NY,White,Gray,,121039.0,13700,12500,$10k-$15k,1gnfc13037r182552
+2014-12-18 09:45:00,2014-12,2004,10,Jeep,Grand Cherokee,SUV,automatic,NY,Blue,Gray,,71930.0,5050,5800,$5k-$10k,1j4gw48s84c259604
+2014-12-18 09:45:00,2014-12,2013,1,BMW,M3,Coupe,automatic,FL,White,Black,,26351.0,46500,48700,$20k+,wbskg9c52de799099
+2014-12-18 09:45:00,2014-12,2002,12,Toyota,Camry,Sedan,automatic,NY,Beige,Gray,,174072.0,3050,2200,Under $5k,4t1be30k22u103067
+2014-12-18 09:45:00,2014-12,2004,10,Buick,Lesabre,Sedan,automatic,NY,Red,Tan,,105629.0,3825,2700,Under $5k,1g4hr54kx4u208897
+2014-12-18 09:45:00,2014-12,2013,1,Hyundai,Sonata,Sedan,automatic,FL,Blue,Gray,4.0,26746.0,16300,16400,$15k-$20k,5npec4ac7dh694093
+2014-12-18 09:45:00,2014-12,2005,9,Honda,Accord,Sedan,automatic,NY,Gold,Tan,,103357.0,5275,5300,$5k-$10k,1hgcm567x5a048546
+2014-12-18 09:45:00,2014-12,2011,3,Chevrolet,Cruze,Sedan,automatic,NY,Black,Gray,34.0,79183.0,7050,6000,$5k-$10k,1g1pc5sh8b7295342
+2014-12-18 09:45:00,2014-12,2008,6,Honda,Accord,Sedan,automatic,FL,Black,Tan,29.0,89131.0,9475,9100,$5k-$10k,jhmcp26828c007607
+2014-12-18 09:45:00,2014-12,2010,4,Mercedes-Benz,E-Class,Sedan,automatic,GA,White,Beige,43.0,46453.0,27200,27300,$20k+,wddhf7cb5aa212563
+2014-12-18 09:45:00,2014-12,2002,12,Nissan,Maxima,Sedan,automatic,FL,White,Gray,,162250.0,1850,2100,Under $5k,jn1da31d42t439627
+2014-12-18 09:45:00,2014-12,2013,1,Ford,Transit Connect,Minivan,automatic,FL,Blue,Gray,,21087.0,16600,16000,$15k-$20k,nm0ls7an4dt139060
+2014-12-18 09:45:00,2014-12,2006,8,Honda,Accord,Sedan,automatic,NY,Blue,Gray,23.0,149604.0,4600,4100,Under $5k,1hgcm56406a173899
+2014-12-18 09:45:00,2014-12,2006,8,Chevrolet,Cobalt,Coupe,automatic,NY,Silver,Gray,,125603.0,2325,600,Under $5k,1g1ak15f867698433
+2014-12-18 09:45:00,2014-12,2000,14,Ford,Ranger,Unknown,automatic,NY,Blue,Gray,,110994.0,3850,1300,Under $5k,1ftzr15xxytb26398
+2014-12-18 09:45:00,2014-12,2005,9,Chevrolet,Cobalt,Sedan,automatic,FL,Blue,Gray,,119404.0,2000,2500,Under $5k,1g1al52f157583860
+2014-12-18 09:45:00,2014-12,2005,9,Honda,Accord,Coupe,automatic,FL,Blue,Unknown,23.0,146080.0,4100,4100,Under $5k,1hgcm72765a004402
+2014-12-18 09:45:00,2014-12,2006,8,Dodge,Stratus,Sedan,automatic,NY,Silver,Gray,,64492.0,3150,3300,Under $5k,1b3el46x96n114181
+2014-12-18 09:45:00,2014-12,2012,2,Chevrolet,Malibu,Sedan,automatic,FL,Charcoal,Gray,44.0,37914.0,10200,11200,$10k-$15k,1g1zb5e01cf180638
+2014-12-18 09:45:00,2014-12,2003,11,Dodge,Ram Pickup 3500,Quad Cab,Unknown,NY,Silver,Unknown,,1.0,27200,700,Under $5k,3d7lu38c53g792850
+2014-12-18 09:45:00,2014-12,2007,7,Dodge,Caliber,Wagon,automatic,NY,Orange,Gray,,45595.0,5875,5200,$5k-$10k,1b3hb48b27d214504
+2014-12-18 09:45:00,2014-12,2007,7,Honda,Civic,Sedan,automatic,NY,Gray,Gray,28.0,140404.0,5300,4500,Under $5k,1hgfa16557l071785
+2014-12-18 09:45:00,2014-12,2006,8,Toyota,Avalon,Sedan,automatic,NY,Silver,Gray,,75843.0,8725,7600,$5k-$10k,4t1bk36bx6u150613
+2014-12-18 09:45:00,2014-12,2006,8,Nissan,Maxima,Sedan,automatic,NY,Blue,Gray,,123087.0,4275,3050,Under $5k,1n4ba41e36c835093
+2014-12-18 09:45:00,2014-12,2006,8,Hyundai,Azera,Sedan,automatic,NY,Gray,Gray,,112104.0,4950,3300,Under $5k,kmhfc46f16a130968
+2014-12-18 09:45:00,2014-12,2007,7,Honda,Odyssey,Minivan,automatic,NY,Burgundy,Tan,23.0,93876.0,7025,6500,$5k-$10k,5fnrl38477b046623
+2014-12-18 09:45:00,2014-12,2011,3,Chevrolet,Camaro,Convertible,automatic,FL,Silver,Gray,48.0,23900.0,23200,20200,$20k+,2g1fk3dj4b9212166
+2014-12-18 09:50:00,2014-12,2003,11,Volkswagen,New Beetle,Convertible,automatic,FL,Blue,Black,,97520.0,2925,1500,Under $5k,3vwck21y53m312353
+2014-12-18 09:50:00,2014-12,2005,9,Kia,Spectra,Wagon,manual,VA,Silver,Black,25.0,101688.0,1800,1900,Under $5k,knafe161655171165
+2014-12-18 09:50:00,2014-12,2009,5,Cadillac,Sts,Sedan,automatic,FL,White,Beige,44.0,101161.0,10650,10800,$10k-$15k,1g6dw67v690138713
+2014-12-18 09:50:00,2014-12,2008,6,Honda,Odyssey,Minivan,automatic,FL,Brown,Tan,36.0,104331.0,6825,6200,$5k-$10k,5fnrl38278b030972
+2014-12-18 09:50:00,2014-12,2013,1,Mitsubishi,Outlander Sport,SUV,automatic,FL,Black,Black,43.0,17391.0,12500,13000,$10k-$15k,4a4ap3au8de023868
+2014-12-18 09:50:00,2014-12,2008,6,Land Rover,Lr2,SUV,automatic,FL,Gray,Tan,29.0,84727.0,9250,8300,$5k-$10k,salfs24n18h051101
+2014-12-18 09:50:00,2014-12,2006,8,Honda,Pilot,Unknown,automatic,VA,Silver,Gray,23.0,186540.0,5025,5800,$5k-$10k,2hkyf18666h541078
+2014-12-18 09:50:00,2014-12,2006,8,Dodge,Ram Pickup 1500,Quad Cab,automatic,FL,Red,Gray,34.0,80469.0,8850,11700,$10k-$15k,1d7ha18n76s564270
+2014-12-18 09:50:00,2014-12,2000,14,GMC,Sierra 2500,Extended Cab,automatic,FL,White,Black,,239172.0,2800,1600,Under $5k,1gtgc29u6ye195804
+2014-12-18 09:50:00,2014-12,2010,4,Chevrolet,Hhr,Wagon,automatic,FL,Red,Black,28.0,67868.0,5900,6100,$5k-$10k,3gnbabdb8as600232
+2014-12-18 09:50:00,2014-12,2004,10,Volvo,S40,Sedan,Unknown,VA,Black,Unknown,,152035.0,2375,1900,Under $5k,yv1ms382342013977
+2014-12-18 09:50:00,2014-12,2003,11,Jeep,Liberty,SUV,Unknown,VA,Silver,Unknown,,110424.0,3850,3500,Under $5k,1j4gl58k33w601827
+2014-12-18 09:50:00,2014-12,2010,4,Toyota,Camry,Sedan,automatic,FL,Green,Gray,43.0,61665.0,9425,10300,$10k-$15k,4t1bf3ek3au573970
+2014-12-18 09:50:00,2014-12,2005,9,GMC,Yukon Xl,SUV,automatic,VA,Gray,Gray,27.0,221608.0,2750,3800,Under $5k,1gkfk66u15j147175
+2014-12-18 09:50:00,2014-12,2003,11,Toyota,Camry,Sedan,automatic,FL,Red,Gray,,45947.0,5075,5300,$5k-$10k,jtdbe32k830215897
+2014-12-18 09:50:00,2014-12,2003,11,Jeep,Liberty,SUV,automatic,FL,Black,Black,24.0,107250.0,3125,3000,Under $5k,1j4gl48k73w722483
+2014-12-18 09:50:00,2014-12,2011,3,Nissan,Altima,Sedan,automatic,FL,Black,Black,41.0,58262.0,9525,8300,$5k-$10k,1n4al2ap8bn405800
+2014-12-18 09:50:00,2014-12,2014,0,Nissan,Versa Note,Hatchback,automatic,FL,Black,Black,45.0,9503.0,11200,10400,$10k-$15k,3n1ce2cp9el417035
+2014-12-18 09:50:00,2014-12,2011,3,Ford,Edge,SUV,automatic,FL,Blue,Beige,22.0,48897.0,13700,11400,$10k-$15k,2fmdk3gc9bba86726
+2014-12-18 09:50:00,2014-12,2011,3,Dodge,Avenger,Sedan,automatic,FL,Black,Black,27.0,87973.0,6925,7800,$5k-$10k,1b3bd4fb2bn515344
+2014-12-18 09:50:00,2014-12,2014,0,Dodge,Journey,SUV,automatic,FL,Orange,Unknown,,27921.0,15700,15800,$15k-$20k,3c4pdcbg7et126770
+2014-12-18 09:50:00,2014-12,2014,0,Hyundai,Sonata,Sedan,automatic,FL,Blue,Tan,48.0,23747.0,13600,13700,$10k-$15k,5npeb4ac7eh857653
+2014-12-18 09:50:00,2014-12,2000,14,Ford,Ranger,Unknown,automatic,FL,Red,Gray,,118361.0,2400,2600,Under $5k,1ftyr10v9yta43191
+2014-12-18 09:50:00,2014-12,2007,7,Toyota,Camry,Sedan,automatic,FL,White,Gray,19.0,70600.0,9125,7400,$5k-$10k,4t1bk46k97u510638
+2014-12-18 09:50:00,2014-12,2012,2,Kia,Soul,Wagon,automatic,FL,Black,Black,39.0,29068.0,10050,10600,$10k-$15k,kndjt2a54c7745606
+2014-12-18 09:50:00,2014-12,2011,3,Kia,Forte,Sedan,automatic,FL,Gray,Gray,37.0,51522.0,7475,8900,$5k-$10k,knafu4a24b5891533
+2014-12-18 09:50:00,2014-12,2006,8,Jeep,Wrangler,Unknown,manual,FL,Red,Black,33.0,70325.0,10050,10300,$10k-$15k,1j4fa29156p717468
+2014-12-18 09:50:00,2014-12,2010,4,Mazda,Cx-7,SUV,automatic,FL,Black,Black,35.0,94657.0,7950,8100,$5k-$10k,jm3er2w56a0341566
+2014-12-18 09:50:00,2014-12,2011,3,Infiniti,G Coupe,G Coupe,automatic,FL,White,Black,,44723.0,21300,20900,$20k+,jn1cv6ek2bm214658
+2014-12-18 09:50:00,2014-12,2011,3,Toyota,Rav4,SUV,automatic,FL,Blue,Gray,38.0,63307.0,12600,10100,$10k-$15k,2t3zf4dv4bw073504
+2014-12-18 09:50:00,2014-12,1999,15,Honda,Cr-V,SUV,automatic,FL,Blue,Unknown,,106855.0,2625,2800,Under $5k,jhlrd2841xc015665
+2014-12-18 09:50:00,2014-12,2013,1,Ram,1500,Quad Cab,automatic,FL,White,Black,,51113.0,16800,17900,$15k-$20k,1c6rr6gp5ds523213
+2014-12-18 09:50:00,2014-12,2006,8,Chrysler,300,Sedan,automatic,FL,Gray,Gray,27.0,97507.0,7750,7600,$5k-$10k,2c3lk63h66h104335
+2014-12-18 10:00:00,2014-12,2007,7,Jeep,Patriot,SUV,automatic,IL,Black,Gray,19.0,96225.0,5725,5300,$5k-$10k,1j8ft28077d397767
+2014-12-18 10:00:00,2014-12,2010,4,Toyota,Corolla,Sedan,automatic,GA,Beige,Tan,,113694.0,6775,5900,$5k-$10k,1nxbu4ee7az266775
+2014-12-18 10:00:00,2014-12,2012,2,Chevrolet,Silverado 1500,Crew Cab,Unknown,SC,Black,Black,47.0,171681.0,16900,19100,$15k-$20k,3gcpkse71cg207846
+2014-12-18 10:00:00,2014-12,2008,6,Honda,Cr-V,SUV,automatic,GA,Blue,Gray,22.0,162876.0,7375,7000,$5k-$10k,jhlre38518c043849
+2014-12-18 10:00:00,2014-12,2011,3,BMW,3 Series,Sedan,automatic,GA,Silver,Black,34.0,53736.0,16850,17000,$15k-$20k,wbaph7c58be851506
+2014-12-18 10:00:00,2014-12,2004,10,Toyota,4Runner,SUV,automatic,PR,Gray,Gray,,157312.0,5850,2500,Under $5k,jtezu14r440036947
+2014-12-18 10:00:00,2014-12,2014,0,Ford,Mustang,Coupe,manual,SC,Black,Black,25.0,35949.0,21000,15900,$15k-$20k,1zvbp8cf9e5206735
+2014-12-18 10:00:00,2014-12,2013,1,Ford,Escape,SUV,automatic,IL,Burgundy,Gray,29.0,38725.0,14400,13600,$10k-$15k,1fmcu0g97duc02611
+2014-12-18 10:00:00,2014-12,2011,3,Nissan,Murano,SUV,automatic,IL,Brown,Beige,34.0,35347.0,20800,19300,$15k-$20k,jn8az1mw6bw187263
+2014-12-18 10:00:00,2014-12,2012,2,Cadillac,Srx,SUV,automatic,IL,Black,Black,2.0,30901.0,22500,20250,$20k+,3gyfnae33cs614097
+2014-12-18 10:00:00,2014-12,2008,6,Chevrolet,Impala,Sedan,automatic,IL,Red,Unknown,,89162.0,7550,7500,$5k-$10k,2g1wd58c689145662
+2014-12-18 10:00:00,2014-12,2013,1,Honda,Pilot,SUV,Unknown,GA,White,Gray,41.0,25976.0,20400,23000,$20k+,5fnyf3h27db036221
+2014-12-18 10:00:00,2014-12,2012,2,Hyundai,Veloster,Hatchback,manual,GA,Red,Gray,27.0,41561.0,11750,10500,$10k-$15k,kmhtc6ad8cu023785
+2014-12-18 10:00:00,2014-12,2011,3,Chevrolet,Silverado 1500,Regular Cab,automatic,IL,Gray,Black,35.0,40857.0,11850,10600,$10k-$15k,1gcncpex9bz142874
+2014-12-18 10:00:00,2014-12,2011,3,Ford,Taurus,Sedan,automatic,SC,Blue,Beige,38.0,105793.0,9100,9200,$5k-$10k,1fahp2dwxbg139691
+2014-12-18 10:00:00,2014-12,2013,1,Infiniti,G Sedan,G Sedan,automatic,TN,White,Black,46.0,22922.0,23500,24600,$20k+,jn1cv6ar0dm352933
+2014-12-18 10:00:00,2014-12,2007,7,Chrysler,300,Sedan,automatic,GA,Gray,Beige,32.0,130150.0,5350,6100,$5k-$10k,2c3ka53g07h792429
+2014-12-18 10:00:00,2014-12,2008,6,Dodge,Nitro,SUV,automatic,GA,Beige,Gray,3.0,131441.0,5775,5000,$5k-$10k,1d8gt28kx8w214656
+2014-12-18 10:00:00,2014-12,1998,16,Jaguar,Xj-Series,Sedan,automatic,GA,Black,Tan,,102433.0,1700,1150,Under $5k,sajhx6241wc832358
+2014-12-18 10:00:00,2014-12,2014,0,Honda,Accord,Sedan,automatic,GA,Black,Black,43.0,19157.0,18350,19400,$15k-$20k,1hgcr2f55ea092629
+2014-12-18 10:00:00,2014-12,2012,2,Mini,Cooper,Hatchback,automatic,GA,Black,Black,44.0,39022.0,15550,15100,$15k-$20k,wmwsv3c51ct385801
+2014-12-18 10:00:00,2014-12,2012,2,Lincoln,Mkz,Sedan,automatic,IL,Black,Beige,39.0,31123.0,14950,15600,$15k-$20k,3lnhl2gc5cr828132
+2014-12-18 10:00:00,2014-12,2010,4,Mercedes-Benz,C-Class,Sedan,automatic,SC,Red,Tan,44.0,40500.0,17450,17200,$15k-$20k,wddgf8bb1af458547
+2014-12-18 10:00:00,2014-12,2011,3,Mazda,Cx-7,SUV,Unknown,IL,Gray,Unknown,,39550.0,11650,12400,$10k-$15k,jm3er2a56b0393448
+2014-12-18 10:00:00,2014-12,2007,7,Lexus,Rx 350,SUV,automatic,SC,Turquoise,Gray,39.0,101413.0,12300,12000,$10k-$15k,2t2hk31u67c018109
+2014-12-18 10:00:00,2014-12,2012,2,Chrysler,200,Sedan,automatic,GA,Brown,Tan,38.0,31277.0,11600,11400,$10k-$15k,1c3ccbcb5cn176230
+2014-12-18 10:00:00,2014-12,2008,6,Suzuki,Xl7,SUV,automatic,IL,Gray,Unknown,,67846.0,6700,7300,$5k-$10k,2s3da417086120581
+2014-12-18 10:00:00,2014-12,2009,5,Mercedes-Benz,E-Class,Sedan,automatic,IL,White,Unknown,,37595.0,19450,19300,$15k-$20k,wdbuf22xx9b362424
+2014-12-18 10:00:00,2014-12,2001,13,Chrysler,Sebring,Convertible,automatic,SC,Blue,Off-White,,203805.0,150,900,Under $5k,1c3el65u21n720811
+2014-12-18 10:00:00,2014-12,2001,13,Nissan,Pathfinder,SUV,automatic,PR,Beige,Beige,,210216.0,1350,600,Under $5k,jn8dr09x61w565086
+2014-12-18 10:00:00,2014-12,2007,7,Dodge,Charger,Sedan,automatic,GA,White,Gray,,71934.0,4650,7200,$5k-$10k,2b3ka43gx7h878693
+2014-12-18 10:00:00,2014-12,2006,8,Cadillac,Dts,Sedan,automatic,IN,Silver,Black,34.0,116653.0,5125,5100,$5k-$10k,1g6kd57y96u145886
+2014-12-18 10:00:00,2014-12,2005,9,Chevrolet,Suburban,SUV,automatic,GA,Gold,Tan,,242339.0,2225,3800,Under $5k,3gnfk16z55g215271
+2014-12-18 10:00:00,2014-12,2013,1,Toyota,Corolla,Sedan,automatic,IL,Blue,Unknown,,9243.0,13150,10400,$10k-$15k,2t1bu4eexdc035133
+2014-12-18 10:00:00,2014-12,2012,2,Kia,Forte,Sedan,automatic,GA,Black,Gray,42.0,31793.0,9725,10200,$10k-$15k,knafu4a25c5623964
+2014-12-18 10:00:00,2014-12,2002,12,Acura,Tl,Sedan,Unknown,IL,Black,Unknown,,200397.0,1875,1400,Under $5k,19uua56622a058617
+2014-12-18 10:00:00,2014-12,2012,2,Scion,Tc,Hatchback,manual,SC,Black,Black,3.0,51069.0,12200,11500,$10k-$15k,jtkjf5c70c3026005
+2014-12-18 10:00:00,2014-12,2008,6,Chevrolet,Silverado 1500,Extended Cab,automatic,GA,Blue,Beige,36.0,105993.0,10100,11800,$10k-$15k,1gcec19c68z270812
+2014-12-18 10:00:00,2014-12,2008,6,Mazda,Cx-7,SUV,automatic,IL,Purple,Unknown,,94795.0,6975,5500,$5k-$10k,jm3er293580200718
+2014-12-18 10:00:00,2014-12,2010,4,Mercedes-Benz,Glk-Class,SUV,automatic,IL,Black,Unknown,,66210.0,18650,18600,$15k-$20k,wdcgg8hb4af376501
+2014-12-18 10:00:00,2014-12,2002,12,Ford,Escape,SUV,automatic,IL,Gray,Unknown,,102351.0,2825,3150,Under $5k,1fmcu04122ke09642
+2014-12-18 10:00:00,2014-12,2006,8,Lexus,Is 350,Sedan,automatic,GA,Black,Black,,119984.0,10350,10200,$10k-$15k,jthbe262862002296
+2014-12-18 10:00:00,2014-12,2012,2,Lexus,Ct 200H,Hatchback,automatic,GA,Gray,Black,31.0,29850.0,20700,21100,$20k+,jthkd5bh6c2053824
+2014-12-18 10:00:00,2014-12,2013,1,Infiniti,G Sedan,G Sedan,automatic,IL,Black,Black,48.0,44299.0,21100,23000,$20k+,jn1cv6ar6dm752804
+2014-12-18 10:00:00,2014-12,2011,3,Buick,Regal,Sedan,automatic,IL,White,Beige,2.0,37758.0,11750,11900,$10k-$15k,2g4gn5ecxb9206723
+2014-12-18 10:00:00,2014-12,2013,1,Nissan,Quest,Minivan,automatic,TN,Unknown,Beige,48.0,22090.0,22600,25100,$20k+,jn8ae2kp5d9062883
+2014-12-18 10:00:00,2014-12,2007,7,Mitsubishi,Raider,Extended Cab,automatic,GA,Red,Black,29.0,115352.0,4625,4900,Under $5k,1z7hc22k87s233910
+2014-12-18 10:00:00,2014-12,2013,1,Dodge,Avenger,Sedan,automatic,GA,White,Beige,,35889.0,10300,9300,$5k-$10k,1c3cdzab5dn652146
+2014-12-18 10:00:00,2014-12,1998,16,Nissan,Pathfinder,SUV,automatic,IL,Burgundy,Unknown,,248816.0,850,800,Under $5k,jn8ar05y0ww259655
+2014-12-18 10:00:00,2014-12,2006,8,Kia,Rio,Sedan,automatic,GA,Silver,Black,,182744.0,1400,2150,Under $5k,knade123066035429
+2014-12-18 10:00:00,2014-12,2008,6,Cadillac,Escalade,SUV,automatic,GA,Gray,Black,,129334.0,17100,17000,$15k-$20k,1gyfk63838r211168
+2014-12-18 10:00:00,2014-12,2007,7,Honda,Fit,Hatchback,automatic,GA,Black,Black,,96722.0,4650,5600,$5k-$10k,jhmgd38627s046634
+2014-12-18 10:00:00,2014-12,2012,2,Dodge,Caliber,Wagon,automatic,GA,Silver,Black,33.0,58896.0,8325,9300,$5k-$10k,1c3cdwda0cd535662
+2014-12-18 10:00:00,2014-12,2006,8,BMW,3 Series,Sedan,Unknown,IL,Blue,Unknown,,79490.0,7725,7500,$5k-$10k,wbavd13596kt80232
+2014-12-18 10:00:00,2014-12,2012,2,Acura,Tl,Sedan,automatic,GA,Gray,Gray,44.0,38959.0,20600,20900,$20k+,19uua8f50ca025125
+2014-12-18 10:00:00,2014-12,2013,1,Honda,Insight,Hatchback,automatic,IL,Gray,Gray,46.0,11953.0,14100,13800,$10k-$15k,jhmze2h73ds003912
+2014-12-18 10:00:00,2014-12,2008,6,Dodge,Caliber,Wagon,manual,GA,Black,Gray,,103697.0,4350,3300,Under $5k,1b3hb78k98d769517
+2014-12-18 10:00:00,2014-12,2008,6,BMW,X5,SUV,automatic,GA,Gray,Tan,36.0,75799.0,16200,16500,$15k-$20k,5uxfe43528l019930
+2014-12-18 10:00:00,2014-12,2007,7,Ford,Edge,SUV,automatic,GA,Beige,Tan,35.0,119082.0,8175,8200,$5k-$10k,2fmdk38c47bb00926
+2014-12-18 10:00:00,2014-12,2004,10,Cadillac,Cts,Sedan,automatic,IL,White,Unknown,,96907.0,4400,5300,$5k-$10k,1g6dm577740128296
+2014-12-18 10:00:00,2014-12,2006,8,Dodge,Ram Pickup 2500,Quad Cab,automatic,IL,White,Gray,19.0,240702.0,11950,7000,$5k-$10k,3d7ks28c36g280455
+2014-12-18 10:00:00,2014-12,2009,5,Ford,Ranger,Regular Cab,automatic,IN,White,Black,43.0,74932.0,6775,7200,$5k-$10k,1ftyr10d59pa50351
+2014-12-18 10:00:00,2014-12,2002,12,Mazda,Millenia,Sedan,automatic,GA,Silver,Gray,,149653.0,1100,1400,Under $5k,jm1ta221821738458
+2014-12-18 10:00:00,2014-12,2011,3,Honda,Cr-V,SUV,Unknown,GA,Gray,Black,41.0,24855.0,18150,20200,$20k+,5j6re4h75bl117361
+2014-12-18 10:00:00,2014-12,2010,4,Ford,Focus,Sedan,automatic,IL,Gray,Gray,28.0,31973.0,7875,8900,$5k-$10k,1fahp3fn6aw277372
+2014-12-18 10:00:00,2014-12,2012,2,Nissan,Altima,Sedan,automatic,IL,Gray,Unknown,,30029.0,12700,22600,$20k+,1n4al2ap9cc250607
+2014-12-18 10:00:00,2014-12,2012,2,Chevrolet,Malibu,Sedan,automatic,IN,Silver,Gray,41.0,87167.0,8150,7700,$5k-$10k,1g1za5eu7cf387461
+2014-12-18 10:00:00,2014-12,2012,2,Nissan,Altima,Sedan,automatic,GA,Black,Black,36.0,66175.0,9600,9400,$5k-$10k,1n4al2ap7cn451782
+2014-12-18 10:00:00,2014-12,2005,9,Chevrolet,Equinox,SUV,automatic,IL,Gray,Unknown,,94451.0,4550,6000,$5k-$10k,2cndl73f656199731
+2014-12-18 10:00:00,2014-12,2006,8,Infiniti,Fx35,SUV,automatic,IL,Blue,Unknown,,75932.0,13200,12100,$10k-$15k,jnras08w36x206338
+2014-12-18 10:00:00,2014-12,2013,1,Ford,Focus,Sedan,automatic,GA,Blue,Black,,62188.0,9250,6900,$5k-$10k,1fadp3f2xdl164857
+2014-12-18 10:00:00,2014-12,2013,1,Nissan,Frontier,Crew Cab,automatic,GA,Blue,Gray,29.0,19321.0,21900,17900,$15k-$20k,1n6ad0ev3dn733520
+2014-12-18 10:00:00,2014-12,2014,0,Nissan,Altima,Sedan,automatic,TN,Unknown,Gray,47.0,37074.0,15150,13800,$10k-$15k,1n4al3ap4ec151394
+2014-12-18 10:00:00,2014-12,2012,2,Chevrolet,Silverado 1500,Crew Cab,automatic,SC,Blue,Black,,86642.0,21200,22500,$20k+,1gcpkse73cf207283
+2014-12-18 10:00:00,2014-12,2012,2,Acura,Tsx,Sedan,automatic,GA,Gray,Gray,27.0,28953.0,17200,16900,$15k-$20k,jh4cu2f47cc004801
+2014-12-18 10:00:00,2014-12,2001,13,Honda,Odyssey,Minivan,automatic,GA,Silver,Beige,27.0,173840.0,1150,1150,Under $5k,2hkrl18511h584806
+2014-12-18 10:00:00,2014-12,2007,7,Lexus,Gx,Unknown,automatic,GA,Black,Gray,33.0,95847.0,16600,16600,$15k-$20k,jtjbt20xx70143957
+2014-12-18 10:00:00,2014-12,2001,13,Saturn,S-Series,Sedan,Unknown,IL,Green,Unknown,,127252.0,1025,800,Under $5k,1g8zh52891z303933
+2014-12-18 10:00:00,2014-12,2011,3,Ford,Explorer,SUV,automatic,IL,White,Unknown,,75521.0,20400,22200,$20k+,1fmhk8f85bga82578
+2014-12-18 10:00:00,2014-12,2005,9,Chrysler,300,Sedan,automatic,IL,Black,Gray,2.0,159833.0,3850,4000,Under $5k,2c3aa63h25h551236
+2014-12-18 10:00:00,2014-12,2006,8,Ford,Escape,SUV,automatic,IL,Green,Gray,22.0,87214.0,6900,6400,$5k-$10k,1fmcu041x6ka28742
+2014-12-18 10:00:00,2014-12,2009,5,Chevrolet,Malibu,Sedan,automatic,IN,Beige,Black,24.0,118139.0,6225,6100,$5k-$10k,1g1zj57b694194637
+2014-12-18 10:00:00,2014-12,2006,8,Mercedes-Benz,M-Class,SUV,automatic,GA,Silver,Black,25.0,110872.0,9750,8300,$5k-$10k,4jgbb86ex6a011851
+2014-12-18 10:00:00,2014-12,2006,8,Toyota,Corolla,Sedan,automatic,GA,White,Black,33.0,123013.0,4200,6600,$5k-$10k,1nxbr32e96z591578
+2014-12-18 10:00:00,2014-12,2014,0,Nissan,Altima,Sedan,automatic,TN,Black,Black,5.0,19490.0,16650,21000,$20k+,1n4al3ap0en256244
+2014-12-18 10:00:00,2014-12,2008,6,Toyota,Sienna,Minivan,automatic,IL,Blue,Unknown,,104619.0,9825,9000,$5k-$10k,5tdzk22c68s222765
+2014-12-18 10:00:00,2014-12,2006,8,Lexus,Is 250,Sedan,automatic,GA,Blue,Black,,127233.0,8450,7500,$5k-$10k,jthck262765004715
+2014-12-18 10:00:00,2014-12,2013,1,Nissan,Rogue,SUV,automatic,IL,Gray,Black,27.0,29665.0,17400,15200,$15k-$20k,jn8as5mv8dw147000
+2014-12-18 10:00:00,2014-12,2013,1,Toyota,Sienna,Minivan,automatic,IL,Red,Unknown,,27938.0,25700,25300,$20k+,5tdxk3dc3ds309026
+2014-12-18 10:00:00,2014-12,2009,5,Mercedes-Benz,S-Class,Sedan,automatic,GA,Black,Black,39.0,124983.0,20600,18000,$15k-$20k,wddng86xx9a266255
+2014-12-18 10:00:00,2014-12,2002,12,Mercury,Sable,Sedan,automatic,IL,Blue,Unknown,,166394.0,1150,275,Under $5k,1mefm50u42g645810
+2014-12-18 10:00:00,2014-12,2009,5,GMC,Yukon,SUV,automatic,GA,Black,Black,33.0,78574.0,24400,22200,$20k+,1gkfk03269r178056
+2014-12-18 10:00:00,2014-12,2007,7,Mitsubishi,Eclipse,Hatchback,automatic,GA,Silver,Black,,117465.0,4325,4500,Under $5k,4a3ak24fx7e034482
+2014-12-18 10:00:00,2014-12,2008,6,BMW,3 Series,Sedan,Unknown,IL,Blue,Unknown,,130115.0,7075,5400,$5k-$10k,wbavc93598k044018
+2014-12-18 10:00:00,2014-12,2006,8,Suzuki,Forenza,Sedan,automatic,IL,Red,Unknown,,118665.0,1200,2300,Under $5k,kl5jd56zx6k376820
+2014-12-18 10:00:00,2014-12,2012,2,Chevrolet,Silverado 1500,Crew Cab,automatic,GA,White,Black,47.0,29722.0,29900,30200,$20k+,3gcpkte74cg169759
+2014-12-18 10:00:00,2014-12,2005,9,Mercedes-Benz,E-Class,Wagon,automatic,IL,Gray,Unknown,,78130.0,7200,7700,$5k-$10k,wdbuh82j35x172356
+2014-12-18 10:00:00,2014-12,2012,2,Ford,Escape,SUV,automatic,IL,Blue,Tan,41.0,20381.0,16500,16800,$15k-$20k,1fmcu9d74ckb16531
+2014-12-18 10:00:00,2014-12,2011,3,Chrysler,300,Sedan,automatic,OH,Black,Black,,41811.0,19650,13300,$10k-$15k,2c3ca6ct6bh536456
+2014-12-18 10:00:00,2014-12,2011,3,Lincoln,Mks,Sedan,automatic,IL,Silver,Black,27.0,25115.0,18550,16700,$15k-$20k,1lnhl9dr0bg614723
+2014-12-18 10:00:00,2014-12,2005,9,Ford,Mustang,Coupe,automatic,GA,Blue,Black,27.0,86628.0,7550,9300,$5k-$10k,1zvft82h655236601
+2014-12-18 10:00:00,2014-12,2010,4,Honda,Accord,Sedan,automatic,SC,Silver,Gray,,127587.0,8675,9000,$5k-$10k,1hgcp3f80aa017949
+2014-12-18 10:00:00,2014-12,2014,0,Ford,Escape,SUV,automatic,IL,Gray,Gray,32.0,14335.0,20400,19700,$15k-$20k,1fmcu9g98eud10693
+2014-12-18 10:00:00,2014-12,2011,3,Ford,Escape,SUV,automatic,GA,Silver,Black,45.0,41577.0,14350,14600,$10k-$15k,1fmcu0egxbkb39594
+2014-12-18 10:00:00,2014-12,2008,6,Lexus,Rx 400H,SUV,automatic,FL,Black,Black,,108875.0,13400,12400,$10k-$15k,jtjgw31u782851662
+2014-12-18 10:00:00,2014-12,2010,4,Ford,F-150,Supercrew,automatic,IN,Gray,Gray,29.0,95975.0,18950,15400,$15k-$20k,1ftfw1ev7afd58391
+2014-12-18 10:00:00,2014-12,2013,1,Nissan,Pathfinder,SUV,automatic,IL,White,Beige,45.0,30936.0,22200,29200,$20k+,5n1ar2mm1dc606703
+2014-12-18 10:00:00,2014-12,2009,5,Saturn,Aura,Sedan,automatic,GA,White,Tan,4.0,107174.0,4650,5900,$5k-$10k,1g8zv57b49f118117
+2014-12-18 10:00:00,2014-12,2012,2,Chevrolet,Camaro,Coupe,automatic,GA,Blue,Gray,35.0,54937.0,16050,14200,$10k-$15k,2g1fb1e31c9188091
+2014-12-18 10:00:00,2014-12,2012,2,Ford,Fusion,Sedan,Unknown,IL,Gray,Unknown,,82968.0,9525,9500,$5k-$10k,3fahp0cg4cr226950
+2014-12-18 10:00:00,2014-12,2012,2,Chevrolet,Equinox,SUV,automatic,IN,Beige,Gray,27.0,97502.0,9625,9000,$5k-$10k,2gnalbek8c6327878
+2014-12-18 10:00:00,2014-12,2012,2,Buick,Verano,Sedan,automatic,IL,White,Gray,2.0,28776.0,13100,11400,$10k-$15k,1g4pp5sk5c4223312
+2014-12-18 10:00:00,2014-12,1999,15,Ford,Explorer,SUV,automatic,PR,Blue,Gray,1.0,1.0,1500,300,Under $5k,1fmzu32exxzc04778
+2014-12-18 10:00:00,2014-12,2014,0,Hyundai,Accent,Hatchback,automatic,GA,Black,Gray,2.0,30064.0,10600,8800,$5k-$10k,kmhct5aexeu153427
+2014-12-18 10:00:00,2014-12,2014,0,Kia,Optima,Sedan,automatic,GA,Silver,Gray,43.0,12261.0,15700,15600,$15k-$20k,5xxgm4a72eg277664
+2014-12-18 10:00:00,2014-12,2014,0,Ford,Explorer,SUV,automatic,IL,Black,Black,48.0,22473.0,31200,32600,$20k+,1fm5k8f81egc37389
+2014-12-18 10:00:00,2014-12,2014,0,Ford,Focus,Hatchback,automatic,IL,Gray,Black,39.0,15493.0,12750,12200,$10k-$15k,1fadp3k20el302980
+2014-12-18 10:00:00,2014-12,2008,6,BMW,750I,Unknown,automatic,GA,Black,Tan,27.0,84445.0,15700,15000,$15k-$20k,wbahl83538dt12234
+2014-12-18 10:00:00,2014-12,2011,3,Suzuki,Sx4,Sedan,automatic,GA,Silver,Black,35.0,38329.0,5750,6200,$5k-$10k,js2yc5a28b6304027
+2014-12-18 10:00:00,2014-12,2013,1,Kia,Rio,Sedan,automatic,GA,White,Gray,24.0,40690.0,9725,8300,$5k-$10k,knadn4a36d6128231
+2014-12-18 10:00:00,2014-12,2006,8,Lexus,Gx,Unknown,automatic,GA,Gold,Tan,35.0,72235.0,16300,17700,$15k-$20k,jtjbt20xx60124419
+2014-12-18 10:00:00,2014-12,2010,4,Audi,A4,Sedan,automatic,IL,Gray,Black,29.0,31445.0,19950,19400,$15k-$20k,wauffafl0an016846
+2014-12-18 10:00:00,2014-12,2007,7,Cadillac,Escalade Esv,SUV,automatic,GA,Black,Black,29.0,156222.0,13250,13000,$10k-$15k,1gyfk66827r296157
+2014-12-18 10:00:00,2014-12,2012,2,Ford,Mustang,Coupe,manual,SC,Black,Black,37.0,41392.0,13100,11500,$10k-$15k,1zvbp8am2c5271442
+2014-12-18 10:00:00,2014-12,2012,2,BMW,750Li,Unknown,automatic,GA,Unknown,Black,4.0,22528.0,47600,40000,$20k+,wbakb8c52cc962499
+2014-12-18 10:00:00,2014-12,2002,12,Subaru,Outback,Wagon,automatic,IL,White,Unknown,,114439.0,3150,2850,Under $5k,4s3bh675827623656
+2014-12-18 10:00:00,2014-12,1997,17,BMW,3 Series,Sedan,automatic,GA,Burgundy,Tan,,251755.0,700,1100,Under $5k,wbacd4328vav47568
+2014-12-18 10:00:00,2014-12,2013,1,Ford,C-Max Hybrid,Wagon,automatic,IL,White,Beige,28.0,13936.0,17500,16000,$15k-$20k,1fadp5bu7dl515291
+2014-12-18 10:00:00,2014-12,2004,10,Nissan,Quest,Minivan,automatic,GA,Silver,Gray,28.0,155709.0,2350,2900,Under $5k,5n1bv28u94n354939
+2014-12-18 10:00:00,2014-12,2013,1,Lexus,Rx 350,SUV,automatic,IL,Black,Unknown,,24758.0,35900,34500,$20k+,2t2bk1ba8dc155949
+2014-12-18 10:00:00,2014-12,2013,1,Nissan,Pathfinder,SUV,automatic,IL,Black,Black,49.0,13699.0,23900,23000,$20k+,5n1ar2mm2dc602594
+2014-12-18 10:00:00,2014-12,2002,12,Dodge,Caravan,Minivan,automatic,GA,Green,Tan,,194140.0,750,500,Under $5k,1b4gp25b62b509546
+2014-12-18 10:00:00,2014-12,2002,12,Buick,Rendezvous,SUV,automatic,IL,Silver,Unknown,,110495.0,2450,2500,Under $5k,3g5db03e92s510417
+2014-12-18 10:00:00,2014-12,2005,9,Dodge,Ram Pickup 1500,Quad Cab,automatic,GA,Red,Beige,37.0,105968.0,10900,10700,$10k-$15k,1d7hu18d45s208291
+2014-12-18 10:00:00,2014-12,2013,1,Nissan,Murano,SUV,automatic,TN,Unknown,Tan,45.0,18382.0,23800,27400,$20k+,jn8az1mw6dw321515
+2014-12-18 10:00:00,2014-12,2012,2,Toyota,Tundra,Double Cab,automatic,GA,Silver,Gray,24.0,67010.0,14900,12700,$10k-$15k,5tfru5f13cx026256
+2014-12-18 10:00:00,2014-12,2012,2,Toyota,Tundra,Crewmax Cab,automatic,GA,White,Silver,49.0,74434.0,21100,21600,$20k+,5tfey5f1xcx116832
+2014-12-18 10:00:00,2014-12,2004,10,Nissan,Xterra,SUV,automatic,GA,Silver,Gray,27.0,138265.0,3525,3300,Under $5k,5n1ed28t14c666384
+2014-12-18 10:00:00,2014-12,2010,4,Volkswagen,Jetta,Wagon,automatic,GA,Black,Black,24.0,121330.0,8725,8300,$5k-$10k,3vwtl7aj3am666950
+2014-12-18 10:00:00,2014-12,2013,1,Toyota,Corolla,Sedan,automatic,GA,Black,Black,19.0,49505.0,11550,8100,$5k-$10k,5yfbu4ee6dp107476
+2014-12-18 10:00:00,2014-12,2007,7,Toyota,Rav4,SUV,automatic,GA,Gold,Beige,19.0,94806.0,10400,7500,$5k-$10k,jtmbk31v976018079
+2014-12-18 10:00:00,2014-12,2007,7,Toyota,Matrix,Unknown,automatic,GA,Blue,Black,35.0,93763.0,5750,6600,$5k-$10k,2t1kr32e17c657236
+2014-12-18 10:00:00,2014-12,2012,2,Chevrolet,Equinox,SUV,automatic,IN,Black,Gray,48.0,66890.0,13700,14400,$10k-$15k,2gnfleek5c6358786
+2014-12-18 10:00:00,2014-12,2011,3,Chevrolet,Malibu,Sedan,automatic,IL,Silver,Unknown,,78625.0,7500,6700,$5k-$10k,1g1zb5e16bf254000
+2014-12-18 10:00:00,2014-12,2014,0,Ford,E-Series Wagon,Van,Unknown,IL,White,Gray,38.0,20877.0,19450,19000,$15k-$20k,1fbne3bl3eda82486
+2014-12-18 10:00:00,2014-12,2014,0,Ford,Fusion,Sedan,automatic,IL,Red,Gray,2.0,43057.0,14250,11500,$10k-$15k,3fa6p0h77er206470
+2014-12-18 10:00:00,2014-12,2007,7,Toyota,Sienna,Minivan,automatic,IL,Silver,Unknown,,201041.0,4125,3600,Under $5k,5tdzk23c47s043766
+2014-12-18 10:00:00,2014-12,2011,3,Porsche,Panamera,Sedan,automatic,GA,White,Tan,,49592.0,44900,45800,$20k+,wp0aa2a77bl011507
+2014-12-18 10:00:00,2014-12,2007,7,Jeep,Grand Cherokee,SUV,automatic,IL,Red,Unknown,,76017.0,18250,19600,$15k-$20k,1j8hr78377c631331
+2014-12-18 10:00:00,2014-12,2010,4,Honda,Civic,Coupe,automatic,GA,Blue,Gray,27.0,59847.0,7750,8000,$5k-$10k,2hgfg1b62ah509700
+2014-12-18 10:00:00,2014-12,2002,12,Ford,Escape,SUV,Unknown,IL,Black,Unknown,,136433.0,2325,3000,Under $5k,1fmyu04182kc39048
+2014-12-18 10:00:00,2014-12,2009,5,Honda,Odyssey,Minivan,automatic,IL,Silver,Unknown,,259908.0,2125,3400,Under $5k,5fnrl38259b033662
+2014-12-18 10:00:00,2014-12,2007,7,Dodge,Caravan,Minivan,automatic,IL,Blue,Unknown,,110306.0,2825,2900,Under $5k,1d4gp45r17b158499
+2014-12-18 10:00:00,2014-12,2012,2,Nissan,Altima,Sedan,automatic,IL,White,Tan,19.0,33128.0,12500,12200,$10k-$15k,1n4al2ap9cn419917
+2014-12-18 10:00:00,2014-12,2008,6,Ford,F-250 Super Duty,Supercab,automatic,SC,White,Gray,35.0,190936.0,5325,9500,$5k-$10k,1ftsx20rx8eb63669
+2014-12-18 10:00:00,2014-12,2012,2,Mitsubishi,Outlander Sport,SUV,automatic,IL,Black,Unknown,,34037.0,10000,9200,$5k-$10k,ja4ap3au6cz002994
+2014-12-18 10:00:00,2014-12,2006,8,Volvo,S60,Sedan,automatic,GA,Gray,Gray,36.0,162903.0,2100,3200,Under $5k,yv1rs592062519396
+2014-12-18 10:00:00,2014-12,2012,2,Volkswagen,Jetta,Sedan,automatic,IL,Gray,Gray,36.0,26819.0,13950,14400,$10k-$15k,3vwlp7aj6cm347422
+2014-12-18 10:00:00,2014-12,2013,1,Nissan,Sentra,Sedan,automatic,IL,White,Gray,34.0,12235.0,12650,11400,$10k-$15k,3n1ab7ap3dl785581
+2014-12-18 10:00:00,2014-12,2014,0,Toyota,Prius,Hatchback,automatic,GA,White,Gray,43.0,12612.0,19150,19700,$15k-$20k,jtdkn3du6e0371745
+2014-12-18 10:00:00,2014-12,2012,2,BMW,5 Series,Sedan,automatic,GA,Gray,Beige,44.0,90638.0,24300,22000,$20k+,wbaxg5c55cdw85301
+2014-12-18 10:00:00,2014-12,2005,9,Acura,Tl,Sedan,automatic,IL,Green,Unknown,,88184.0,7700,8300,$5k-$10k,19uua66215a020576
+2014-12-18 10:00:00,2014-12,2002,12,Mitsubishi,Diamante,Sedan,automatic,SC,Silver,Gray,,222285.0,425,900,Under $5k,6mmap67p32t001589
+2014-12-18 10:00:00,2014-12,2006,8,Mercedes-Benz,M-Class,SUV,automatic,IL,Silver,Unknown,,99908.0,10100,9500,$5k-$10k,4jgbb86ex6a116938
+2014-12-18 10:00:00,2014-12,2014,0,Kia,Forte,Sedan,automatic,GA,White,Gray,47.0,4281.0,13200,13400,$10k-$15k,knafx4a69e5200107
+2014-12-18 10:00:00,2014-12,2014,0,Dodge,Avenger,Sedan,automatic,IL,Gray,Unknown,,8551.0,12350,12200,$10k-$15k,1c3cdzab9en116589
+2014-12-18 10:00:00,2014-12,2003,11,Volvo,V70,Wagon,automatic,IL,Red,Unknown,,123654.0,1700,2000,Under $5k,yv1sw61t132297141
+2014-12-18 10:00:00,2014-12,1999,15,Pontiac,Grand Am,Sedan,automatic,GA,Red,Tan,,373703.0,150,1100,Under $5k,1g2ne52t9xm933432
+2014-12-18 10:00:00,2014-12,2004,10,Lincoln,Town Car,Sedan,automatic,GA,Silver,Gray,35.0,148407.0,2750,4000,Under $5k,1lnhm81w74y602177
+2014-12-18 10:00:00,2014-12,2013,1,Nissan,Murano,SUV,automatic,TN,Gray,Black,33.0,22001.0,19000,17500,$15k-$20k,jn8az1mu3dw213917
+2014-12-18 10:00:00,2014-12,2010,4,Mercedes-Benz,E-Class,Sedan,automatic,GA,Red,Burgundy,31.0,56754.0,21800,20600,$20k+,wddhf5gb2aa068498
+2014-12-18 10:00:00,2014-12,2014,0,Nissan,Altima,Sedan,automatic,TN,Black,Beige,49.0,41548.0,14750,16600,$15k-$20k,1n4al3ap1en232504
+2014-12-18 10:10:00,2014-12,2012,2,Dodge,Challenger,Coupe,manual,IN,Red,Black,46.0,61561.0,18650,17000,$15k-$20k,2c3cdybt1ch155359
+2014-12-18 10:10:00,2014-12,2009,5,Ford,Escape,SUV,automatic,IN,Gray,Black,32.0,82032.0,8425,8000,$5k-$10k,1fmcu03729ka43097
+2014-12-18 10:10:00,2014-12,2007,7,Ford,Explorer,SUV,Unknown,IN,White,Tan,24.0,148348.0,5250,4400,Under $5k,1fmeu74e77ua96233
+2014-12-18 10:10:00,2014-12,2011,3,Kia,Sportage,SUV,automatic,IN,Brown,Gray,42.0,25006.0,16600,18500,$15k-$20k,kndpcca20b7078487
+2014-12-18 10:10:00,2014-12,2002,12,Honda,Civic,Sedan,automatic,FL,Silver,Gray,19.0,168373.0,2250,1400,Under $5k,1hges16572l062071
+2014-12-18 10:10:00,2014-12,2009,5,Toyota,Camry,Sedan,automatic,IN,Red,Gray,28.0,94088.0,7800,8900,$5k-$10k,4t4be46k09r095936
+2014-12-18 10:10:00,2014-12,2012,2,Toyota,Camry,Sedan,automatic,IN,Gray,Black,36.0,54810.0,13450,12700,$10k-$15k,4t1bf1fk0cu540477
+2014-12-18 10:10:00,2014-12,2011,3,Kia,Sorento,SUV,automatic,IN,Black,Gray,35.0,70694.0,11400,9800,$5k-$10k,5xyktca13bg138766
+2014-12-18 10:10:00,2014-12,2004,10,Chevrolet,Malibu,Sedan,automatic,IN,White,Beige,,124572.0,3225,4800,Under $5k,1g1zu54864f214687
+2014-12-18 10:10:00,2014-12,2007,7,Lexus,Es 350,Sedan,automatic,IN,White,Beige,19.0,127318.0,9050,7100,$5k-$10k,jthbj46g672066227
+2014-12-18 10:10:00,2014-12,2000,14,Audi,A4,Sedan,manual,IN,Black,Black,,139429.0,1600,550,Under $5k,waudh28d3ya037530
+2014-12-18 10:10:00,2014-12,2008,6,Ford,Escape,SUV,Unknown,IN,Beige,Gray,46.0,59709.0,6475,9000,$5k-$10k,1fmcu92z98kb09442
+2014-12-18 10:10:00,2014-12,2014,0,Dodge,Avenger,Sedan,automatic,IN,Gray,Black,5.0,9365.0,12300,12500,$10k-$15k,1c3cdzab3en181910
+2014-12-18 10:10:00,2014-12,2013,1,Chevrolet,Captiva Sport,SUV,automatic,IN,Silver,Gray,45.0,27502.0,13200,14700,$10k-$15k,3gnfl2ek0ds514055
+2014-12-18 10:10:00,2014-12,2003,11,Ford,Explorer,SUV,automatic,IN,Brown,Beige,,132937.0,2400,2100,Under $5k,1fmzu73k53uc78922
+2014-12-18 10:15:00,2014-12,2005,9,Kia,Spectra,Sedan,automatic,SC,Silver,Gray,,137631.0,1250,2100,Under $5k,knafe121355146794
+2014-12-18 10:15:00,2014-12,2008,6,Pontiac,G6,Coupe,automatic,SC,Gray,Black,,101870.0,4875,4700,Under $5k,1g2zh17n484171396
+2014-12-18 10:15:00,2014-12,2007,7,Ford,Explorer,SUV,automatic,FL,Black,Beige,,113915.0,5825,5700,$5k-$10k,1fmeu63e37ub33323
+2014-12-18 10:15:00,2014-12,2008,6,Dodge,Charger,Sedan,automatic,FL,Silver,Black,,122640.0,5725,6300,$5k-$10k,2b3ka43r58h195996
+2014-12-18 10:30:00,2014-12,2012,2,Ford,Fusion,Sedan,automatic,IL,Silver,Black,34.0,66055.0,9800,10600,$10k-$15k,3fahp0jgxcr302934
+2014-12-18 10:30:00,2014-12,2013,1,Ford,Fusion,Sedan,automatic,TX,Unknown,Tan,35.0,30457.0,13800,14300,$10k-$15k,3fa6p0h71dr323203
+2014-12-18 10:30:00,2014-12,2014,0,Ford,F-150,Supercab,automatic,TX,Unknown,Gray,49.0,20564.0,23500,22500,$20k+,1ftfx1cf4eke00621
+2014-12-18 10:30:00,2014-12,2007,7,Ford,F-250 Super Duty,Crew Cab,automatic,MN,White,Gray,27.0,121768.0,14300,13900,$10k-$15k,1ftsw21p17ea27641
+2014-12-18 10:30:00,2014-12,2014,0,Chrysler,Town And Country,Minivan,automatic,NE,Beige,Black,38.0,38340.0,17300,17700,$15k-$20k,2c4rc1bg8er206999
+2014-12-18 10:30:00,2014-12,2005,9,Ford,F-150,Supercrew,automatic,MN,Black,Black,24.0,106390.0,11100,10300,$10k-$15k,1ftpw14515fa00134
+2014-12-18 10:30:00,2014-12,2011,3,Lincoln,Mks,Sedan,automatic,TX,Unknown,Black,47.0,17382.0,19550,19800,$15k-$20k,1lnhl9dr8bg614579
+2014-12-18 10:30:00,2014-12,2014,0,Ford,Taurus,Sedan,automatic,IL,Black,Tan,29.0,41344.0,16350,15800,$15k-$20k,1fahp2f80eg101356
+2014-12-18 10:30:00,2014-12,2015,-1,Mazda,Cx-5,SUV,automatic,TX,Gray,Black,45.0,19898.0,19650,19600,$15k-$20k,jm3ke2cy8f0433587
+2014-12-18 10:30:00,2014-12,2013,1,Nissan,Versa,Sedan,automatic,NE,Blue,Black,35.0,18679.0,9275,9400,$5k-$10k,3n1cn7apxdl822593
+2014-12-18 10:30:00,2014-12,2001,13,Ford,F-150,Supercrew,Unknown,OK,Red,Unknown,,202105.0,2875,2400,Under $5k,1ftrw07l81ke37997
+2014-12-18 10:30:00,2014-12,2014,0,Ford,Mustang,Coupe,automatic,TX,Unknown,Black,48.0,18904.0,23100,23900,$20k+,1zvbp8cf4e5311778
+2014-12-18 10:30:00,2014-12,2006,8,Hyundai,Santa Fe,SUV,Unknown,OK,Gray,Unknown,,142165.0,3400,2700,Under $5k,km8sc13d46u079867
+2014-12-18 10:30:00,2014-12,2014,0,Jeep,Grand Cherokee,SUV,automatic,NE,White,Black,42.0,13785.0,32600,32000,$20k+,1c4rjfbg0ec516060
+2014-12-18 10:35:00,2014-12,2002,12,Chevrolet,Monte Carlo,Coupe,automatic,FL,Red,Tan,,1.0,3475,400,Under $5k,2g1ww15e229184183
+2014-12-18 10:35:00,2014-12,2003,11,BMW,3 Series,Sedan,automatic,FL,White,Tan,,135092.0,3225,3300,Under $5k,wbaew53443pn31601
+2014-12-18 10:35:00,2014-12,2005,9,Toyota,4Runner,SUV,automatic,FL,Black,Tan,,137962.0,8275,7000,$5k-$10k,jtebu14r850060462
+2014-12-18 10:35:00,2014-12,2005,9,Chevrolet,Trailblazer,SUV,automatic,FL,Black,Black,,132490.0,3075,2500,Under $5k,1gnds13s452259544
+2014-12-18 10:45:00,2014-12,2000,14,Pontiac,Grand Prix,Sedan,automatic,MN,Black,Black,,237864.0,700,600,Under $5k,1g2wp52k5yf242152
+2014-12-18 10:45:00,2014-12,2005,9,Ford,Explorer,Unknown,automatic,MN,Gray,Tan,,144852.0,2650,3900,Under $5k,1fmdu73k35za44679
+2014-12-18 10:45:00,2014-12,2005,9,Ford,F-150,Supercrew,automatic,MN,Silver,Gray,,108362.0,11100,7200,$5k-$10k,1ftpw14565ke78220
+2014-12-18 10:45:00,2014-12,2005,9,Volvo,S40,Sedan,automatic,MN,Black,Black,27.0,108238.0,3450,3900,Under $5k,yv1ms382652048210
+2014-12-18 10:45:00,2014-12,2002,12,Ford,Escape,SUV,automatic,MN,Gray,Gray,,141503.0,2125,2300,Under $5k,1fmyu04152kc36205
+2014-12-18 10:45:00,2014-12,2000,14,Chevrolet,Silverado 1500,Extended Cab,automatic,MN,Red,Gray,29.0,133215.0,4100,4600,Under $5k,2gcek19t2y1172758
+2014-12-18 10:45:00,2014-12,2011,3,Dodge,Journey,SUV,automatic,MN,Unknown,Black,4.0,75791.0,10850,10900,$10k-$15k,3d4ph1fg2bt548950
+2014-12-18 10:45:00,2014-12,2002,12,Ford,F-350 Super Duty,Supercab,automatic,MN,Green,Tan,19.0,303124.0,3700,2000,Under $5k,1ftsx31f02ea75313
+2014-12-18 10:45:00,2014-12,2005,9,Volkswagen,Jetta,Sedan,automatic,MN,Silver,Gray,,173835.0,2000,2500,Under $5k,3vwsf71k95m617365
+2014-12-18 10:45:00,2014-12,2007,7,Chrysler,Pacifica,Wagon,automatic,MN,Red,Gray,,142813.0,2750,3000,Under $5k,2a8gm68x27r115912
+2014-12-18 10:45:00,2014-12,2010,4,Chevrolet,Impala,Sedan,automatic,MN,Black,Gray,35.0,141149.0,4250,4900,Under $5k,2g1wb5ek1a1138477
+2014-12-18 10:45:00,2014-12,2003,11,Subaru,Forester,Unknown,manual,MN,Silver,Gray,,145961.0,3375,2400,Under $5k,jf1sg65693g702372
+2014-12-18 10:45:00,2014-12,2004,10,Volkswagen,Touareg,SUV,automatic,MN,Red,Gray,,77160.0,6125,6400,$5k-$10k,wvgcm77l24d078168
+2014-12-18 10:45:00,2014-12,2005,9,Chrysler,Town And Country,Minivan,automatic,MN,Gold,Gray,,155396.0,2000,1900,Under $5k,2c4gp44r05r385454
+2014-12-18 10:45:00,2014-12,2002,12,Ford,Focus,Sedan,automatic,MN,Silver,Gray,,148315.0,1125,550,Under $5k,1fahp36372w273332
+2014-12-18 10:45:00,2014-12,2003,11,Ford,Taurus,Sedan,automatic,MN,Gold,Tan,,82959.0,2050,3400,Under $5k,1fafp55u63a182824
+2014-12-18 10:45:00,2014-12,1999,15,Ford,F-250 Super Duty,Extended Cab,automatic,MN,Blue,Gray,,187295.0,2975,2600,Under $5k,1ftnx21l8xea95121
+2014-12-18 10:45:00,2014-12,2008,6,Chevrolet,Suburban,SUV,automatic,MN,Gray,Tan,36.0,96800.0,17000,18800,$15k-$20k,3gnfk163x8g198824
+2014-12-18 10:45:00,2014-12,2013,1,Hyundai,Accent,Hatchback,automatic,MN,Blue,Black,37.0,19441.0,10400,10300,$10k-$15k,kmhcu5ae3du060521
+2014-12-18 10:45:00,2014-12,2002,12,Ford,Econoline Cargo,Van,automatic,MN,White,Gray,,194593.0,1475,400,Under $5k,1ftne24l32ha73780
+2014-12-18 10:45:00,2014-12,2012,2,Ford,Fusion,Sedan,automatic,MN,Black,Gray,39.0,34627.0,12550,12900,$10k-$15k,3fahp0ja9cr365258
+2014-12-18 10:45:00,2014-12,2012,2,Ford,E-Series Wagon,Van,automatic,MN,White,Gray,37.0,54567.0,16300,16800,$15k-$20k,1fbss3bl1cda42352
+2014-12-18 10:45:00,2014-12,2004,10,Ford,Expedition,SUV,automatic,MN,Green,Tan,,155354.0,3850,3600,Under $5k,1fmpu18l64lb87591
+2014-12-18 10:45:00,2014-12,2013,1,Chevrolet,Malibu,Sedan,automatic,MN,Blue,Gray,47.0,85654.0,8775,9200,$5k-$10k,1g11a5sa1df170979
+2014-12-18 10:45:00,2014-12,2004,10,Chevrolet,Blazer,SUV,automatic,MN,Gold,Tan,,158472.0,2075,1100,Under $5k,1gndt13x14k158100
+2014-12-18 10:45:00,2014-12,2003,11,Ford,F-150,Supercrew,automatic,MN,Beige,Gray,,187878.0,4825,5450,$5k-$10k,1ftrw08l03kd28919
+2014-12-18 10:45:00,2014-12,2004,10,Chevrolet,Astro,Minivan,automatic,MN,Gray,Gray,,149101.0,1800,2000,Under $5k,1gndm19x04b114867
+2014-12-18 10:45:00,2014-12,2003,11,Subaru,Legacy,Wagon,automatic,MN,Blue,Gray,,210485.0,1500,900,Under $5k,4s3bh635137311279
+2014-12-18 11:00:00,2014-12,2005,9,Kia,Amanti,Sedan,automatic,AZ,Black,Gray,,96209.0,3100,4000,Under $5k,knald124755066592
+2014-12-18 11:00:00,2014-12,2009,5,Chevrolet,Trailblazer,SUV,automatic,NE,Blue,Gray,41.0,97223.0,8100,8900,$5k-$10k,1gndt33s392102117
+2014-12-18 11:00:00,2014-12,2004,10,Mercedes-Benz,Clk-Class,Convertible,automatic,TX,Silver,Black,,82923.0,8100,4900,Under $5k,wdbtk75g94t012723
+2014-12-18 11:00:00,2014-12,2007,7,Cadillac,Escalade,SUV,automatic,NE,Burgundy,Tan,,114034.0,17850,16400,$15k-$20k,1gyfk63877r263658
+2014-12-18 11:00:00,2014-12,2003,11,Chevrolet,Corvette,Coupe,manual,AZ,Black,Black,33.0,98848.0,13850,14600,$10k-$15k,1g1yy12s735109037
+2014-12-18 11:00:00,2014-12,2003,11,Toyota,4Runner,SUV,automatic,TX,Gray,Gray,,167151.0,4750,4800,Under $5k,jtezu14r330015683
+2014-12-18 11:00:00,2014-12,2013,1,Infiniti,G Sedan,G Sedan,automatic,TX,Gray,Black,39.0,18642.0,23400,22500,$20k+,jn1cv6ap9dm712134
+2014-12-18 11:00:00,2014-12,2007,7,Chrysler,Pacifica,Wagon,automatic,LA,White,Unknown,,124700.0,3625,3900,Under $5k,2a8gm48l17r121184
+2014-12-18 11:00:00,2014-12,2006,8,Chevrolet,Cobalt,Coupe,automatic,AZ,Yellow,Gray,,92084.0,3150,4000,Under $5k,1g1ak15f367872408
+2014-12-18 11:00:00,2014-12,2004,10,Chrysler,Pacifica,Unknown,automatic,TX,Blue,Gray,25.0,203375.0,1350,1500,Under $5k,2c8gm68474r639631
+2014-12-18 11:00:00,2014-12,2013,1,Volkswagen,Passat,Sedan,automatic,FL,Gray,Black,48.0,16967.0,20100,20000,$20k+,1vwbn7a36dc111049
+2014-12-18 11:00:00,2014-12,2001,13,Lincoln,Town Car,Sedan,automatic,AZ,Silver,Gray,,158803.0,1000,1900,Under $5k,1lnhm81w51y703973
+2014-12-18 11:00:00,2014-12,2004,10,Chevrolet,Blazer,SUV,automatic,NV,Burgundy,Unknown,,158862.0,1725,400,Under $5k,1gncs13x44k154637
+2014-12-18 11:00:00,2014-12,2014,0,Mazda,Mazda3,Sedan,automatic,AZ,Silver,Black,36.0,13654.0,18350,19000,$15k-$20k,jm1bm1w76e1129823
+2014-12-18 11:00:00,2014-12,2008,6,GMC,Sierra 1500,Crew Cab,automatic,TX,Gray,Black,35.0,85461.0,15150,13200,$10k-$15k,3gtec13c58g243402
+2014-12-18 11:00:00,2014-12,1999,15,Honda,Odyssey,Unknown,automatic,LA,Gray,Unknown,,145029.0,1450,700,Under $5k,2hkrl1867xh542044
+2014-12-18 11:00:00,2014-12,2014,0,Hyundai,Elantra,Sedan,automatic,SC,Gray,Gray,1.0,20599.0,12950,8100,$5k-$10k,5npdh4ae5eh478694
+2014-12-18 11:00:00,2014-12,2006,8,Ford,F250,Unknown,automatic,NV,White,Gray,,230483.0,2350,2050,Under $5k,1fdsx20p16ec91628
+2014-12-18 11:00:00,2014-12,2013,1,Mercedes-Benz,S-Class,Sedan,automatic,TX,Black,Black,39.0,25361.0,55100,54500,$20k+,wddng7db3da509950
+2014-12-18 11:00:00,2014-12,1991,23,Nissan,Maxima,Sedan,automatic,FL,Black,Gray,2.0,177167.0,575,400,Under $5k,jn1hj01p5mt524361
+2014-12-18 11:00:00,2014-12,2006,8,Ford,Econoline Wagon,Van,automatic,NE,Silver,Gray,19.0,146799.0,4325,4700,Under $5k,1fbne31l66hb41672
+2014-12-18 11:00:00,2014-12,2007,7,Kia,Rio,Sedan,Unknown,AZ,Black,Unknown,,122423.0,2250,2000,Under $5k,knade123576279336
+2014-12-18 11:00:00,2014-12,2013,1,Ram,1500,Crew Cab,automatic,TX,Red,Gray,3.0,32629.0,27300,24300,$20k+,1c6rr7lt6ds639772
+2014-12-18 11:00:00,2014-12,2013,1,Chevrolet,Captiva Sport,SUV,automatic,TX,Gray,Black,43.0,67744.0,10450,10600,$10k-$15k,3gnfl1ek3ds509085
+2014-12-18 11:00:00,2014-12,2013,1,Ford,Explorer,SUV,automatic,TX,Silver,Tan,,64414.0,23000,23100,$20k+,1fm5k7f84dga45361
+2014-12-18 11:00:00,2014-12,2014,0,Ram,1500,Quad Cab,automatic,SC,Black,Gray,3.0,34342.0,25500,23100,$20k+,1c6rr7gt1es367336
+2014-12-18 11:00:00,2014-12,2002,12,Ford,Focus,Sedan,automatic,SC,Black,Gray,2.0,163087.0,1075,400,Under $5k,1fafp34392w247759
+2014-12-18 11:00:00,2014-12,2006,8,Toyota,Corolla,Sedan,automatic,AZ,Silver,Black,,161239.0,3425,3900,Under $5k,1nxbr32e76z660669
+2014-12-18 11:00:00,2014-12,2004,10,Dodge,Dakota,Quad Cab,automatic,NE,Black,Black,,145836.0,4325,6100,$5k-$10k,1d7hg38n64s525466
+2014-12-18 11:00:00,2014-12,2004,10,Infiniti,Fx35,SUV,automatic,FL,Orange,Brown,26.0,217055.0,4275,5700,$5k-$10k,jnras08u44x107538
+2014-12-18 11:00:00,2014-12,2013,1,Kia,Forte,Sedan,automatic,AZ,Gray,Black,45.0,18315.0,12300,13100,$10k-$15k,knafw4a32d5701301
+2014-12-18 11:00:00,2014-12,2011,3,Mercedes-Benz,M-Class,SUV,automatic,TX,Black,Brown,41.0,44016.0,25600,26750,$20k+,4jgbb5gb9ba739240
+2014-12-18 11:00:00,2014-12,2002,12,Pontiac,Grand Am,Sedan,automatic,NE,Red,Gray,,110817.0,1925,2200,Under $5k,1g2nw52e42c319952
+2014-12-18 11:00:00,2014-12,2004,10,Jeep,Liberty,SUV,automatic,AZ,Green,Black,39.0,112120.0,3825,5100,$5k-$10k,1j4gk48k44w199024
+2014-12-18 11:00:00,2014-12,2008,6,Honda,Odyssey,Minivan,automatic,AZ,Silver,Gray,,131272.0,5875,6900,$5k-$10k,5fnrl38248b004927
+2014-12-18 11:00:00,2014-12,2000,14,Chevrolet,Suburban,SUV,Unknown,AZ,Black,Unknown,,148065.0,2300,1500,Under $5k,3gnec16t5yg179588
+2014-12-18 11:00:00,2014-12,2014,0,Chevrolet,Captiva Sport,SUV,automatic,NV,Black,Unknown,,19313.0,16750,3500,Under $5k,3gnal4ek9es607888
+2014-12-18 11:00:00,2014-12,2008,6,Audi,A3,Wagon,automatic,AZ,Black,Black,,123536.0,6000,6250,$5k-$10k,wauhf78p98a193540
+2014-12-18 11:00:00,2014-12,2001,13,Toyota,Avalon,Sedan,automatic,AZ,Silver,Gray,2.0,80548.0,3400,3500,Under $5k,4t1bf28b11u135468
+2014-12-18 11:00:00,2014-12,2003,11,Pontiac,Grand Am,Sedan,automatic,LA,Silver,Unknown,,162316.0,825,200,Under $5k,1g2nf52fx3c266944
+2014-12-18 11:00:00,2014-12,2006,8,Honda,Accord,Sedan,manual,TX,Silver,Gray,,101443.0,6075,5700,$5k-$10k,1hgcm55806a160798
+2014-12-18 11:00:00,2014-12,2008,6,Volkswagen,Jetta,Sedan,manual,AZ,Gray,Black,23.0,93096.0,4250,4300,Under $5k,3vwjm71k98m084357
+2014-12-18 11:00:00,2014-12,2013,1,Audi,A6,Sedan,automatic,TX,Black,Gray,36.0,22220.0,41800,39750,$20k+,wauhgafc7dn017423
+2014-12-18 11:00:00,2014-12,2003,11,Ford,Explorer,SUV,automatic,FL,Gray,Beige,,131190.0,1900,3000,Under $5k,1fmzu62k63ua21862
+2014-12-18 11:00:00,2014-12,2003,11,Ford,F-350 Super Duty,Crew Cab,automatic,AZ,Gray,Gray,24.0,99362.0,13650,17500,$15k-$20k,1ftsw31f03ea60962
+2014-12-18 11:00:00,2014-12,2007,7,Mazda,Rx8,Unknown,Unknown,TX,White,Black,2.0,88644.0,5025,4800,Under $5k,jm1fe173270210157
+2014-12-18 11:00:00,2014-12,2014,0,Toyota,Corolla,Sedan,automatic,SC,Silver,Black,1.0,15451.0,13850,7000,$5k-$10k,5yfburhexep141706
+2014-12-18 11:00:00,2014-12,2006,8,Kia,Spectra,Sedan,Unknown,AZ,Blue,Unknown,,114241.0,2775,1500,Under $5k,knafe121865256841
+2014-12-18 11:00:00,2014-12,2007,7,Dodge,Ram Pickup 3500,Quad Cab,manual,NE,Burgundy,Tan,,151948.0,14650,11000,$10k-$15k,3d7mx48a47g813001
+2014-12-18 11:00:00,2014-12,2010,4,Mazda,Mazda3,Sedan,automatic,PR,Black,Black,25.0,51804.0,8225,7200,$5k-$10k,jm1bl1sf2a1105903
+2014-12-18 11:00:00,2014-12,2013,1,Nissan,Sentra,Sedan,automatic,TX,Gray,Gray,,14028.0,12600,13500,$10k-$15k,3n1ab7ap3dl766142
+2014-12-18 11:00:00,2014-12,2006,8,Volkswagen,Jetta,Sedan,automatic,AZ,Red,Beige,,138086.0,3025,2800,Under $5k,3vwsf81k26m746393
+2014-12-18 11:00:00,2014-12,2007,7,Dodge,Grand Caravan,Minivan,automatic,TX,Blue,Gray,,106242.0,4050,4250,Under $5k,2d4gp44lx7r165725
+2014-12-18 11:00:00,2014-12,2002,12,Infiniti,G20,Sedan,automatic,NV,Black,Unknown,2.0,153752.0,1525,1850,Under $5k,jnkcp11ax2t504352
+2014-12-18 11:00:00,2014-12,2006,8,Kia,Sedona,Minivan,automatic,PR,Gold,Beige,23.0,77320.0,4400,2500,Under $5k,kndmb233066067135
+2014-12-18 11:00:00,2014-12,2007,7,Chevrolet,Equinox,SUV,Unknown,AZ,White,Unknown,,146867.0,4050,2350,Under $5k,2cndl73f276230928
+2014-12-18 11:00:00,2014-12,2005,9,Dodge,Ram Pickup 1500,Quad Cab,automatic,TX,Gray,Gray,19.0,173849.0,5200,2900,Under $5k,1d7ha18d65s150564
+2014-12-18 11:00:00,2014-12,2003,11,Honda,Odyssey,Minivan,Unknown,LA,Blue,Unknown,,198207.0,1675,800,Under $5k,5fnrl18943b087043
+2014-12-18 11:00:00,2014-12,2003,11,Honda,Accord,Sedan,automatic,AZ,Black,Tan,,199360.0,2400,1800,Under $5k,1hgcm66333a010317
+2014-12-18 11:00:00,2014-12,2000,14,Chevrolet,Monte Carlo,Coupe,automatic,NE,Red,Tan,,177336.0,1450,1700,Under $5k,2g1wx12k5y9200036
+2014-12-18 11:00:00,2014-12,2010,4,Buick,Enclave,SUV,automatic,FL,Black,Beige,,74518.0,15600,15000,$15k-$20k,5galrbed2aj153292
+2014-12-18 11:00:00,2014-12,2008,6,Chrysler,Town And Country,Minivan,automatic,AZ,Red,Gray,2.0,128631.0,4425,2600,Under $5k,2a8hr44h68r620555
+2014-12-18 11:00:00,2014-12,2005,9,Lincoln,Aviator,SUV,automatic,AZ,Gold,Beige,,189590.0,1925,3400,Under $5k,5lmeu68hx5zj04126
+2014-12-18 11:00:00,2014-12,2008,6,Dodge,Caliber,Wagon,automatic,TX,Silver,Gray,,216283.0,1750,1700,Under $5k,1b3hb28b68d650861
+2014-12-18 11:00:00,2014-12,2010,4,Mitsubishi,Lancer,Sedan,manual,TX,Gray,Black,24.0,108328.0,5350,5100,$5k-$10k,ja32u2fu6au013895
+2014-12-18 11:00:00,2014-12,2014,0,Audi,Allroad,Wagon,automatic,TX,White,Black,49.0,6287.0,35700,36500,$20k+,wa1ufafl7ea008941
+2014-12-18 11:00:00,2014-12,2005,9,Chevrolet,Impala,Sedan,automatic,NE,Burgundy,Tan,26.0,92329.0,2625,5400,$5k-$10k,2g1wh52k459391075
+2014-12-18 11:00:00,2014-12,2012,2,Toyota,Camry,Sedan,automatic,TX,White,Gray,47.0,27699.0,14800,14000,$10k-$15k,4t1bf1fk4cu565138
+2014-12-18 11:00:00,2014-12,2012,2,Mercedes-Benz,C-Class,Coupe,automatic,TX,Unknown,Tan,29.0,22240.0,24200,22750,$20k+,wddgj4hb1cf909381
+2014-12-18 11:00:00,2014-12,2014,0,Volvo,S60,Sedan,automatic,AZ,Silver,Beige,35.0,19221.0,21500,22200,$20k+,yv1612fs5e1298441
+2014-12-18 11:00:00,2014-12,2004,10,Nissan,Xterra,SUV,automatic,NE,Beige,Gray,29.0,83441.0,4125,5600,$5k-$10k,5n1ed28y14c636524
+2014-12-18 11:00:00,2014-12,1999,15,Dodge,Ram Pickup 1500,Extended Cab,automatic,NE,White,Gray,,130579.0,2825,2700,Under $5k,1b7hf13y6xj594185
+2014-12-18 11:00:00,2014-12,2001,13,Oldsmobile,Alero,Sedan,automatic,AZ,White,Gray,,184133.0,800,700,Under $5k,1g3nl52t31c205877
+2014-12-18 11:00:00,2014-12,2007,7,GMC,Sierra 1500,Crew Cab,automatic,LA,Black,Unknown,,111813.0,16050,15100,$15k-$20k,2gtec13j271620385
+2014-12-18 11:00:00,2014-12,2010,4,Dodge,Grand Caravan,Minivan,automatic,AZ,White,Gray,,91030.0,6725,7700,$5k-$10k,2d4rn4de0ar331483
+2014-12-18 11:00:00,2014-12,2011,3,GMC,Sierra 1500,Crew Cab,automatic,AZ,Blue,Black,29.0,36366.0,19500,19100,$15k-$20k,3gtp1uea0bg336685
+2014-12-18 11:00:00,2014-12,2009,5,Chevrolet,Silverado 1500,Extended Cab,automatic,TX,Gray,Gray,,114639.0,12950,11500,$10k-$15k,1gcec29089z156047
+2014-12-18 11:00:00,2014-12,2006,8,Kia,Optima,Sedan,automatic,AZ,Black,Blue,,118035.0,3025,3300,Under $5k,knagd126065469687
+2014-12-18 11:00:00,2014-12,2005,9,Nissan,Altima,Sedan,automatic,LA,Unknown,Unknown,,102232.0,3500,5200,$5k-$10k,1n4al11d45n905084
+2014-12-18 11:00:00,2014-12,2014,0,Ford,Focus,Sedan,automatic,TX,Black,Gray,44.0,13472.0,12750,12500,$10k-$15k,1fadp3f26el270546
+2014-12-18 11:00:00,2014-12,1997,17,Ford,Mustang,Convertible,automatic,NV,Green,Unknown,2.0,160782.0,600,600,Under $5k,1falp45x6vf176860
+2014-12-18 11:00:00,2014-12,1999,15,Chevrolet,Blazer,SUV,automatic,NV,Blue,Unknown,2.0,143086.0,1200,700,Under $5k,1gndt13w7x2175446
+2014-12-18 11:00:00,2014-12,2014,0,Honda,Accord,Sedan,automatic,AZ,Silver,Black,,12091.0,18800,18800,$15k-$20k,1hgcr2f51ea030175
+2014-12-18 11:00:00,2014-12,2009,5,Ford,F-150,Supercrew,automatic,NE,White,Tan,43.0,90965.0,16000,16700,$15k-$20k,1ftrw148x9fa93292
+2014-12-18 11:00:00,2014-12,2007,7,Pontiac,G6,Sedan,automatic,NE,Blue,Black,,137292.0,3250,4600,Under $5k,1g2zh58n174181176
+2014-12-18 11:00:00,2014-12,2004,10,Pontiac,Grand Prix,Sedan,automatic,NV,White,Gray,2.0,110362.0,3275,600,Under $5k,2g2ws522341158735
+2014-12-18 11:00:00,2014-12,2003,11,Acura,Mdx,SUV,automatic,AZ,Silver,Black,,239369.0,2550,3000,Under $5k,2hnyd18643h503739
+2014-12-18 11:00:00,2014-12,2009,5,Mitsubishi,Galant,Sedan,automatic,FL,Gray,Black,,47067.0,6675,8200,$5k-$10k,4a3ab36f49e004156
+2014-12-18 11:00:00,2014-12,2006,8,Saab,9-7X,SUV,automatic,TX,White,Black,,111334.0,3850,4900,Under $5k,5s3et13m062806221
+2014-12-18 11:00:00,2014-12,2006,8,Mercedes-Benz,Clk-Class,Coupe,automatic,TX,Silver,Gray,34.0,80345.0,8700,8300,$5k-$10k,wdbtj56j46f167036
+2014-12-18 11:00:00,2014-12,2013,1,Ford,E-Series Wagon,Van,automatic,NV,White,Unknown,,38773.0,17000,11500,$10k-$15k,1fbne3bl0dda04911
+2014-12-18 11:00:00,2014-12,2011,3,Dodge,Avenger,Sedan,automatic,TX,White,Tan,4.0,65459.0,9675,9700,$5k-$10k,1b3bd2fgxbn510005
+2014-12-18 11:00:00,2014-12,2013,1,Chevrolet,Malibu,Sedan,automatic,AZ,Silver,Black,,41510.0,12650,13100,$10k-$15k,1g11e5sa4df307319
+2014-12-18 11:00:00,2014-12,2013,1,Ford,Flex,Wagon,automatic,LA,Black,Unknown,,34430.0,20600,19000,$15k-$20k,2fmgk5c87dbd04031
+2014-12-18 11:00:00,2014-12,2005,9,Toyota,Camry Solara,Convertible,automatic,AZ,Gray,Gray,,133121.0,5725,4500,Under $5k,4t1fa38p45u051278
+2014-12-18 11:00:00,2014-12,2009,5,Jeep,Grand Cherokee,SUV,automatic,AZ,Blue,Gray,,71431.0,8500,8200,$5k-$10k,1j8gs48k19c532822
+2014-12-18 11:00:00,2014-12,2002,12,Chevrolet,Monte Carlo,Coupe,Unknown,AZ,Green,Unknown,,107532.0,2175,600,Under $5k,2g1ww12e829149314
+2014-12-18 11:00:00,2014-12,2013,1,Chevrolet,Silverado 1500,Regular Cab,automatic,TX,White,Black,49.0,19902.0,15850,16100,$15k-$20k,1gcncpex3dz227079
+2014-12-18 11:00:00,2014-12,2014,0,Chevrolet,Suburban,SUV,automatic,AZ,Black,Black,49.0,4532.0,40200,37900,$20k+,1gnskje77er219904
+2014-12-18 11:00:00,2014-12,2000,14,Ford,Expedition,Unknown,automatic,NV,White,Unknown,2.0,146466.0,1925,750,Under $5k,1fmru17l1ylc48085
+2014-12-18 11:00:00,2014-12,2009,5,Chevrolet,Malibu,Sedan,automatic,AZ,White,Gray,31.0,116692.0,5125,4900,Under $5k,1g1zg57b09f113151
+2014-12-18 11:00:00,2014-12,2007,7,Honda,Civic,Sedan,Unknown,FL,Red,Beige,22.0,95740.0,6450,6300,$5k-$10k,1hgfa16537l123382
+2014-12-18 11:00:00,2014-12,2011,3,Mercedes-Benz,M-Class,SUV,automatic,TX,Black,Brown,34.0,32572.0,26700,26250,$20k+,4jgbb5gb8ba653885
+2014-12-18 11:00:00,2014-12,2005,9,Chevrolet,Cavalier,Coupe,automatic,LA,Blue,Unknown,,194551.0,575,400,Under $5k,1g1jh12f557193189
+2014-12-18 11:00:00,2014-12,2002,12,Chevrolet,S-10,Extended Cab,automatic,NE,Black,Gray,,158670.0,2625,2400,Under $5k,1gcct19w228237031
+2014-12-18 11:00:00,2014-12,2006,8,Chevrolet,Tahoe,SUV,automatic,TX,White,Gray,,185973.0,4575,5200,$5k-$10k,1gnek13zx6r154226
+2014-12-18 11:00:00,2014-12,2001,13,Volkswagen,Passat,Sedan,automatic,AZ,Silver,Gray,,162795.0,625,1700,Under $5k,wvwrh63b91p144493
+2014-12-18 11:00:00,2014-12,2012,2,GMC,Acadia,SUV,automatic,FL,White,Beige,,25654.0,29400,28500,$20k+,1gkkrted9cj248360
+2014-12-18 11:00:00,2014-12,2010,4,Mazda,Mazda3,Sedan,automatic,TX,Gray,Black,34.0,64024.0,8500,9100,$5k-$10k,jm1bl1s54a1123018
+2014-12-18 11:30:00,2014-12,2013,1,Volkswagen,Jetta,Sedan,automatic,CA,Blue,Black,27.0,36874.0,11050,11500,$10k-$15k,3vwdp7aj4dm419482
+2014-12-18 11:30:00,2014-12,2014,0,Ram,1500,Quad Cab,automatic,AZ,Black,Gray,39.0,21375.0,24200,24000,$20k+,1c6rr7gt6es239710
+2014-12-18 11:30:00,2014-12,2012,2,Toyota,Corolla,Sedan,automatic,CA,Silver,Gray,19.0,42726.0,9400,9700,$5k-$10k,2t1bu4ee7cc756752
+2014-12-18 11:30:00,2014-12,2006,8,Land Rover,Range,Unknown,automatic,AZ,Gray,Beige,,58771.0,20400,17600,$15k-$20k,salmf13456a226518
+2014-12-18 11:30:00,2014-12,2009,5,Chevrolet,Suburban,SUV,automatic,CA,Black,Black,35.0,78948.0,25000,27500,$20k+,1gnfk36y09r209337
+2014-12-18 11:30:00,2014-12,2013,1,Hyundai,Elantra,Sedan,automatic,CA,Blue,Beige,27.0,41232.0,11200,11300,$10k-$15k,kmhdh4ae6du797764
+2014-12-18 11:30:00,2014-12,2009,5,Chevrolet,Silverado 2500Hd,Crew Cab,automatic,CA,White,Gray,29.0,39498.0,22100,21000,$20k+,1gchk43k29f151885
+2014-12-18 11:30:00,2014-12,2014,0,Ford,Mustang,Convertible,automatic,CA,Silver,Black,44.0,45376.0,14650,17200,$15k-$20k,1zvbp8em2e5236512
+2014-12-18 11:30:00,2014-12,2000,14,Buick,Lesabre,Sedan,automatic,AZ,Beige,Beige,,115087.0,2025,1700,Under $5k,1g4hr54k7yu344670
+2014-12-18 11:30:00,2014-12,2010,4,Suzuki,Sx4,Sedan,automatic,PR,Beige,Black,36.0,52284.0,4125,4300,Under $5k,js2yc5a27a6304065
+2014-12-18 11:30:00,2014-12,2011,3,Chevrolet,Express Cargo,Van,automatic,CA,White,Gray,19.0,89928.0,12150,10500,$10k-$15k,1gcwggba2b1127401
+2014-12-18 11:30:00,2014-12,2013,1,Chevrolet,Impala,Sedan,automatic,AZ,Gray,Black,41.0,43838.0,10800,11400,$10k-$15k,2g1wg5e30d1196336
+2014-12-18 11:30:00,2014-12,2014,0,Chevrolet,Silverado 1500,Crew Cab,automatic,AZ,Black,Black,,3564.0,37200,37250,$20k+,3gcuksec9eg428274
+2014-12-18 11:30:00,2014-12,2011,3,Ford,Escape,SUV,Unknown,AB,Gold,Black,21.0,138990.0,8175,10750,$10k-$15k,1fmcu9dg1bka59087
+2014-12-18 11:30:00,2014-12,2008,6,Mitsubishi,Lancer,Sedan,automatic,PR,Gray,Black,22.0,104476.0,3950,3700,Under $5k,ja3au16u48u000529
+2014-12-18 11:30:00,2014-12,2009,5,Chevrolet,Silverado 2500Hd,Crew Cab,Unknown,CA,Silver,Unknown,,63339.0,27700,36000,$20k+,1gchk53659f156149
+2014-12-18 11:30:00,2014-12,2008,6,Toyota,Highlander Hybrid,SUV,automatic,PR,Gold,Beige,,150914.0,12350,9000,$5k-$10k,jteew44a182019988
+2014-12-18 11:30:00,2014-12,2014,0,Ford,Explorer,SUV,automatic,AZ,Gray,Black,4.0,24882.0,30900,30200,$20k+,1fm5k8f80egc24696
+2014-12-18 11:30:00,2014-12,2002,12,Toyota,Highlander,SUV,automatic,AZ,Blue,Gray,,174049.0,5350,1825,Under $5k,jtegf21a720068097
+2014-12-18 11:30:00,2014-12,2012,2,Ford,F-150,Supercrew,automatic,CA,White,Black,48.0,33992.0,44300,49000,$20k+,1ftfw1r69cfb55508
+2014-12-18 11:30:00,2014-12,2013,1,Mazda,Cx-9,SUV,automatic,AZ,Black,Gray,42.0,42123.0,18700,19100,$15k-$20k,jm3tb2ca9d0404886
+2014-12-18 11:30:00,2014-12,1994,20,Chevrolet,Camaro,Hatchback,manual,AZ,Red,Black,,169820.0,700,900,Under $5k,2g1fp22s8r2210527
+2014-12-18 11:45:00,2014-12,2002,12,Pontiac,Grand Am,Sedan,automatic,NV,Red,Unknown,,85414.0,1550,2700,Under $5k,1g2nf52f52c113970
+2014-12-18 11:45:00,2014-12,2011,3,Ford,Mustang,Coupe,automatic,NV,Blue,Black,24.0,65847.0,11700,11000,$10k-$15k,1zvbp8am5b5120576
+2014-12-18 11:45:00,2014-12,2002,12,Pontiac,Firebird,Hatchback,automatic,NV,Red,Unknown,,164028.0,1400,1750,Under $5k,2g2fs22k322118547
+2014-12-18 11:45:00,2014-12,2007,7,Cadillac,Escalade,SUV,automatic,NV,Beige,Unknown,,103636.0,18600,15250,$15k-$20k,1gyfk63827r331574
+2014-12-18 11:45:00,2014-12,2006,8,Toyota,Camry,Sedan,automatic,NV,Silver,Unknown,,101169.0,5875,3900,Under $5k,4t1be32k46u143556
+2014-12-18 11:45:00,2014-12,2005,9,Toyota,Camry,Sedan,automatic,NV,White,Unknown,,130107.0,5625,4600,Under $5k,4t1bf32kx5u083245
+2014-12-18 11:45:00,2014-12,2007,7,Jeep,Wrangler,SUV,manual,NV,Green,Black,29.0,87967.0,15150,13000,$10k-$15k,1j4ga39157l108190
+2014-12-18 11:45:00,2014-12,2005,9,Dodge,Grand Caravan,Minivan,automatic,NV,White,Unknown,,184061.0,950,1400,Under $5k,1d4gp24rx5b120952
+2014-12-18 11:45:00,2014-12,2006,8,Ford,Five Hundred,Sedan,automatic,NV,Blue,Unknown,,113043.0,2575,3500,Under $5k,1fafp24136g117274
+2014-12-18 11:45:00,2014-12,2002,12,Ford,Ranger,Supercab,automatic,NV,Yellow,Unknown,,126180.0,4400,4100,Under $5k,1ftyr44u12pa08874
+2014-12-18 11:45:00,2014-12,2005,9,Nissan,Armada,SUV,automatic,NV,Gray,Unknown,,141389.0,5950,5800,$5k-$10k,5n1aa08a55n714081
+2014-12-18 11:45:00,2014-12,2006,8,Chrysler,Town And Country,Minivan,automatic,NV,Silver,Unknown,,121698.0,2100,1800,Under $5k,1a4gp45r86b741268
+2014-12-18 11:50:00,2014-12,1996,18,Nissan,Truck,Regular Cab,manual,VA,Green,Gray,2.0,125071.0,1325,600,Under $5k,1n6sd11s3tc315846
+2014-12-18 11:50:00,2014-12,2002,12,Honda,Accord,Coupe,automatic,VA,Silver,Gray,2.0,129241.0,2550,600,Under $5k,1hgcg32482a014897
+2014-12-18 11:50:00,2014-12,2013,1,Hyundai,Accent,Sedan,automatic,VA,White,Beige,,24972.0,9975,5600,$5k-$10k,kmhct4ae7du452091
+2014-12-18 11:50:00,2014-12,2014,0,Ford,Flex,Wagon,automatic,VA,Burgundy,Beige,,10977.0,24800,17600,$15k-$20k,2fmhk6c81ebd29888
+2014-12-18 11:50:00,2014-12,2005,9,Nissan,Maxima,Sedan,automatic,VA,Blue,Gray,,176167.0,2425,1800,Under $5k,1n4ba41e05c855624
+2014-12-18 11:50:00,2014-12,2004,10,Honda,Civic,Sedan,automatic,VA,Gray,Gray,1.0,226479.0,1725,700,Under $5k,2hges16524h628539
+2014-12-18 12:00:00,2014-12,2014,0,Nissan,Gt-R,Coupe,automatic,CA,White,Black,36.0,5250.0,79000,77000,$20k+,jn1ar5efxem270747
+2014-12-18 12:00:00,2014-12,2011,3,Subaru,Outback,Wagon,automatic,CA,Gray,Black,43.0,24909.0,21400,22400,$20k+,4s4brdkc3b2418066
+2014-12-18 12:00:00,2014-12,2012,2,Ford,Focus,Hatchback,automatic,CA,White,Beige,46.0,48952.0,10050,11700,$10k-$15k,1fahp3m24cl423300
+2014-12-18 12:00:00,2014-12,2013,1,Honda,Accord,Sedan,automatic,CA,White,Beige,49.0,25128.0,21000,21800,$20k+,1hgcr3f82da030541
+2014-12-18 12:00:00,2014-12,2010,4,Toyota,Yaris,Sedan,manual,CA,Green,Black,29.0,44205.0,8000,8300,$5k-$10k,jtdbt4k31a4069451
+2014-12-18 12:00:00,2014-12,2003,11,Dodge,Dakota,Quad Cab,Unknown,PR,Blue,Gray,25.0,181804.0,3650,2400,Under $5k,1d7hl38x73s316443
+2014-12-18 12:00:00,2014-12,2001,13,Buick,Regal,Sedan,automatic,NE,Silver,Gray,19.0,54210.0,900,500,Under $5k,2g4wb55k211127121
+2014-12-18 12:00:00,2014-12,1998,16,Volvo,S70,Sedan,automatic,CA,Silver,Gray,,179764.0,550,600,Under $5k,yv1ls5370w1480695
+2014-12-18 12:00:00,2014-12,2013,1,Ford,Edge,SUV,automatic,CA,Black,Black,43.0,15068.0,22400,22000,$20k+,2fmdk3jc7dbb30475
+2014-12-18 12:00:00,2014-12,2007,7,Hummer,H2,SUV,automatic,CA,Black,Black,34.0,113538.0,20500,22250,$20k+,5grgn23u77h106837
+2014-12-18 12:00:00,2014-12,2012,2,Nissan,Altima,Sedan,automatic,CA,Blue,Black,29.0,53958.0,10300,10000,$10k-$15k,1n4al2ap5cn576568
+2014-12-18 12:00:00,2014-12,2007,7,Toyota,Fj Cruiser,SUV,automatic,TX,Silver,Black,35.0,123381.0,13200,13000,$10k-$15k,jtebu11f070069489
+2014-12-18 12:00:00,2014-12,2011,3,Acura,Rdx,SUV,automatic,CA,Gray,Black,25.0,60189.0,19250,18100,$15k-$20k,5j8tb1h58ba002803
+2014-12-18 12:00:00,2014-12,2012,2,Ford,Fusion,Sedan,automatic,CA,Gray,Black,37.0,37315.0,11200,12200,$10k-$15k,3fahp0ha4cr310450
+2014-12-18 12:00:00,2014-12,2013,1,Nissan,Murano,SUV,automatic,CA,Gray,Beige,41.0,30212.0,24400,23000,$20k+,jn8az1mu0dw204818
+2014-12-18 12:00:00,2014-12,2007,7,Pontiac,G6,Sedan,automatic,CA,Silver,Black,3.0,96237.0,4775,4900,Under $5k,1g2zg58n674248468
+2014-12-18 12:00:00,2014-12,2013,1,Audi,Rs 5,Coupe,automatic,CA,Red,Gray,49.0,28238.0,56900,57250,$20k+,wuac6afr6da902467
+2014-12-18 12:00:00,2014-12,2005,9,Jaguar,S-Type,Sedan,automatic,CA,Silver,Unknown,,116008.0,3300,1300,Under $5k,sajwa01t85fn51539
+2014-12-18 12:00:00,2014-12,2013,1,Ford,Focus,Sedan,automatic,CA,Gray,Black,39.0,20149.0,11600,11600,$10k-$15k,1fadp3f23dl210769
+2014-12-18 12:00:00,2014-12,2010,4,Chevrolet,Aveo,Sedan,automatic,CA,White,Unknown,,143186.0,2850,2700,Under $5k,kl1td5de4ab102631
+2014-12-18 12:00:00,2014-12,2013,1,Chevrolet,Malibu,Sedan,automatic,TX,Blue,Black,36.0,47239.0,13550,13800,$10k-$15k,1g11h5sa5du132503
+2014-12-18 12:00:00,2014-12,2002,12,Volkswagen,Passat,Sedan,automatic,CA,Gray,Unknown,,127220.0,1925,1100,Under $5k,wvwpd63bx2p227239
+2014-12-18 12:00:00,2014-12,2002,12,Mercedes-Benz,S-Class,Sedan,automatic,CA,Black,Black,34.0,107989.0,3400,3800,Under $5k,wdbng70j32a234907
+2014-12-18 12:00:00,2014-12,2008,6,Dodge,Charger,Sedan,automatic,CA,Black,Black,4.0,105647.0,9325,9700,$5k-$10k,2b3la53h18h265673
+2014-12-18 12:00:00,2014-12,2004,10,Pontiac,Grand Prix,Sedan,Unknown,CA,Gold,Unknown,,121763.0,3000,1700,Under $5k,2g2wr544941334844
+2014-12-18 12:00:00,2014-12,2000,14,Nissan,Maxima,Sedan,automatic,TX,Black,Gray,,145992.0,1475,2000,Under $5k,jn1ca31d3yt704896
+2014-12-18 12:00:00,2014-12,2013,1,Ford,F-150,Supercrew,automatic,CA,Red,Red,46.0,13975.0,38800,40000,$20k+,1ftfw1et3dfa55126
+2014-12-18 12:00:00,2014-12,1995,19,Ford,Explorer,SUV,automatic,NE,Burgundy,Gray,2.0,164623.0,700,350,Under $5k,1fmdu34x3sza83092
+2014-12-18 12:00:00,2014-12,2012,2,Hyundai,Sonata,Sedan,automatic,CA,White,Beige,38.0,80181.0,9150,10100,$10k-$15k,5npeb4ac1ch308852
+2014-12-18 12:00:00,2014-12,2012,2,Ford,Focus,Hatchback,automatic,TX,Silver,Black,,40401.0,9650,9500,$5k-$10k,1fahp3k22cl478234
+2014-12-18 12:00:00,2014-12,2012,2,Ford,Escape,SUV,automatic,CA,Black,Black,43.0,49575.0,12350,14600,$10k-$15k,1fmcu0dg9ckc18905
+2014-12-18 12:00:00,2014-12,2005,9,Bentley,Continental Gt,Coupe,automatic,CA,Black,Black,42.0,91330.0,40200,44250,$20k+,scbcr63w75c023841
+2014-12-18 12:00:00,2014-12,2007,7,Chevrolet,Hhr,Unknown,automatic,NV,Red,Gray,27.0,88057.0,4250,2100,Under $5k,3gnda13d77s591375
+2014-12-18 12:00:00,2014-12,2004,10,Buick,Rendezvous,SUV,automatic,CA,White,Unknown,,132192.0,1825,2500,Under $5k,3g5db03e94s590692
+2014-12-18 12:00:00,2014-12,2014,0,BMW,X3,SUV,automatic,CA,Blue,Gray,49.0,14189.0,40800,41500,$20k+,5uxwx7c52e0e79374
+2014-12-18 12:00:00,2014-12,2004,10,Volvo,S60,Sedan,automatic,CA,Black,Beige,21.0,128927.0,2400,1500,Under $5k,yv1rs64a342388823
+2014-12-18 12:00:00,2014-12,2003,11,Oldsmobile,Alero,Sedan,automatic,CA,Blue,Gray,19.0,134170.0,1325,500,Under $5k,1g3nl52f73c288579
+2014-12-18 12:00:00,2014-12,2005,9,BMW,5 Series,Sedan,automatic,CA,Silver,Gray,19.0,103886.0,7475,4300,Under $5k,wbanb33595cn64872
+2014-12-18 12:00:00,2014-12,2006,8,Nissan,Pathfinder,SUV,automatic,CA,White,Beige,19.0,119209.0,6725,6800,$5k-$10k,5n1ar18u16c648490
+2014-12-18 12:00:00,2014-12,2005,9,Kia,Sorento,SUV,automatic,CA,White,Gray,24.0,168859.0,1250,1550,Under $5k,kndjc733855437474
+2014-12-18 12:00:00,2014-12,2013,1,Kia,Rio,Hatchback,automatic,CA,Black,Black,41.0,11342.0,10500,12000,$10k-$15k,knadn5a33d6283020
+2014-12-18 12:00:00,2014-12,2006,8,Pontiac,Grand Prix,Sedan,automatic,NV,Beige,Beige,21.0,131911.0,3100,3100,Under $5k,2g2wp582561170493
+2014-12-18 12:00:00,2014-12,2006,8,Nissan,Quest,Minivan,automatic,CA,Silver,Gray,35.0,81102.0,3425,6100,$5k-$10k,5n1bv28u36n109685
+2014-12-18 12:00:00,2014-12,2013,1,Ford,Edge,SUV,automatic,CA,Black,Black,41.0,14843.0,22400,22800,$20k+,2fmdk3jc0dbb22024
+2014-12-18 12:00:00,2014-12,2005,9,Hyundai,Elantra,Sedan,automatic,NV,Black,Gray,21.0,126978.0,1625,1600,Under $5k,kmhdn46d55u931061
+2014-12-18 12:00:00,2014-12,2008,6,Jeep,Wrangler,SUV,automatic,CA,Silver,Black,37.0,74449.0,16450,18100,$15k-$20k,1j8gb59148l514888
+2014-12-18 12:00:00,2014-12,2013,1,Honda,Fit,Hatchback,automatic,CA,White,Black,44.0,35979.0,11850,13900,$10k-$15k,jhmge8h55dc002716
+2014-12-18 12:00:00,2014-12,2008,6,Chevrolet,Tahoe,SUV,automatic,CA,Blue,Gray,19.0,99589.0,17250,15000,$15k-$20k,1gnfc13j88r124611
+2014-12-18 12:00:00,2014-12,2012,2,Honda,Civic,Coupe,automatic,CA,Silver,Gray,31.0,29967.0,11900,11500,$10k-$15k,2hgfg3b84ch522707
+2014-12-18 12:00:00,2014-12,2012,2,Ford,Focus,Hatchback,automatic,CA,Black,Black,45.0,21147.0,10650,11300,$10k-$15k,1fahp3k20cl290456
+2014-12-18 12:00:00,2014-12,2002,12,Honda,Civic,Sedan,automatic,CA,Black,Gray,22.0,136649.0,2500,3300,Under $5k,2hges26752h572066
+2014-12-18 12:00:00,2014-12,2013,1,Honda,Civic,Sedan,automatic,CA,Black,Black,37.0,20378.0,13600,14400,$10k-$15k,19xfb2f55de211579
+2014-12-18 12:00:00,2014-12,2012,2,Acura,Tl,Sedan,automatic,CA,Black,Black,34.0,28151.0,21900,21000,$20k+,19uua8f58ca025292
+2014-12-18 12:00:00,2014-12,2013,1,Chevrolet,Impala,Sedan,automatic,CA,Black,Black,4.0,38214.0,12800,13700,$10k-$15k,2g1wc5e31d1238203
+2014-12-18 12:00:00,2014-12,2009,5,Ford,Flex,Wagon,automatic,TX,Blue,Black,29.0,102092.0,9725,10500,$10k-$15k,2fmdk52cx9bb07998
+2014-12-18 12:00:00,2014-12,2004,10,Chevrolet,Monte Carlo,Coupe,automatic,CA,Silver,Gray,,111316.0,2375,1300,Under $5k,2g1ww12e349191442
+2014-12-18 12:00:00,2014-12,2010,4,Toyota,4Runner,SUV,automatic,CA,White,Unknown,,74725.0,21100,21000,$20k+,jtezu5jr3a5006896
+2014-12-18 12:00:00,2014-12,2013,1,Honda,Civic,Sedan,automatic,CA,Black,Gray,41.0,10818.0,14250,15300,$15k-$20k,19xfb2f57de281164
+2014-12-18 12:00:00,2014-12,2003,11,Mazda,Mpv,Minivan,automatic,NE,Beige,Tan,19.0,105855.0,2650,600,Under $5k,jm3lw28j930351196
+2014-12-18 12:00:00,2014-12,2007,7,Honda,Civic,Sedan,automatic,CA,Silver,Gray,19.0,151738.0,5025,4300,Under $5k,1hgfa16857l045780
+2014-12-18 12:00:00,2014-12,2011,3,BMW,M3,Coupe,automatic,CA,White,Burgundy,45.0,26350.0,39600,40500,$20k+,wbskg9c58be796902
+2014-12-18 12:00:00,2014-12,2007,7,GMC,Sierra 1500,Crew Cab,automatic,NE,Black,Black,23.0,104111.0,16400,16000,$15k-$20k,2gtek13m071562970
+2014-12-18 12:00:00,2014-12,2003,11,Mini,Cooper,Hatchback,manual,CA,Blue,Unknown,,89136.0,3625,4400,Under $5k,wmwrc33443tc47491
+2014-12-18 12:00:00,2014-12,2012,2,Honda,Accord,Sedan,automatic,CA,Gray,Gray,37.0,53340.0,11100,12300,$10k-$15k,1hgcp2f32ca063476
+2014-12-18 12:00:00,2014-12,2012,2,Honda,Accord,Sedan,automatic,CA,Black,Black,27.0,42811.0,13100,13100,$10k-$15k,1hgcp2f77ca106065
+2014-12-18 12:00:00,2014-12,2007,7,Toyota,Corolla,Sedan,Unknown,CA,Green,Gray,19.0,135878.0,4875,2500,Under $5k,1nxbr32e57z818945
+2014-12-18 12:00:00,2014-12,1995,19,Isuzu,Rodeo,SUV,Unknown,CA,Green,Unknown,,197705.0,450,300,Under $5k,4s2ck58v7s4365120
+2014-12-18 12:00:00,2014-12,2000,14,Honda,Odyssey,Unknown,automatic,CA,Gold,Beige,19.0,171396.0,1325,1700,Under $5k,2hkrl1861yh620027
+2014-12-18 12:00:00,2014-12,2005,9,Volvo,S40,Sedan,automatic,CA,Silver,Black,37.0,131652.0,3025,2900,Under $5k,yv1ms390052109709
+2014-12-18 12:00:00,2014-12,2012,2,Chevrolet,Malibu,Sedan,automatic,CA,White,Gray,43.0,70402.0,8200,9600,$5k-$10k,1g1za5e07cf312837
+2014-12-18 12:00:00,2014-12,2005,9,Mercedes-Benz,Clk-Class,Coupe,automatic,CA,Black,Unknown,,84241.0,7450,6400,$5k-$10k,wdbtj75j95f153113
+2014-12-18 12:00:00,2014-12,2005,9,Nissan,Altima,Sedan,automatic,CA,Gold,Brown,19.0,130060.0,2975,1950,Under $5k,1n4al11d05c145795
+2014-12-18 12:00:00,2014-12,2008,6,Honda,Civic,Coupe,automatic,CA,Black,Unknown,,105362.0,5675,7800,$5k-$10k,2hgfg12808h576341
+2014-12-18 12:00:00,2014-12,2012,2,Ford,Fusion,Sedan,automatic,CA,Silver,Black,43.0,7521.0,15400,14500,$10k-$15k,3fahp0jg7cr212205
+2014-12-18 12:00:00,2014-12,2014,0,Toyota,Camry,Sedan,automatic,CA,Silver,Black,,15676.0,16900,13700,$10k-$15k,4t1bf1fk1eu419816
+2014-12-18 12:00:00,2014-12,2009,5,Acura,Tsx,Sedan,automatic,CA,White,Black,35.0,68290.0,12850,14800,$10k-$15k,jh4cu26689c016305
+2014-12-18 12:00:00,2014-12,2003,11,Suzuki,Grand Vitara,SUV,automatic,CA,Green,Gray,19.0,106728.0,3225,2200,Under $5k,js3td62v334106633
+2014-12-18 12:00:00,2014-12,2010,4,Nissan,Xterra,SUV,automatic,CA,Gray,Unknown,,55997.0,12250,15000,$15k-$20k,5n1an0nu9ac513292
+2014-12-18 12:00:00,2014-12,2010,4,Kia,Forte,Sedan,automatic,NV,Gray,Gray,26.0,62176.0,6500,5800,$5k-$10k,knafu4a21a5199924
+2014-12-18 12:00:00,2014-12,2012,2,Honda,Odyssey,Minivan,automatic,CA,White,Gray,43.0,35157.0,22200,21250,$20k+,5fnrl5h62cb058069
+2014-12-18 12:00:00,2014-12,2010,4,BMW,M3,Convertible,automatic,CA,Black,Red,37.0,47170.0,36000,31000,$20k+,wbswl9c55ap332949
+2014-12-18 12:00:00,2014-12,2012,2,Acura,Tl,Sedan,automatic,CA,Gray,Black,24.0,35604.0,18700,16800,$15k-$20k,19uua8f24ca015137
