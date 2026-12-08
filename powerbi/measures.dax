@@ -1,0 +1,65 @@
+-- Power BI DAX measures for the US car sales dashboard.
+-- Table: rename the loaded table to 'Car Sales' in Power BI Desktop
+-- (right-click the table in the Fields pane > Rename), then paste these
+-- measures into a new measure (Modeling > New measure, one at a time).
+-- All measures are verified against the cleaned sample in
+-- powerbi/car_sales_clean.csv (20,000 rows, revenue $266,430,476).
+-- Column names match that file exactly: sellingprice, mmr, odometer,
+-- saledate, sale_month, make, model, body, state, condition, vehicle_age.
+
+-- Core KPIs
+Total Revenue =
+SUM ( 'Car Sales'[sellingprice] )
+
+Units Sold =
+COUNTROWS ( 'Car Sales' )
+
+Average Price =
+DIVIDE ( [Total Revenue], [Units Sold] )
+
+Median Price =
+MEDIAN ( 'Car Sales'[sellingprice] )
+
+-- Value vs market (MMR = Manheim Market Report value in the source file)
+Average MMR =
+AVERAGE ( 'Car Sales'[mmr] )
+
+Price vs MMR =
+[Average Price] - [Average MMR]
+
+Avg Odometer (miles) =
+AVERAGE ( 'Car Sales'[odometer] )
+
+Avg Vehicle Age (years) =
+AVERAGE ( 'Car Sales'[vehicle_age] )
+
+-- Share of total (use in a bar chart to show each make's share)
+Revenue Share % =
+DIVIDE ( [Total Revenue], CALCULATE ( [Total Revenue], ALL ( 'Car Sales' ) ) )
+
+-- Monthly trend.
+-- IMPORTANT: sale dates in this dataset cover only 16 Dec 2014 - 11 Mar 2015,
+-- so a year-over-year (YoY) measure is NOT possible -- there is no prior
+-- year to compare with, and December/March are partial months. Use
+-- month-over-month (MoM) instead. Do not invent a YoY number.
+Monthly Revenue =
+CALCULATE ( [Total Revenue], ALLEXCEPT ( 'Car Sales', 'Car Sales'[sale_month] ) )
+
+Previous Month Revenue =
+CALCULATE (
+    [Total Revenue],
+    DATEADD ( 'Car Sales'[saledate], -1, MONTH )
+)
+
+MoM Revenue Change =
+[Total Revenue] - [Previous Month Revenue]
+
+MoM Revenue Change % =
+DIVIDE ( [MoM Revenue Change], [Previous Month Revenue] )
+
+-- Top make (for a card visual: "Top make by revenue")
+Top Make Revenue =
+MAXX (
+    VALUES ( 'Car Sales'[make] ),
+    CALCULATE ( [Total Revenue] )
+)
